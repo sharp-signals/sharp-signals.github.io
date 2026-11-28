@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1325,
+  "apostas": 1326,
   "ganhos": 740,
-  "perdidos": 585,
+  "perdidos": 586,
   "wr": 55.8,
   "meses": [
    {
@@ -86,9 +86,9 @@
    {
     "mes": "2026-11",
     "label": "Nov 26",
-    "cresc_pct": 6.04,
-    "apostas": 93,
-    "wr": 51.6
+    "cresc_pct": 5.93,
+    "apostas": 94,
+    "wr": 51.1
    }
   ],
   "por_mercado": [
@@ -108,9 +108,9 @@
    },
    {
     "mercado": "Cashout",
-    "n": 188,
-    "wr": 40.4,
-    "roi": -6.44,
+    "n": 189,
+    "wr": 40.2,
+    "roi": -6.55,
     "pl_eur": -74.77
    },
    {
@@ -145,7 +145,6 @@
   "forma": [
    "perdido",
    "perdido",
-   "perdido",
    "ganho",
    "perdido",
    "ganho",
@@ -157,7 +156,8 @@
    "cashout",
    "ganho",
    "cashout",
-   "ganho"
+   "ganho",
+   "cashout"
   ],
   "historico": [
    {
@@ -181,16 +181,17 @@
     "mes": "2026-11",
     "jogo": "Brikek x Zrinjski",
     "mercado": "⛳ Over 2.5 corners · 1st half",
-    "categoria": "Over Cantos HT",
+    "categoria": "Cashout",
     "odd": null,
-    "pl_pct": null,
+    "pl_pct": -0.112,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "cashout",
     "verified_id": "tip_proposal:20261128T174420407524Z:da847559",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "referencia_cashout_menos_15_pct",
     "odd_minima_recomendada": 1.8,
-    "confianca": 7
+    "confianca": 7,
+    "cashout_perda_referencia_pct_stake": 15.0
    },
    {
     "data": "2026-11-28",
