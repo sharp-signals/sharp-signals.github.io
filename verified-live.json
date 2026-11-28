@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T14:27:01Z",
-  "event_chain_head": "2f463194c2758e7bd89d700200305c3908c1585138c24b273c277c806e63d14a",
+  "generated_at": "2026-11-28T14:38:58Z",
+  "event_chain_head": "20c9dcb54cadbd992b35df2d8102cc9c3a8753ced5d5c12178e7e516bbe2cb50",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1042,
+    "events": 1043,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "2f463194c2758e7bd89d700200305c3908c1585138c24b273c277c806e63d14a"
+    "head": "20c9dcb54cadbd992b35df2d8102cc9c3a8753ced5d5c12178e7e516bbe2cb50"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 524,
-    "pending": 12,
+    "pending": 11,
     "signals_settled": 163,
-    "official_entries_settled": 298,
+    "official_entries_settled": 299,
     "cancelled": 82
   },
   "records": [
     {
       "id": "tip_proposal:20261128T142700940970Z:5628da0f",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-28T14:27:01Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "081435a7c732f81a87f2c95c93f36b862b6b8aa46172f3ffddb641ff6b86863f",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-28T14:38:58Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.112,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261128T142700940970Z:5628da0f",
+        "market": "🏁 Race to 9 corners · M. Haifa",
+        "match": "Bnei Sakhnin x M. Haifa",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261128T142633399781Z:b6012700",
