@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T16:26:34Z",
-  "event_chain_head": "d683ed0c9e6f03dd85cc538fd5b1c4f31574158b9b6cd200a51631ff05d2adf1",
+  "generated_at": "2026-11-28T17:00:50Z",
+  "event_chain_head": "f8a17e02ea6d0a3281a17aca8294970c6ce9f28a210c4547f8cadcf34ecaf79b",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1052,
+    "events": 1053,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "d683ed0c9e6f03dd85cc538fd5b1c4f31574158b9b6cd200a51631ff05d2adf1"
+    "head": "f8a17e02ea6d0a3281a17aca8294970c6ce9f28a210c4547f8cadcf34ecaf79b"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 527,
-    "pending": 11,
+    "pending": 10,
     "signals_settled": 163,
-    "official_entries_settled": 302,
+    "official_entries_settled": 303,
     "cancelled": 82
   },
   "records": [
     {
       "id": "tip_proposal:20261128T162538917674Z:852b0413",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-28T16:25:39Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "61c7a5fd6034207f2f5d533f8af0064156c7c0609a41d2386ec31df62093af6a",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-28T17:00:50Z",
+      "result": "VOID",
+      "outcome": {
+        "odds": 1.84,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.0,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261128T162538917674Z:852b0413",
+        "market": "⛳ Over 2 corners · 1st half",
+        "match": "APOEL x Krasava",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261128T161142028702Z:f9a8b95b",
