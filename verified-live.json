@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T16:25:39Z",
-  "event_chain_head": "93423abe9e59868387b146bdd33c42ebb10edd5d20e68f79631e84a36225002b",
+  "generated_at": "2026-11-28T16:26:34Z",
+  "event_chain_head": "d683ed0c9e6f03dd85cc538fd5b1c4f31574158b9b6cd200a51631ff05d2adf1",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1051,
+    "events": 1052,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "93423abe9e59868387b146bdd33c42ebb10edd5d20e68f79631e84a36225002b"
+    "head": "d683ed0c9e6f03dd85cc538fd5b1c4f31574158b9b6cd200a51631ff05d2adf1"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 527,
-    "pending": 12,
+    "pending": 11,
     "signals_settled": 163,
-    "official_entries_settled": 301,
+    "official_entries_settled": 302,
     "cancelled": 82
   },
   "records": [
@@ -171,11 +171,34 @@
     {
       "id": "tip_proposal:20261128T161142028702Z:f9a8b95b",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-28T16:11:42Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "44a78634b9a02befa57f84d9598bed0c1322939d2ebd8cb5a0cb003e41cb6975",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-28T16:26:33Z",
+      "result": "VOID",
+      "outcome": {
+        "odds": 1.84,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.0,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 8,
+        "entry_id": "tip_proposal:20261128T161142028702Z:f9a8b95b",
+        "market": "⛳ Over 14 corners · FT",
+        "match": "Dukla Bystrica x Ruzomberok",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 1.25
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261128T143958052156Z:f852e8cb",
