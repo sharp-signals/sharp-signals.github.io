@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T18:08:33Z",
-  "event_chain_head": "d579d641e284aaacade36a2cc2722d2762e73ba31b0c3f8ea7cc00aad41ee892",
+  "generated_at": "2026-11-28T18:09:30Z",
+  "event_chain_head": "3f16fba5636f009a65a727699f491efd7337741aa182f22f0a33961d643b4eac",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1055,
+    "events": 1056,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "d579d641e284aaacade36a2cc2722d2762e73ba31b0c3f8ea7cc00aad41ee892"
+    "head": "3f16fba5636f009a65a727699f491efd7337741aa182f22f0a33961d643b4eac"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 529,
-    "pending": 12,
+    "pending": 11,
     "signals_settled": 163,
-    "official_entries_settled": 303,
+    "official_entries_settled": 304,
     "cancelled": 82
   },
   "records": [
@@ -171,11 +171,34 @@
     {
       "id": "tip_proposal:20261128T174420407524Z:da847559",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-28T17:44:20Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "f9d634bcdfa2105bd5bbe6d2d48bd61238b9d1a5fc0607a10275268a5561a343",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-28T18:09:30Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.112,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261128T174420407524Z:da847559",
+        "market": "⛳ Over 2.5 corners · 1st half",
+        "match": "Brikek x Zrinjski",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261128T162538917674Z:852b0413",
