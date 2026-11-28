@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1326,
+  "apostas": 1327,
   "ganhos": 740,
-  "perdidos": 586,
+  "perdidos": 587,
   "wr": 55.8,
   "meses": [
    {
@@ -86,17 +86,17 @@
    {
     "mes": "2026-11",
     "label": "Nov 26",
-    "cresc_pct": 5.93,
-    "apostas": 94,
-    "wr": 51.1
+    "cresc_pct": 4.68,
+    "apostas": 95,
+    "wr": 50.5
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 730,
-    "wr": 58.9,
-    "roi": 49.88,
+    "n": 731,
+    "wr": 58.8,
+    "roi": 48.63,
     "pl_eur": 1369.94
    },
    {
@@ -144,7 +144,6 @@
   ],
   "forma": [
    "perdido",
-   "perdido",
    "ganho",
    "perdido",
    "ganho",
@@ -157,7 +156,8 @@
    "ganho",
    "cashout",
    "ganho",
-   "cashout"
+   "cashout",
+   "perdido"
   ],
   "historico": [
    {
@@ -182,13 +182,13 @@
     "jogo": "M. Tel Aviv x Petah Tikva",
     "mercado": "⛳ Over 10.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": -1.25,
     "stake_pct": 1.25,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261128T180833499560Z:9b4272ef",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 8
    },
