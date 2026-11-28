@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T15:06:47Z",
-  "event_chain_head": "f690188fb83dbb0db81a532e1431b580226495a3689ab3679f79169b819addcf",
+  "generated_at": "2026-11-28T15:10:17Z",
+  "event_chain_head": "579e6868893d4690fefc12b9055754554e0204c55e3c48ac6d686ee356af433a",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1048,
+    "events": 1049,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "f690188fb83dbb0db81a532e1431b580226495a3689ab3679f79169b819addcf"
+    "head": "579e6868893d4690fefc12b9055754554e0204c55e3c48ac6d686ee356af433a"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -175,9 +175,10 @@
         "reference_odds": null,
         "cashout_loss_fraction_reference": null,
         "entry_status": "confirmed",
-        "profit_loss_percent": 0.607,
+        "profit_loss_percent": 0.608,
         "settled_manually": true
       },
+      "corrected_at": "2026-11-28T15:10:17Z",
       "sealed_payload": {
         "classification": "published_tip_awaiting_activation",
         "confidence": 7,
