@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1322,
+  "apostas": 1323,
   "ganhos": 738,
-  "perdidos": 584,
+  "perdidos": 585,
   "wr": 55.8,
   "meses": [
    {
@@ -86,9 +86,9 @@
    {
     "mes": "2026-11",
     "label": "Nov 26",
-    "cresc_pct": 4.72,
-    "apostas": 90,
-    "wr": 51.1
+    "cresc_pct": 4.61,
+    "apostas": 91,
+    "wr": 50.5
    }
   ],
   "por_mercado": [
@@ -108,9 +108,9 @@
    },
    {
     "mercado": "Cashout",
-    "n": 187,
-    "wr": 40.6,
-    "roi": -6.33,
+    "n": 188,
+    "wr": 40.4,
+    "roi": -6.44,
     "pl_eur": -74.77
    },
    {
@@ -143,7 +143,6 @@
    }
   ],
   "forma": [
-   "cashout",
    "perdido",
    "cashout",
    "perdido",
@@ -157,6 +156,7 @@
    "perdido",
    "ganho",
    "perdido",
+   "cashout",
    "cashout"
   ],
   "historico": [
@@ -165,16 +165,17 @@
     "mes": "2026-11",
     "jogo": "Bnei Sakhnin x M. Haifa",
     "mercado": "🏁 Race to 9 corners · M. Haifa",
-    "categoria": "Race to X corners",
+    "categoria": "Cashout",
     "odd": null,
-    "pl_pct": null,
+    "pl_pct": -0.112,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "cashout",
     "verified_id": "tip_proposal:20261128T142700940970Z:5628da0f",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "referencia_cashout_menos_15_pct",
     "odd_minima_recomendada": 1.8,
-    "confianca": 7
+    "confianca": 7,
+    "cashout_perda_referencia_pct_stake": 15.0
    },
    {
     "data": "2026-11-28",
