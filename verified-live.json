@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T19:38:26Z",
-  "event_chain_head": "9344c9bb73bbaf0368e44dfc74ae739e164ca79e95df175a52aaaeb9225f030f",
+  "generated_at": "2026-11-28T19:38:55Z",
+  "event_chain_head": "e1a2d0499517e3330ef7e3e060c222ed2700d3dc906ee29474b82841b4381acc",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1058,
+    "events": 1059,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "9344c9bb73bbaf0368e44dfc74ae739e164ca79e95df175a52aaaeb9225f030f"
+    "head": "e1a2d0499517e3330ef7e3e060c222ed2700d3dc906ee29474b82841b4381acc"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 530,
-    "pending": 12,
+    "pending": 11,
     "signals_settled": 163,
-    "official_entries_settled": 303,
+    "official_entries_settled": 304,
     "cancelled": 82
   },
   "records": [
@@ -171,11 +171,34 @@
     {
       "id": "tip_proposal:20261128T180833499560Z:9b4272ef",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-28T18:08:33Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "1f49e1775417190ebe0e02aa66447e634a42cd74ee99c095cf8ca129baa58c1e",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-28T19:38:55Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -1.25,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 8,
+        "entry_id": "tip_proposal:20261128T180833499560Z:9b4272ef",
+        "market": "⛳ Over 10.5 corners · FT",
+        "match": "M. Tel Aviv x Petah Tikva",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 1.25
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261128T174420407524Z:da847559",
