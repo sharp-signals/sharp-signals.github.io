@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T14:39:58Z",
-  "event_chain_head": "ac5942c4b0b920c1a7c57cbc079761b1562d9dbf841667d5678058c4f4a34625",
+  "generated_at": "2026-11-28T15:06:47Z",
+  "event_chain_head": "f690188fb83dbb0db81a532e1431b580226495a3689ab3679f79169b819addcf",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1045,
+    "events": 1048,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "ac5942c4b0b920c1a7c57cbc079761b1562d9dbf841667d5678058c4f4a34625"
+    "head": "f690188fb83dbb0db81a532e1431b580226495a3689ab3679f79169b819addcf"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 525,
-    "pending": 12,
+    "pending": 10,
     "signals_settled": 163,
-    "official_entries_settled": 298,
+    "official_entries_settled": 301,
     "cancelled": 82
   },
   "records": [
     {
       "id": "tip_proposal:20261128T143958052156Z:f852e8cb",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-28T14:39:58Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "7c2e512b71c3e78f8de3d5a9d8860d99ddce2346f846890053f75d59393c557f",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-28T15:06:47Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.607,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261128T143958052156Z:f852e8cb",
+        "market": "⛳ Over 10.5 corners · FT",
+        "match": "Bnei Sakhnin x M. Haifa",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261128T142700940970Z:5628da0f",
@@ -177,13 +200,17 @@
       "commitment": "081435a7c732f81a87f2c95c93f36b862b6b8aa46172f3ffddb641ff6b86863f",
       "telegram_message_count": 1,
       "settled_at": "2026-11-28T14:38:58Z",
-      "result": "CASHOUT",
+      "result": "WIN",
       "outcome": {
-        "profit_loss_percent": -0.1,
-        "profit_loss_source": "actual_cashout_reported",
-        "cashout_loss_fraction_reference": null
+        "odds": 2.1,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.825,
+        "settled_manually": true
       },
-      "corrected_at": "2026-11-28T14:39:21Z",
+      "corrected_at": "2026-11-28T15:06:47Z",
       "sealed_payload": {
         "classification": "published_tip_awaiting_activation",
         "confidence": 7,
@@ -200,11 +227,35 @@
     {
       "id": "tip_proposal:20261128T142633399781Z:b6012700",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-28T14:26:33Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "1acd7ef2586d715e5845ed0b879600eac594f483c517d8540ba345244f97bec1",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-28T15:06:47Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "actual_cashout_reported",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.1,
+        "profit_loss_source": "actual_cashout_reported",
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261128T142633399781Z:b6012700",
+        "market": "⛳ Over 11 corners · FT",
+        "match": "Bnei Sakhnin x M. Haifa",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261128T140944501404Z:50337deb",
