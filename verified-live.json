@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T14:34:58Z",
-  "event_chain_head": "59e842a516408be0cb30e1a2dfaec36be3035095e9edf1b82d473f43055bc4d3",
+  "generated_at": "2026-11-29T14:35:24Z",
+  "event_chain_head": "8def18af79ba8a67a9d5ed174924537745f793d2e17849a0b2352cf0e486c6e5",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1066,
+    "events": 1067,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "59e842a516408be0cb30e1a2dfaec36be3035095e9edf1b82d473f43055bc4d3"
+    "head": "8def18af79ba8a67a9d5ed174924537745f793d2e17849a0b2352cf0e486c6e5"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 534,
-    "pending": 12,
+    "pending": 11,
     "signals_settled": 165,
-    "official_entries_settled": 305,
+    "official_entries_settled": 306,
     "cancelled": 83
   },
   "records": [
@@ -245,11 +245,34 @@
     {
       "id": "tip_proposal:20261129T120728531863Z:41aa0925",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-29T12:07:28Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "66cbf9cde578992af6e738c707ce25cd71b06c2551f4c618628a83c1ccb659b3",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-11-29T14:35:24Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.95,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.712,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261129T120728531863Z:41aa0925",
+        "market": "⛳ Over 3 corners · 1st half",
+        "match": "Spezia x Pineto",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261128T193825692212Z:39c4a148",
