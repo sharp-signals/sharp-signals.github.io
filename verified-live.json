@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:53:49Z",
-  "event_chain_head": "20792fca6c7cc061d14a4f1085dec017179dc958136ba5e04ad5d4acf4937235",
+  "generated_at": "2026-11-29T21:33:44Z",
+  "event_chain_head": "d5cb30b50425c9d51fa6687c636c269ee5a1a9a2c9f4d92f622ea1296a64695f",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1079,
+    "events": 1080,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "20792fca6c7cc061d14a4f1085dec017179dc958136ba5e04ad5d4acf4937235"
+    "head": "d5cb30b50425c9d51fa6687c636c269ee5a1a9a2c9f4d92f622ea1296a64695f"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 540,
-    "pending": 12,
-    "signals_settled": 167,
+    "pending": 11,
+    "signals_settled": 168,
     "official_entries_settled": 307,
-    "cancelled": 86
+    "cancelled": 87
   },
   "records": [
     {
@@ -171,11 +171,39 @@
     {
       "id": "ce1:1492474:shark",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-29T20:23:16Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "634d0cf99d10c4d179fae0f1bc1aa1d3ff49e036647a27a552014bcc61d61fd2",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-11-29T21:33:44Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 4,
+        "corners_final": 7,
+        "corners_after": 3,
+        "target": 4,
+        "technical_result": "LOSS",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "Não entrada — outro motivo",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1492474:shark",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.0,
+        "corners_at_alert": 4,
+        "league": "Serie A",
+        "match": "Coritiba vs Flamengo",
+        "minimum_price": 1.8,
+        "minute": 56,
+        "score_at_alert": "1-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 7.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "SHARK ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1558695:final",
