@@ -5825,6 +5825,28 @@
       "justificacao_void": "",
       "golos_apos_casa": 0,
       "golos_apos_fora": 0
+    },
+    {
+      "alerta_id": "ce1:1560086:shark",
+      "fixture_id": 1560086,
+      "timestamp": "2026-11-29T14:19:08.412230",
+      "jogo": "Slavia Praha vs Baník Ostrava",
+      "liga": "Czech Liga",
+      "janela": "SHARK ATTACK",
+      "tempo_alerta": 57,
+      "estrelas": 8.0,
+      "cantos_no_ref": 9,
+      "cantos_final": 15,
+      "cantos_apos_alerta": 6,
+      "meta_cantos": 4,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "WIN",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 2,
+      "golos_apos_fora": 0
     }
   ]
 }
