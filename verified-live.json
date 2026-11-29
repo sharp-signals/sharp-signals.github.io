@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T14:28:35Z",
-  "event_chain_head": "55acd49075b1886a21c977fa3d678f56950561bd999d4c227ff9fce422d663da",
+  "generated_at": "2026-11-29T14:34:58Z",
+  "event_chain_head": "59e842a516408be0cb30e1a2dfaec36be3035095e9edf1b82d473f43055bc4d3",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1065,
+    "events": 1066,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "55acd49075b1886a21c977fa3d678f56950561bd999d4c227ff9fce422d663da"
+    "head": "59e842a516408be0cb30e1a2dfaec36be3035095e9edf1b82d473f43055bc4d3"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 534,
-    "pending": 13,
+    "pending": 12,
     "signals_settled": 165,
-    "official_entries_settled": 304,
+    "official_entries_settled": 305,
     "cancelled": 83
   },
   "records": [
@@ -254,11 +254,34 @@
     {
       "id": "tip_proposal:20261128T193825692212Z:39c4a148",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-28T19:38:25Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "0c07c228c0c65d7a50e0ef7afeff5f991bedee5bb1874dcc40a98d0a08422aa5",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-29T14:34:58Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261128T193825692212Z:39c4a148",
+        "market": "⛳ Over 7.5 corners · FT",
+        "match": "Kisvarda x Spartacus",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261128T180833499560Z:9b4272ef",
