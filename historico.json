@@ -5802,5 +5802,29 @@
       "golos_apos_casa": 1,
       "golos_apos_fora": 0
     }
+  ],
+  "2026-11-29": [
+    {
+      "alerta_id": "ce1:1576243:ht",
+      "fixture_id": 1576243,
+      "timestamp": "2026-11-29T13:29:42.885430",
+      "jogo": "Eintracht Braunschweig vs VfL Wolfsburg",
+      "liga": "2. Bundesliga",
+      "janela": "HT ATTACK",
+      "tempo_alerta": 27,
+      "estrelas": 8.0,
+      "cantos_no_ref": 2,
+      "cantos_final": 2,
+      "cantos_apos_alerta": 0,
+      "meta_cantos": 2,
+      "resultado": "LOSS",
+      "resultado_tecnico": "LOSS",
+      "estado_entrada": "CONFIRMADA",
+      "resultado_mercado_potencial": "",
+      "condicao_preco": "",
+      "justificacao_void": "",
+      "golos_apos_casa": 0,
+      "golos_apos_fora": 0
+    }
   ]
 }
