@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1330,
+  "apostas": 1331,
   "ganhos": 741,
-  "perdidos": 589,
+  "perdidos": 590,
   "wr": 55.7,
   "meses": [
    {
@@ -86,17 +86,17 @@
    {
     "mes": "2026-11",
     "label": "Nov 26",
-    "cresc_pct": 4.45,
-    "apostas": 98,
-    "wr": 50.0
+    "cresc_pct": 3.7,
+    "apostas": 99,
+    "wr": 49.5
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 732,
+    "n": 733,
     "wr": 58.7,
-    "roi": 47.88,
+    "roi": 47.13,
     "pl_eur": 1369.94
    },
    {
@@ -143,7 +143,6 @@
    }
   ],
   "forma": [
-   "ganho",
    "perdido",
    "perdido",
    "perdido",
@@ -157,7 +156,8 @@
    "perdido",
    "perdido",
    "ganho",
-   "cashout"
+   "cashout",
+   "perdido"
   ],
   "historico": [
    {
@@ -200,13 +200,13 @@
     "jogo": "Qarabag x Sumqayit",
     "mercado": "⛳ Over 9.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261129T142834905884Z:413ad72b",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
