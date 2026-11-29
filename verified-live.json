@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:33:44Z",
-  "event_chain_head": "d5cb30b50425c9d51fa6687c636c269ee5a1a9a2c9f4d92f622ea1296a64695f",
+  "generated_at": "2026-11-29T21:35:12Z",
+  "event_chain_head": "90044937747c18f85c33c1c1d1e1b17364c25d3943a615aafb5aaa7135fc076c",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1080,
+    "events": 1081,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "d5cb30b50425c9d51fa6687c636c269ee5a1a9a2c9f4d92f622ea1296a64695f"
+    "head": "90044937747c18f85c33c1c1d1e1b17364c25d3943a615aafb5aaa7135fc076c"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 540,
-    "pending": 11,
-    "signals_settled": 168,
+    "pending": 10,
+    "signals_settled": 169,
     "official_entries_settled": 307,
-    "cancelled": 87
+    "cancelled": 88
   },
   "records": [
     {
       "id": "ce1:1553237:final",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-29T20:53:49Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "84453d8fd5dc27492abe7edce0c6c2f2bb42e4d6a748e1ae32a606209f330deb",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-11-29T21:35:12Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 10,
+        "corners_final": 11,
+        "corners_after": 1,
+        "target": 2,
+        "technical_result": "LOSS",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "Não entrada — outro motivo",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1553237:final",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 8.5,
+        "corners_at_alert": 9,
+        "league": "Ekstraklasa",
+        "match": "Jagiellonia vs Radomiak Radom",
+        "minimum_price": 1.8,
+        "minute": 78,
+        "score_at_alert": "1-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 10.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "FINAL PUSH"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1492474:shark",
