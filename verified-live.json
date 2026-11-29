@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:12:28Z",
-  "event_chain_head": "4749a944056a5c4c77d21a9d6279589dbb13ca0cabb8ecc5b5d86043f68acf91",
+  "generated_at": "2026-11-29T15:18:53Z",
+  "event_chain_head": "189666a9ac5fecdb71ba6c3219004d08954037635a42c16e7ec9d71a3e8f6d8b",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1068,
+    "events": 1069,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "4749a944056a5c4c77d21a9d6279589dbb13ca0cabb8ecc5b5d86043f68acf91"
+    "head": "189666a9ac5fecdb71ba6c3219004d08954037635a42c16e7ec9d71a3e8f6d8b"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 535,
-    "pending": 12,
+    "pending": 11,
     "signals_settled": 165,
-    "official_entries_settled": 306,
+    "official_entries_settled": 307,
     "cancelled": 83
   },
   "records": [
     {
       "id": "tip_proposal:20261129T151228353013Z:a5382894",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-29T15:12:28Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "003b8ad7c910664a178b309a50da83d01683d6b39e9555d2127299cb8db56f26",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-29T15:18:52Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.188,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 8,
+        "entry_id": "tip_proposal:20261129T151228353013Z:a5382894",
+        "market": "⛳ Over 2 corners · 1st half",
+        "match": "Novi Pazar x Red Star",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 1.25
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261129T142834905884Z:413ad72b",
