@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:35:12Z",
-  "event_chain_head": "90044937747c18f85c33c1c1d1e1b17364c25d3943a615aafb5aaa7135fc076c",
+  "generated_at": "2026-11-29T22:37:18Z",
+  "event_chain_head": "8603e13a48542612e8bf5d32a3aeb7ab23b6dc01bcfe8abfff6dbe667ab1c5e9",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1081,
+    "events": 1082,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "90044937747c18f85c33c1c1d1e1b17364c25d3943a615aafb5aaa7135fc076c"
+    "head": "8603e13a48542612e8bf5d32a3aeb7ab23b6dc01bcfe8abfff6dbe667ab1c5e9"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -282,8 +282,8 @@
       "result": "CANCELADA",
       "outcome": {
         "corners_reference": 3,
-        "corners_final": 11,
-        "corners_after": 8,
+        "corners_final": 5,
+        "corners_after": 2,
         "target": 2,
         "technical_result": "WIN",
         "entry_status": "sem_entrada",
@@ -292,6 +292,7 @@
         "void_reason": "Não entrada — preço demasiado alto",
         "approved_manually": true
       },
+      "corrected_at": "2026-11-29T22:37:17Z",
       "sealed_payload": {
         "alert_id": "ce1:1584479:ht",
         "classification": "scanner_signal_not_confirmed_bet",
