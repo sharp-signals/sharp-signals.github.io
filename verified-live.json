@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T13:15:40Z",
-  "event_chain_head": "1835a993f64e2567eaf467fde078a251661577c1dda67ab2333679d6a092becb",
+  "generated_at": "2026-11-29T13:29:48Z",
+  "event_chain_head": "24f5037ba1d33f229ac1eb58f5de265ec0a3006d51a40934a9a66345022e50ab",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1062,
+    "events": 1063,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "1835a993f64e2567eaf467fde078a251661577c1dda67ab2333679d6a092becb"
+    "head": "24f5037ba1d33f229ac1eb58f5de265ec0a3006d51a40934a9a66345022e50ab"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,8 +153,8 @@
   },
   "summary": {
     "total": 533,
-    "pending": 14,
-    "signals_settled": 163,
+    "pending": 13,
+    "signals_settled": 164,
     "official_entries_settled": 304,
     "cancelled": 82
   },
@@ -171,11 +171,39 @@
     {
       "id": "ce1:1576243:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-29T12:57:05Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "0f9bc737af891eb2715088e31b4a171e10924852104922682b948fecd201f0d2",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-11-29T13:29:48Z",
+      "result": "LOSS",
+      "outcome": {
+        "corners_reference": 2,
+        "corners_final": 2,
+        "corners_after": 0,
+        "target": 2,
+        "technical_result": "LOSS",
+        "entry_status": "confirmada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1576243:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 8.0,
+        "corners_at_alert": 2,
+        "league": "2. Bundesliga",
+        "match": "Eintracht Braunschweig vs VfL Wolfsburg",
+        "minimum_price": 1.8,
+        "minute": 27,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 3.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261129T120728531863Z:41aa0925",
