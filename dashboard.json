@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-11-29T06:08:11",
+ "atualizado": "2026-11-29T06:19:27",
  "dia_trading": "2026-11-29",
  "geral": {
   "inicio": "2026-06-06",
@@ -4303,7 +4303,32 @@
    "dias_verde_pct": 41.9
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "19:00",
+   "liga": "Super League",
+   "jogo": "AEK Athens vs PAOK",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.91,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-11-29:2",
+   "ticket_slot": 2,
+   "fire": false,
+   "resultado": null
+  },
+  {
+   "hora": "16:15",
+   "liga": "Ligue 1",
+   "jogo": "Toulouse vs Rennes",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.87,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-11-29:2",
+   "ticket_slot": 2,
+   "fire": true,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4349,80 +4374,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 42,
+  "boletins": 43,
   "greens": 9,
   "reds": 33,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 6.09,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-11-28:1",
-    "ticket_slot": 1,
+    "ticket_id": "prelive:2026-11-29:2",
+    "ticket_slot": 2,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-11-28",
+    "data": "2026-11-29",
     "tipo": "dupla",
-    "odd": 3.64,
-    "resultado": "red",
+    "odd": 3.57,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-11-28T06:15:49+00:00",
+    "published_at": "2026-11-29T06:15:54+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1560290,
-      "casa": "Vasas Budapest",
-      "fora": "Honved",
+      "fixture_id": 1593366,
+      "casa": "AEK Athens",
+      "fora": "PAOK",
       "liga": null,
-      "hora": "12:30",
+      "hora": "19:00",
       "mercado": null,
-      "odd": 1.85,
-      "resultado": "ganho"
+      "odd": 1.91,
+      "resultado": null
      },
      {
-      "fixture_id": 1555433,
-      "casa": "Servette",
-      "fora": "Lausanne",
+      "fixture_id": 1552836,
+      "casa": "Toulouse",
+      "fora": "Rennes",
       "liga": null,
-      "hora": "19:30",
+      "hora": "16:15",
       "mercado": null,
-      "odd": 1.97,
-      "resultado": "perdido"
+      "odd": 1.87,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-11-28:1",
-   "ticket_slot": 1,
+   "ticket_id": "prelive:2026-11-29:2",
+   "ticket_slot": 2,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-11-28",
+   "data": "2026-11-29",
    "tipo": "dupla",
-   "odd": 3.64,
-   "resultado": "red",
+   "odd": 3.57,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-11-28T06:15:49+00:00",
+   "published_at": "2026-11-29T06:15:54+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1560290,
-     "casa": "Vasas Budapest",
-     "fora": "Honved",
+     "fixture_id": 1593366,
+     "casa": "AEK Athens",
+     "fora": "PAOK",
      "liga": null,
-     "hora": "12:30",
+     "hora": "19:00",
      "mercado": null,
-     "odd": 1.85,
-     "resultado": "ganho"
+     "odd": 1.91,
+     "resultado": null
     },
     {
-     "fixture_id": 1555433,
-     "casa": "Servette",
-     "fora": "Lausanne",
+     "fixture_id": 1552836,
+     "casa": "Toulouse",
+     "fora": "Rennes",
      "liga": null,
-     "hora": "19:30",
+     "hora": "16:15",
      "mercado": null,
-     "odd": 1.97,
-     "resultado": "perdido"
+     "odd": 1.87,
+     "resultado": null
     }
    ]
   },
@@ -6044,6 +6069,41 @@
       "mercado": null,
       "odd": 1.97,
       "resultado": "perdido"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-11-29:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-11-29",
+    "tipo": "dupla",
+    "odd": 3.57,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-11-29T06:15:54+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1593366,
+      "casa": "AEK Athens",
+      "fora": "PAOK",
+      "liga": null,
+      "hora": "19:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1552836,
+      "casa": "Toulouse",
+      "fora": "Rennes",
+      "liga": null,
+      "hora": "16:15",
+      "mercado": null,
+      "odd": 1.87,
+      "resultado": null
      }
     ]
    }
@@ -8630,12 +8690,67 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2026-11-29:1",
+    "ticket_slot": 1,
+    "data": "2026-11-29",
+    "tipo": "dupla",
+    "odd": 3.61,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-11-29T06:15:50+00:00",
+    "publication_confirmed": true,
+    "accounting_confirmed": true,
+    "publication_channel": "goal",
+    "free_publication_confirmed": false,
+    "leg_count": 2,
+    "legs_disclosed": false,
+    "pernas": []
+   },
+   {
+    "ticket_id": "prelive:2026-11-29:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-11-29",
+    "tipo": "dupla",
+    "odd": 3.57,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-11-29T06:15:54+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1593366,
+      "casa": "AEK Athens",
+      "fora": "PAOK",
+      "liga": null,
+      "hora": "19:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1552836,
+      "casa": "Toulouse",
+      "fora": "Rennes",
+      "liga": null,
+      "hora": "16:15",
+      "mercado": null,
+      "odd": 1.87,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 64,
+  "boletins": 66,
   "greens": 12,
   "reds": 51,
-  "pendentes": 1,
+  "pendentes": 3,
   "lucro": -4.56,
   "excluidos_sem_recibo_valido": 0
  },
