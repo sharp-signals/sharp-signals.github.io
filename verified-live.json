@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:45:53Z",
-  "event_chain_head": "e6333616104d881c2935104c82e325736c79c71269b63b273c4af845fd0ba627",
+  "generated_at": "2026-11-29T16:15:50Z",
+  "event_chain_head": "5bdf85c90cc112442f2cfdf55fe0a518a0f54684f5c66ab803c2762a4f2775fe",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1072,
+    "events": 1073,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "e6333616104d881c2935104c82e325736c79c71269b63b273c4af845fd0ba627"
+    "head": "5bdf85c90cc112442f2cfdf55fe0a518a0f54684f5c66ab803c2762a4f2775fe"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 536,
-    "pending": 11,
+    "pending": 10,
     "signals_settled": 165,
-    "official_entries_settled": 306,
+    "official_entries_settled": 307,
     "cancelled": 84
   },
   "records": [
@@ -223,11 +223,34 @@
     {
       "id": "tip_proposal:20261129T142834905884Z:413ad72b",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-29T14:28:35Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "19a8ee0bfdc1c1771a56be9496b933f5c0b206105e6edcd9024705c6e9e31463",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-11-29T16:15:50Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261129T142834905884Z:413ad72b",
+        "market": "⛳ Over 9.5 corners · FT",
+        "match": "Qarabag x Sumqayit",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1560086:shark",
