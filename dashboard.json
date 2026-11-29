@@ -17,17 +17,17 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-11-29T16:02:38",
+ "atualizado": "2026-11-29T18:02:31",
  "dia_trading": "2026-11-29",
  "geral": {
   "inicio": "2026-06-06",
-  "fim": "2026-11-28",
-  "sinais": 468,
-  "sinais_financeiros": 452,
+  "fim": "2026-11-29",
+  "sinais": 469,
+  "sinais_financeiros": 453,
   "ganhos": 224,
   "perdidos": 223,
   "push": 5,
-  "pendentes": 0,
+  "pendentes": 1,
   "condicionais": 16,
   "condicionais_ganhos": 7,
   "condicionais_perdidos": 9,
@@ -64,7 +64,7 @@
     "wr": 51.9
    },
    "Golos 2ª Parte": {
-    "n": 229,
+    "n": 230,
     "g": 97,
     "p": 116,
     "lucro": -6.91,
@@ -73,20 +73,20 @@
     "condicionais_p": 9,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "n_financeiros": 213,
+    "n_financeiros": 214,
     "wr": 45.5
    }
   }
  },
  "verificado": {
   "inicio": "2026-06-21",
-  "fim": "2026-11-28",
-  "sinais": 228,
-  "sinais_financeiros": 212,
+  "fim": "2026-11-29",
+  "sinais": 229,
+  "sinais_financeiros": 213,
   "ganhos": 96,
   "perdidos": 116,
   "push": 0,
-  "pendentes": 0,
+  "pendentes": 1,
   "condicionais": 16,
   "condicionais_ganhos": 7,
   "condicionais_perdidos": 9,
@@ -97,7 +97,7 @@
   "roi": -3.8,
   "por_estrategia": {
    "Golos 2ª Parte": {
-    "n": 228,
+    "n": 229,
     "g": 96,
     "p": 116,
     "lucro": -7.96,
@@ -106,7 +106,7 @@
     "condicionais_p": 9,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "n_financeiros": 212,
+    "n_financeiros": 213,
     "wr": 45.3
    }
   },
@@ -115,12 +115,12 @@
  "diario": {
   "inicio": "2026-11-29",
   "fim": "2026-11-29",
-  "sinais": 0,
-  "sinais_financeiros": 0,
+  "sinais": 1,
+  "sinais_financeiros": 1,
   "ganhos": 0,
   "perdidos": 0,
   "push": 0,
-  "pendentes": 0,
+  "pendentes": 1,
   "condicionais": 0,
   "condicionais_ganhos": 0,
   "condicionais_perdidos": 0,
@@ -129,17 +129,31 @@
   "wr": 0.0,
   "lucro_u": 0.0,
   "roi": 0.0,
-  "por_estrategia": {}
+  "por_estrategia": {
+   "Golos 2ª Parte": {
+    "n": 1,
+    "g": 0,
+    "p": 0,
+    "lucro": 0.0,
+    "condicionais": 0,
+    "condicionais_g": 0,
+    "condicionais_p": 0,
+    "condicionais_push": 0,
+    "condicionais_pendentes": 0,
+    "n_financeiros": 1,
+    "wr": 0.0
+   }
+  }
  },
  "semanal": {
   "inicio": "2026-11-23",
   "fim": "2026-11-29",
-  "sinais": 18,
-  "sinais_financeiros": 18,
+  "sinais": 19,
+  "sinais_financeiros": 19,
   "ganhos": 10,
   "perdidos": 8,
   "push": 0,
-  "pendentes": 0,
+  "pendentes": 1,
   "condicionais": 0,
   "condicionais_ganhos": 0,
   "condicionais_perdidos": 0,
@@ -163,7 +177,7 @@
     "wr": 28.6
    },
    "Golos 2ª Parte": {
-    "n": 11,
+    "n": 12,
     "g": 8,
     "p": 3,
     "lucro": 5.38,
@@ -172,7 +186,7 @@
     "condicionais_p": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "n_financeiros": 11,
+    "n_financeiros": 12,
     "wr": 72.7
    }
   }
@@ -180,12 +194,12 @@
  "mensal": {
   "inicio": "2026-11-01",
   "fim": "2026-11-29",
-  "sinais": 66,
-  "sinais_financeiros": 66,
+  "sinais": 67,
+  "sinais_financeiros": 67,
   "ganhos": 32,
   "perdidos": 34,
   "push": 0,
-  "pendentes": 0,
+  "pendentes": 1,
   "condicionais": 0,
   "condicionais_ganhos": 0,
   "condicionais_perdidos": 0,
@@ -196,7 +210,7 @@
   "roi": 0.3,
   "por_estrategia": {
    "Golos 2ª Parte": {
-    "n": 42,
+    "n": 43,
     "g": 22,
     "p": 20,
     "lucro": 3.5,
@@ -205,7 +219,7 @@
     "condicionais_p": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "n_financeiros": 42,
+    "n_financeiros": 43,
     "wr": 52.4
    },
    "Sharp Pick": {
@@ -841,6 +855,12 @@
    "sinais": 8,
    "lucro_dia": 4.38,
    "lucro_acum": 9.31
+  },
+  {
+   "data": "2026-11-29",
+   "sinais": 1,
+   "lucro_dia": 0.0,
+   "lucro_acum": 9.31
   }
  ],
  "serie_por_estrategia": {
@@ -1462,6 +1482,12 @@
     "sinais": 8,
     "lucro_dia": 4.38,
     "lucro_acum": 9.31
+   },
+   {
+    "data": "2026-11-29",
+    "sinais": 1,
+    "lucro_dia": 0.0,
+    "lucro_acum": 9.31
    }
   ],
   "Golos (arquivo)": [
@@ -1898,6 +1924,12 @@
     "sinais": 7,
     "lucro_dia": 5.38,
     "lucro_acum": -6.92
+   },
+   {
+    "data": "2026-11-29",
+    "sinais": 1,
+    "lucro_dia": 0.0,
+    "lucro_acum": -6.92
    }
   ],
   "Sharp Pick": [
@@ -2279,13 +2311,13 @@
   "Total": {
    "geral": {
     "inicio": "2026-06-06",
-    "fim": "2026-11-28",
-    "sinais": 468,
-    "sinais_financeiros": 452,
+    "fim": "2026-11-29",
+    "sinais": 469,
+    "sinais_financeiros": 453,
     "ganhos": 224,
     "perdidos": 223,
     "push": 5,
-    "pendentes": 0,
+    "pendentes": 1,
     "condicionais": 16,
     "condicionais_ganhos": 7,
     "condicionais_perdidos": 9,
@@ -2322,7 +2354,7 @@
       "wr": 51.9
      },
      "Golos 2ª Parte": {
-      "n": 229,
+      "n": 230,
       "g": 97,
       "p": 116,
       "lucro": -6.91,
@@ -2331,7 +2363,7 @@
       "condicionais_p": 9,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 213,
+      "n_financeiros": 214,
       "wr": 45.5
      }
     }
@@ -2339,12 +2371,12 @@
    "diario": {
     "inicio": "2026-11-29",
     "fim": "2026-11-29",
-    "sinais": 0,
-    "sinais_financeiros": 0,
+    "sinais": 1,
+    "sinais_financeiros": 1,
     "ganhos": 0,
     "perdidos": 0,
     "push": 0,
-    "pendentes": 0,
+    "pendentes": 1,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
@@ -2353,17 +2385,31 @@
     "wr": 0.0,
     "lucro_u": 0.0,
     "roi": 0.0,
-    "por_estrategia": {}
+    "por_estrategia": {
+     "Golos 2ª Parte": {
+      "n": 1,
+      "g": 0,
+      "p": 0,
+      "lucro": 0.0,
+      "condicionais": 0,
+      "condicionais_g": 0,
+      "condicionais_p": 0,
+      "condicionais_push": 0,
+      "condicionais_pendentes": 0,
+      "n_financeiros": 1,
+      "wr": 0.0
+     }
+    }
    },
    "semanal": {
     "inicio": "2026-11-23",
     "fim": "2026-11-29",
-    "sinais": 18,
-    "sinais_financeiros": 18,
+    "sinais": 19,
+    "sinais_financeiros": 19,
     "ganhos": 10,
     "perdidos": 8,
     "push": 0,
-    "pendentes": 0,
+    "pendentes": 1,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
@@ -2387,7 +2433,7 @@
       "wr": 28.6
      },
      "Golos 2ª Parte": {
-      "n": 11,
+      "n": 12,
       "g": 8,
       "p": 3,
       "lucro": 5.38,
@@ -2396,7 +2442,7 @@
       "condicionais_p": 0,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 11,
+      "n_financeiros": 12,
       "wr": 72.7
      }
     }
@@ -2404,12 +2450,12 @@
    "mensal": {
     "inicio": "2026-11-01",
     "fim": "2026-11-29",
-    "sinais": 66,
-    "sinais_financeiros": 66,
+    "sinais": 67,
+    "sinais_financeiros": 67,
     "ganhos": 32,
     "perdidos": 34,
     "push": 0,
-    "pendentes": 0,
+    "pendentes": 1,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
@@ -2420,7 +2466,7 @@
     "roi": 0.3,
     "por_estrategia": {
      "Golos 2ª Parte": {
-      "n": 42,
+      "n": 43,
       "g": 22,
       "p": 20,
       "lucro": 3.5,
@@ -2429,7 +2475,7 @@
       "condicionais_p": 0,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 42,
+      "n_financeiros": 43,
       "wr": 52.4
      },
      "Sharp Pick": {
@@ -3065,6 +3111,12 @@
      "sinais": 8,
      "lucro_dia": 4.38,
      "lucro_acum": 9.31
+    },
+    {
+     "data": "2026-11-29",
+     "sinais": 1,
+     "lucro_dia": 0.0,
+     "lucro_acum": 9.31
     }
    ],
    "streak_atual": 2,
@@ -3089,12 +3141,12 @@
    "melhor_dia": 8.35,
    "melhor_dia_data": "2026-06-07",
    "maior_odd": 3.25,
-   "dias_verde_pct": 42.7
+   "dias_verde_pct": 42.3
   },
   "Golos (arquivo)": {
    "geral": {
     "inicio": "2026-06-06",
-    "fim": "2026-11-28",
+    "fim": "2026-11-29",
     "sinais": 31,
     "sinais_financeiros": 31,
     "ganhos": 19,
@@ -3229,13 +3281,13 @@
   "Golos 2ª Parte": {
    "geral": {
     "inicio": "2026-06-06",
-    "fim": "2026-11-28",
-    "sinais": 229,
-    "sinais_financeiros": 213,
+    "fim": "2026-11-29",
+    "sinais": 230,
+    "sinais_financeiros": 214,
     "ganhos": 97,
     "perdidos": 116,
     "push": 0,
-    "pendentes": 0,
+    "pendentes": 1,
     "condicionais": 16,
     "condicionais_ganhos": 7,
     "condicionais_perdidos": 9,
@@ -3246,7 +3298,7 @@
     "roi": -3.2,
     "por_estrategia": {
      "Golos 2ª Parte": {
-      "n": 229,
+      "n": 230,
       "g": 97,
       "p": 116,
       "lucro": -6.91,
@@ -3255,7 +3307,7 @@
       "condicionais_p": 9,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 213,
+      "n_financeiros": 214,
       "wr": 45.5
      }
     }
@@ -3263,12 +3315,12 @@
    "diario": {
     "inicio": "2026-11-29",
     "fim": "2026-11-29",
-    "sinais": 0,
-    "sinais_financeiros": 0,
+    "sinais": 1,
+    "sinais_financeiros": 1,
     "ganhos": 0,
     "perdidos": 0,
     "push": 0,
-    "pendentes": 0,
+    "pendentes": 1,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
@@ -3277,17 +3329,31 @@
     "wr": 0.0,
     "lucro_u": 0.0,
     "roi": 0.0,
-    "por_estrategia": {}
+    "por_estrategia": {
+     "Golos 2ª Parte": {
+      "n": 1,
+      "g": 0,
+      "p": 0,
+      "lucro": 0.0,
+      "condicionais": 0,
+      "condicionais_g": 0,
+      "condicionais_p": 0,
+      "condicionais_push": 0,
+      "condicionais_pendentes": 0,
+      "n_financeiros": 1,
+      "wr": 0.0
+     }
+    }
    },
    "semanal": {
     "inicio": "2026-11-23",
     "fim": "2026-11-29",
-    "sinais": 11,
-    "sinais_financeiros": 11,
+    "sinais": 12,
+    "sinais_financeiros": 12,
     "ganhos": 8,
     "perdidos": 3,
     "push": 0,
-    "pendentes": 0,
+    "pendentes": 1,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
@@ -3298,7 +3364,7 @@
     "roi": 48.9,
     "por_estrategia": {
      "Golos 2ª Parte": {
-      "n": 11,
+      "n": 12,
       "g": 8,
       "p": 3,
       "lucro": 5.38,
@@ -3307,7 +3373,7 @@
       "condicionais_p": 0,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 11,
+      "n_financeiros": 12,
       "wr": 72.7
      }
     }
@@ -3315,12 +3381,12 @@
    "mensal": {
     "inicio": "2026-11-01",
     "fim": "2026-11-29",
-    "sinais": 42,
-    "sinais_financeiros": 42,
+    "sinais": 43,
+    "sinais_financeiros": 43,
     "ganhos": 22,
     "perdidos": 20,
     "push": 0,
-    "pendentes": 0,
+    "pendentes": 1,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
@@ -3331,7 +3397,7 @@
     "roi": 8.3,
     "por_estrategia": {
      "Golos 2ª Parte": {
-      "n": 42,
+      "n": 43,
       "g": 22,
       "p": 20,
       "lucro": 3.5,
@@ -3340,7 +3406,7 @@
       "condicionais_p": 0,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 42,
+      "n_financeiros": 43,
       "wr": 52.4
      }
     }
@@ -3759,6 +3825,12 @@
      "sinais": 7,
      "lucro_dia": 5.38,
      "lucro_acum": -6.92
+    },
+    {
+     "data": "2026-11-29",
+     "sinais": 1,
+     "lucro_dia": 0.0,
+     "lucro_acum": -6.92
     }
    ],
    "streak_atual": 4,
@@ -3783,12 +3855,12 @@
    "melhor_dia": 6.95,
    "melhor_dia_data": "2026-10-10",
    "maior_odd": 3.25,
-   "dias_verde_pct": 44.9
+   "dias_verde_pct": 44.3
   },
   "Sharp Pick": {
    "geral": {
     "inicio": "2026-06-06",
-    "fim": "2026-11-28",
+    "fim": "2026-11-29",
     "sinais": 208,
     "sinais_financeiros": 208,
     "ganhos": 108,
@@ -4357,7 +4429,7 @@
    "wr": 51.9
   },
   "Golos 2ª Parte": {
-   "n": 229,
+   "n": 230,
    "g": 97,
    "p": 116,
    "lucro": -6.91,
@@ -4366,7 +4438,7 @@
    "condicionais_p": 9,
    "condicionais_push": 0,
    "condicionais_pendentes": 0,
-   "n_financeiros": 213,
+   "n_financeiros": 214,
    "wr": 45.5
   }
  },
@@ -15555,6 +15627,21 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 1.9,
    "resultado": "ganho"
+  },
+  {
+   "signal_id": "cb36f871e06d8d8f4059a6df",
+   "fixture_id": 1548568,
+   "published_at": "2026-11-29T17:55:28+00:00",
+   "origem": "automatico",
+   "produto": "over2p",
+   "data": "2026-11-29",
+   "hora": "17:55",
+   "estrategia": "Golos 2ª Parte",
+   "liga": "HNL",
+   "jogo": "HNK Hajduk Split vs Rudes",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 2.05,
+   "resultado": null
   }
  ],
  "historico_condicionais": [
