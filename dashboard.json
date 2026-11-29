@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-11-29T06:19:27",
+ "atualizado": "2026-11-29T16:02:38",
  "dia_trading": "2026-11-29",
  "geral": {
   "inicio": "2026-06-06",
@@ -8697,7 +8697,7 @@
     "data": "2026-11-29",
     "tipo": "dupla",
     "odd": 3.61,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-11-29T06:15:50+00:00",
     "publication_confirmed": true,
@@ -8705,8 +8705,29 @@
     "publication_channel": "goal",
     "free_publication_confirmed": false,
     "leg_count": 2,
-    "legs_disclosed": false,
-    "pernas": []
+    "legs_disclosed": true,
+    "pernas": [
+     {
+      "fixture_id": 1552829,
+      "casa": "Auxerre",
+      "fora": "Ol. Marseille",
+      "liga": null,
+      "hora": "14:00",
+      "mercado": null,
+      "odd": 1.85,
+      "resultado": "perdido"
+     },
+     {
+      "fixture_id": 1560081,
+      "casa": "Brno",
+      "fora": "Plzen",
+      "liga": null,
+      "hora": "14:00",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": "perdido"
+     }
+    ]
    },
    {
     "ticket_id": "prelive:2026-11-29:2",
@@ -8749,9 +8770,9 @@
   ],
   "boletins": 66,
   "greens": 12,
-  "reds": 51,
-  "pendentes": 3,
-  "lucro": -4.56,
+  "reds": 52,
+  "pendentes": 2,
+  "lucro": -5.56,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
