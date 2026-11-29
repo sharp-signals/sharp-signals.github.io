@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:44:50Z",
-  "event_chain_head": "91117569a863d78087531371723206120dd8f239b95be7f215993e9d793ab0ec",
+  "generated_at": "2026-11-29T15:45:53Z",
+  "event_chain_head": "e6333616104d881c2935104c82e325736c79c71269b63b273c4af845fd0ba627",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1071,
+    "events": 1072,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "91117569a863d78087531371723206120dd8f239b95be7f215993e9d793ab0ec"
+    "head": "e6333616104d881c2935104c82e325736c79c71269b63b273c4af845fd0ba627"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 536,
-    "pending": 12,
+    "pending": 11,
     "signals_settled": 165,
     "official_entries_settled": 306,
-    "cancelled": 83
+    "cancelled": 84
   },
   "records": [
     {
       "id": "tip_proposal:20261129T154421018199Z:83af229f",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-11-29T15:44:21Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "ab2a7b61d2983815e09128c246115a96914aad33c8db5f68769adfa328554404",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-11-29T15:45:53Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261129T154421018199Z:83af229f",
+        "market": "⛳ Over 7 corners · FT",
+        "match": "Brinje x Olimpija Lubljana",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261129T151228353013Z:a5382894",
