@@ -17,15 +17,15 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-11-30T06:16:43",
+ "atualizado": "2026-11-30T13:40:08",
  "dia_trading": "2026-11-30",
  "geral": {
   "inicio": "2026-06-06",
   "fim": "2026-11-29",
-  "sinais": 472,
-  "sinais_financeiros": 456,
-  "ganhos": 227,
-  "perdidos": 224,
+  "sinais": 431,
+  "sinais_financeiros": 415,
+  "ganhos": 209,
+  "perdidos": 201,
   "push": 5,
   "pendentes": 0,
   "condicionais": 16,
@@ -33,9 +33,9 @@
   "condicionais_perdidos": 9,
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
-  "wr": 50.3,
-  "lucro_u": 11.18,
-  "roi": 2.5,
+  "wr": 51.0,
+  "lucro_u": 8.18,
+  "roi": 2.0,
   "por_estrategia": {
    "Golos (arquivo)": {
     "n": 31,
@@ -64,27 +64,27 @@
     "wr": 52.4
    },
    "Golos 2ª Parte": {
-    "n": 231,
-    "g": 98,
-    "p": 117,
-    "lucro": -6.86,
+    "n": 190,
+    "g": 80,
+    "p": 94,
+    "lucro": -9.86,
     "condicionais": 16,
     "condicionais_g": 7,
     "condicionais_p": 9,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "n_financeiros": 215,
-    "wr": 45.6
+    "n_financeiros": 174,
+    "wr": 46.0
    }
   }
  },
  "verificado": {
   "inicio": "2026-06-21",
   "fim": "2026-11-29",
-  "sinais": 230,
-  "sinais_financeiros": 214,
-  "ganhos": 97,
-  "perdidos": 117,
+  "sinais": 189,
+  "sinais_financeiros": 173,
+  "ganhos": 79,
+  "perdidos": 94,
   "push": 0,
   "pendentes": 0,
   "condicionais": 16,
@@ -92,22 +92,22 @@
   "condicionais_perdidos": 9,
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
-  "wr": 45.3,
-  "lucro_u": -7.92,
-  "roi": -3.7,
+  "wr": 45.7,
+  "lucro_u": -10.92,
+  "roi": -6.3,
   "por_estrategia": {
    "Golos 2ª Parte": {
-    "n": 230,
-    "g": 97,
-    "p": 117,
-    "lucro": -7.92,
+    "n": 189,
+    "g": 79,
+    "p": 94,
+    "lucro": -10.92,
     "condicionais": 16,
     "condicionais_g": 7,
     "condicionais_p": 9,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "n_financeiros": 214,
-    "wr": 45.3
+    "n_financeiros": 173,
+    "wr": 45.7
    }
   },
   "desde": "2026-06-21"
@@ -153,10 +153,10 @@
  "mensal": {
   "inicio": "2026-11-01",
   "fim": "2026-11-30",
-  "sinais": 70,
-  "sinais_financeiros": 70,
-  "ganhos": 35,
-  "perdidos": 35,
+  "sinais": 58,
+  "sinais_financeiros": 58,
+  "ganhos": 32,
+  "perdidos": 26,
   "push": 0,
   "pendentes": 0,
   "condicionais": 0,
@@ -164,22 +164,22 @@
   "condicionais_perdidos": 0,
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
-  "wr": 50.0,
-  "lucro_u": 2.07,
-  "roi": 3.0,
+  "wr": 55.2,
+  "lucro_u": 6.62,
+  "roi": 11.4,
   "por_estrategia": {
    "Golos 2ª Parte": {
-    "n": 44,
-    "g": 23,
-    "p": 21,
-    "lucro": 3.55,
+    "n": 32,
+    "g": 20,
+    "p": 12,
+    "lucro": 8.1,
     "condicionais": 0,
     "condicionais_g": 0,
     "condicionais_p": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "n_financeiros": 44,
-    "wr": 52.3
+    "n_financeiros": 32,
+    "wr": 62.5
    },
    "Sharp Pick": {
     "n": 26,
@@ -421,405 +421,381 @@
   },
   {
    "data": "2026-08-10",
-   "sinais": 2,
-   "lucro_dia": 2.45,
-   "lucro_acum": 19.69
+   "sinais": 1,
+   "lucro_dia": 1.08,
+   "lucro_acum": 18.32
   },
   {
    "data": "2026-08-12",
    "sinais": 2,
    "lucro_dia": 1.97,
-   "lucro_acum": 21.66
+   "lucro_acum": 20.29
   },
   {
    "data": "2026-08-13",
    "sinais": 3,
    "lucro_dia": -3.0,
-   "lucro_acum": 18.66
+   "lucro_acum": 17.29
   },
   {
    "data": "2026-08-15",
    "sinais": 3,
    "lucro_dia": -0.8,
-   "lucro_acum": 17.86
+   "lucro_acum": 16.48
   },
   {
    "data": "2026-08-16",
    "sinais": 1,
    "lucro_dia": -1.0,
-   "lucro_acum": 16.86
+   "lucro_acum": 15.48
   },
   {
    "data": "2026-08-19",
    "sinais": 3,
    "lucro_dia": -3.0,
-   "lucro_acum": 13.86
+   "lucro_acum": 12.48
   },
   {
    "data": "2026-08-21",
    "sinais": 1,
    "lucro_dia": 1.38,
-   "lucro_acum": 15.23
+   "lucro_acum": 13.86
   },
   {
    "data": "2026-08-22",
    "sinais": 2,
    "lucro_dia": -2.0,
-   "lucro_acum": 13.23
+   "lucro_acum": 11.86
   },
   {
    "data": "2026-08-23",
    "sinais": 2,
    "lucro_dia": -2.0,
-   "lucro_acum": 11.23
+   "lucro_acum": 9.86
   },
   {
    "data": "2026-08-26",
    "sinais": 2,
    "lucro_dia": 1.89,
-   "lucro_acum": 13.12
+   "lucro_acum": 11.75
   },
   {
    "data": "2026-09-03",
    "sinais": 1,
    "lucro_dia": -1.0,
-   "lucro_acum": 12.12
+   "lucro_acum": 10.75
   },
   {
    "data": "2026-09-05",
    "sinais": 1,
    "lucro_dia": 1.14,
-   "lucro_acum": 13.27
+   "lucro_acum": 11.89
   },
   {
    "data": "2026-09-07",
    "sinais": 2,
    "lucro_dia": -2.0,
-   "lucro_acum": 11.27
+   "lucro_acum": 9.89
   },
   {
    "data": "2026-09-10",
    "sinais": 1,
    "lucro_dia": -1.0,
-   "lucro_acum": 10.27
+   "lucro_acum": 8.89
   },
   {
    "data": "2026-09-12",
    "sinais": 1,
    "lucro_dia": -1.0,
-   "lucro_acum": 9.27
+   "lucro_acum": 7.89
   },
   {
    "data": "2026-09-13",
    "sinais": 6,
    "lucro_dia": -2.52,
-   "lucro_acum": 6.74
+   "lucro_acum": 5.37
   },
   {
    "data": "2026-09-16",
    "sinais": 2,
    "lucro_dia": -0.27,
-   "lucro_acum": 6.47
+   "lucro_acum": 5.09
   },
   {
    "data": "2026-09-17",
    "sinais": 5,
    "lucro_dia": -1.04,
-   "lucro_acum": 5.43
+   "lucro_acum": 4.05
   },
   {
    "data": "2026-09-18",
    "sinais": 2,
    "lucro_dia": -0.15,
-   "lucro_acum": 5.28
+   "lucro_acum": 3.9
   },
   {
    "data": "2026-09-19",
-   "sinais": 7,
-   "lucro_dia": 2.0,
-   "lucro_acum": 7.28
+   "sinais": 4,
+   "lucro_dia": -1.8,
+   "lucro_acum": 2.1
   },
   {
    "data": "2026-09-20",
    "sinais": 11,
    "lucro_dia": -0.91,
-   "lucro_acum": 6.37
+   "lucro_acum": 1.19
   },
   {
    "data": "2026-09-21",
    "sinais": 2,
    "lucro_dia": 2.2,
-   "lucro_acum": 8.57
+   "lucro_acum": 3.39
   },
   {
    "data": "2026-09-25",
    "sinais": 3,
    "lucro_dia": 1.95,
-   "lucro_acum": 10.52
+   "lucro_acum": 5.34
   },
   {
    "data": "2026-09-26",
    "sinais": 4,
    "lucro_dia": -1.63,
-   "lucro_acum": 8.89
+   "lucro_acum": 3.71
   },
   {
    "data": "2026-09-27",
-   "sinais": 2,
-   "lucro_dia": 0.15,
-   "lucro_acum": 9.04
+   "sinais": 1,
+   "lucro_dia": 1.15,
+   "lucro_acum": 4.86
   },
   {
    "data": "2026-09-28",
    "sinais": 1,
    "lucro_dia": -1.0,
-   "lucro_acum": 8.04
+   "lucro_acum": 3.86
   },
   {
    "data": "2026-09-30",
    "sinais": 1,
    "lucro_dia": 0.85,
-   "lucro_acum": 8.89
+   "lucro_acum": 4.71
   },
   {
    "data": "2026-10-03",
-   "sinais": 5,
-   "lucro_dia": -0.3,
-   "lucro_acum": 8.59
+   "sinais": 4,
+   "lucro_dia": 0.7,
+   "lucro_acum": 5.41
   },
   {
    "data": "2026-10-04",
-   "sinais": 4,
-   "lucro_dia": 0.58,
-   "lucro_acum": 9.16
+   "sinais": 3,
+   "lucro_dia": 1.58,
+   "lucro_acum": 6.99
   },
   {
    "data": "2026-10-05",
    "sinais": 2,
    "lucro_dia": 2.0,
-   "lucro_acum": 11.16
+   "lucro_acum": 8.99
   },
   {
    "data": "2026-10-09",
    "sinais": 4,
    "lucro_dia": 4.1,
-   "lucro_acum": 15.26
+   "lucro_acum": 13.09
   },
   {
    "data": "2026-10-10",
-   "sinais": 11,
-   "lucro_dia": 6.95,
-   "lucro_acum": 22.21
+   "sinais": 8,
+   "lucro_dia": 2.9,
+   "lucro_acum": 15.99
   },
   {
    "data": "2026-10-11",
-   "sinais": 7,
-   "lucro_dia": -3.0,
-   "lucro_acum": 19.21
+   "sinais": 6,
+   "lucro_dia": -2.0,
+   "lucro_acum": 13.99
   },
   {
    "data": "2026-10-12",
-   "sinais": 6,
-   "lucro_dia": 2.48,
-   "lucro_acum": 21.69
+   "sinais": 4,
+   "lucro_dia": 2.45,
+   "lucro_acum": 16.44
   },
   {
    "data": "2026-10-13",
-   "sinais": 3,
-   "lucro_dia": 1.21,
-   "lucro_acum": 22.9
+   "sinais": 2,
+   "lucro_dia": 2.21,
+   "lucro_acum": 18.65
   },
   {
    "data": "2026-10-14",
    "sinais": 2,
    "lucro_dia": -2.0,
-   "lucro_acum": 20.9
+   "lucro_acum": 16.65
   },
   {
    "data": "2026-10-16",
-   "sinais": 6,
-   "lucro_dia": -6.0,
-   "lucro_acum": 14.9
+   "sinais": 5,
+   "lucro_dia": -5.0,
+   "lucro_acum": 11.65
   },
   {
    "data": "2026-10-17",
-   "sinais": 8,
-   "lucro_dia": 2.65,
-   "lucro_acum": 17.55
+   "sinais": 6,
+   "lucro_dia": -1.35,
+   "lucro_acum": 10.3
   },
   {
    "data": "2026-10-18",
-   "sinais": 10,
-   "lucro_dia": -3.7,
-   "lucro_acum": 13.85
+   "sinais": 8,
+   "lucro_dia": -1.7,
+   "lucro_acum": 8.6
   },
   {
    "data": "2026-10-20",
    "sinais": 1,
    "lucro_dia": -1.0,
-   "lucro_acum": 12.85
+   "lucro_acum": 7.6
   },
   {
    "data": "2026-10-21",
    "sinais": 2,
    "lucro_dia": 0.3,
-   "lucro_acum": 13.15
+   "lucro_acum": 7.9
   },
   {
    "data": "2026-10-23",
-   "sinais": 3,
-   "lucro_dia": -0.7,
-   "lucro_acum": 12.45
+   "sinais": 2,
+   "lucro_dia": -2.0,
+   "lucro_acum": 5.9
   },
   {
    "data": "2026-10-24",
-   "sinais": 11,
-   "lucro_dia": -0.12,
-   "lucro_acum": 12.33
+   "sinais": 10,
+   "lucro_dia": 0.88,
+   "lucro_acum": 6.78
   },
   {
    "data": "2026-10-25",
-   "sinais": 6,
-   "lucro_dia": -0.95,
-   "lucro_acum": 11.38
+   "sinais": 5,
+   "lucro_dia": -3.2,
+   "lucro_acum": 3.58
   },
   {
    "data": "2026-10-26",
-   "sinais": 7,
-   "lucro_dia": -0.36,
-   "lucro_acum": 11.02
-  },
-  {
-   "data": "2026-10-27",
-   "sinais": 1,
-   "lucro_dia": -1.0,
-   "lucro_acum": 10.02
+   "sinais": 5,
+   "lucro_dia": -0.26,
+   "lucro_acum": 3.32
   },
   {
    "data": "2026-10-28",
-   "sinais": 7,
-   "lucro_dia": 1.21,
-   "lucro_acum": 11.23
-  },
-  {
-   "data": "2026-10-29",
-   "sinais": 1,
-   "lucro_dia": -1.0,
-   "lucro_acum": 10.23
-  },
-  {
-   "data": "2026-10-30",
-   "sinais": 1,
-   "lucro_dia": 1.75,
-   "lucro_acum": 11.98
+   "sinais": 6,
+   "lucro_dia": 2.21,
+   "lucro_acum": 5.53
   },
   {
    "data": "2026-10-31",
-   "sinais": 7,
-   "lucro_dia": -2.88,
-   "lucro_acum": 9.11
+   "sinais": 6,
+   "lucro_dia": -3.98,
+   "lucro_acum": 1.55
   },
   {
    "data": "2026-11-01",
    "sinais": 5,
    "lucro_dia": -0.8,
-   "lucro_acum": 8.31
+   "lucro_acum": 0.75
   },
   {
    "data": "2026-11-02",
    "sinais": 1,
    "lucro_dia": -1.0,
-   "lucro_acum": 7.31
+   "lucro_acum": -0.25
   },
   {
    "data": "2026-11-03",
    "sinais": 1,
    "lucro_dia": -1.0,
-   "lucro_acum": 6.31
+   "lucro_acum": -1.25
   },
   {
    "data": "2026-11-04",
    "sinais": 1,
    "lucro_dia": -1.0,
-   "lucro_acum": 5.31
+   "lucro_acum": -2.25
   },
   {
    "data": "2026-11-06",
    "sinais": 5,
    "lucro_dia": -0.95,
-   "lucro_acum": 4.36
+   "lucro_acum": -3.2
   },
   {
    "data": "2026-11-07",
-   "sinais": 5,
-   "lucro_dia": -0.15,
-   "lucro_acum": 4.21
+   "sinais": 3,
+   "lucro_dia": -0.9,
+   "lucro_acum": -4.1
   },
   {
    "data": "2026-11-08",
-   "sinais": 9,
-   "lucro_dia": 0.5,
-   "lucro_acum": 4.71
+   "sinais": 6,
+   "lucro_dia": 3.5,
+   "lucro_acum": -0.6
   },
   {
    "data": "2026-11-14",
    "sinais": 6,
    "lucro_dia": -1.72,
-   "lucro_acum": 2.99
+   "lucro_acum": -2.31
   },
   {
    "data": "2026-11-15",
    "sinais": 3,
    "lucro_dia": 0.87,
-   "lucro_acum": 3.86
+   "lucro_acum": -1.44
   },
   {
    "data": "2026-11-21",
-   "sinais": 10,
-   "lucro_dia": 2.67,
-   "lucro_acum": 6.53
+   "sinais": 7,
+   "lucro_dia": 3.17,
+   "lucro_acum": 1.73
   },
   {
    "data": "2026-11-22",
-   "sinais": 2,
-   "lucro_dia": 0.3,
-   "lucro_acum": 6.83
+   "sinais": 1,
+   "lucro_dia": 1.3,
+   "lucro_acum": 3.03
   },
   {
    "data": "2026-11-23",
-   "sinais": 5,
-   "lucro_dia": -2.83,
-   "lucro_acum": 4.0
+   "sinais": 4,
+   "lucro_dia": -1.83,
+   "lucro_acum": 1.2
   },
   {
    "data": "2026-11-24",
    "sinais": 1,
    "lucro_dia": 0.93,
-   "lucro_acum": 4.93
-  },
-  {
-   "data": "2026-11-26",
-   "sinais": 1,
-   "lucro_dia": -1.0,
-   "lucro_acum": 3.93
+   "lucro_acum": 2.13
   },
   {
    "data": "2026-11-27",
-   "sinais": 3,
-   "lucro_dia": 1.0,
-   "lucro_acum": 4.93
+   "sinais": 2,
+   "lucro_dia": -0.2,
+   "lucro_acum": 1.93
   },
   {
    "data": "2026-11-28",
    "sinais": 8,
    "lucro_dia": 4.38,
-   "lucro_acum": 9.31
+   "lucro_acum": 6.31
   },
   {
    "data": "2026-11-29",
    "sinais": 4,
    "lucro_dia": 1.87,
-   "lucro_acum": 11.18
+   "lucro_acum": 8.18
   }
  ],
  "serie_por_estrategia": {
@@ -1048,405 +1024,381 @@
    },
    {
     "data": "2026-08-10",
-    "sinais": 2,
-    "lucro_dia": 2.45,
-    "lucro_acum": 19.69
+    "sinais": 1,
+    "lucro_dia": 1.08,
+    "lucro_acum": 18.32
    },
    {
     "data": "2026-08-12",
     "sinais": 2,
     "lucro_dia": 1.97,
-    "lucro_acum": 21.66
+    "lucro_acum": 20.29
    },
    {
     "data": "2026-08-13",
     "sinais": 3,
     "lucro_dia": -3.0,
-    "lucro_acum": 18.66
+    "lucro_acum": 17.29
    },
    {
     "data": "2026-08-15",
     "sinais": 3,
     "lucro_dia": -0.8,
-    "lucro_acum": 17.86
+    "lucro_acum": 16.48
    },
    {
     "data": "2026-08-16",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": 16.86
+    "lucro_acum": 15.48
    },
    {
     "data": "2026-08-19",
     "sinais": 3,
     "lucro_dia": -3.0,
-    "lucro_acum": 13.86
+    "lucro_acum": 12.48
    },
    {
     "data": "2026-08-21",
     "sinais": 1,
     "lucro_dia": 1.38,
-    "lucro_acum": 15.23
+    "lucro_acum": 13.86
    },
    {
     "data": "2026-08-22",
     "sinais": 2,
     "lucro_dia": -2.0,
-    "lucro_acum": 13.23
+    "lucro_acum": 11.86
    },
    {
     "data": "2026-08-23",
     "sinais": 2,
     "lucro_dia": -2.0,
-    "lucro_acum": 11.23
+    "lucro_acum": 9.86
    },
    {
     "data": "2026-08-26",
     "sinais": 2,
     "lucro_dia": 1.89,
-    "lucro_acum": 13.12
+    "lucro_acum": 11.75
    },
    {
     "data": "2026-09-03",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": 12.12
+    "lucro_acum": 10.75
    },
    {
     "data": "2026-09-05",
     "sinais": 1,
     "lucro_dia": 1.14,
-    "lucro_acum": 13.27
+    "lucro_acum": 11.89
    },
    {
     "data": "2026-09-07",
     "sinais": 2,
     "lucro_dia": -2.0,
-    "lucro_acum": 11.27
+    "lucro_acum": 9.89
    },
    {
     "data": "2026-09-10",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": 10.27
+    "lucro_acum": 8.89
    },
    {
     "data": "2026-09-12",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": 9.27
+    "lucro_acum": 7.89
    },
    {
     "data": "2026-09-13",
     "sinais": 6,
     "lucro_dia": -2.52,
-    "lucro_acum": 6.74
+    "lucro_acum": 5.37
    },
    {
     "data": "2026-09-16",
     "sinais": 2,
     "lucro_dia": -0.27,
-    "lucro_acum": 6.47
+    "lucro_acum": 5.09
    },
    {
     "data": "2026-09-17",
     "sinais": 5,
     "lucro_dia": -1.04,
-    "lucro_acum": 5.43
+    "lucro_acum": 4.05
    },
    {
     "data": "2026-09-18",
     "sinais": 2,
     "lucro_dia": -0.15,
-    "lucro_acum": 5.28
+    "lucro_acum": 3.9
    },
    {
     "data": "2026-09-19",
-    "sinais": 7,
-    "lucro_dia": 2.0,
-    "lucro_acum": 7.28
+    "sinais": 4,
+    "lucro_dia": -1.8,
+    "lucro_acum": 2.1
    },
    {
     "data": "2026-09-20",
     "sinais": 11,
     "lucro_dia": -0.91,
-    "lucro_acum": 6.37
+    "lucro_acum": 1.19
    },
    {
     "data": "2026-09-21",
     "sinais": 2,
     "lucro_dia": 2.2,
-    "lucro_acum": 8.57
+    "lucro_acum": 3.39
    },
    {
     "data": "2026-09-25",
     "sinais": 3,
     "lucro_dia": 1.95,
-    "lucro_acum": 10.52
+    "lucro_acum": 5.34
    },
    {
     "data": "2026-09-26",
     "sinais": 4,
     "lucro_dia": -1.63,
-    "lucro_acum": 8.89
+    "lucro_acum": 3.71
    },
    {
     "data": "2026-09-27",
-    "sinais": 2,
-    "lucro_dia": 0.15,
-    "lucro_acum": 9.04
+    "sinais": 1,
+    "lucro_dia": 1.15,
+    "lucro_acum": 4.86
    },
    {
     "data": "2026-09-28",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": 8.04
+    "lucro_acum": 3.86
    },
    {
     "data": "2026-09-30",
     "sinais": 1,
     "lucro_dia": 0.85,
-    "lucro_acum": 8.89
+    "lucro_acum": 4.71
    },
    {
     "data": "2026-10-03",
-    "sinais": 5,
-    "lucro_dia": -0.3,
-    "lucro_acum": 8.59
+    "sinais": 4,
+    "lucro_dia": 0.7,
+    "lucro_acum": 5.41
    },
    {
     "data": "2026-10-04",
-    "sinais": 4,
-    "lucro_dia": 0.58,
-    "lucro_acum": 9.16
+    "sinais": 3,
+    "lucro_dia": 1.58,
+    "lucro_acum": 6.99
    },
    {
     "data": "2026-10-05",
     "sinais": 2,
     "lucro_dia": 2.0,
-    "lucro_acum": 11.16
+    "lucro_acum": 8.99
    },
    {
     "data": "2026-10-09",
     "sinais": 4,
     "lucro_dia": 4.1,
-    "lucro_acum": 15.26
+    "lucro_acum": 13.09
    },
    {
     "data": "2026-10-10",
-    "sinais": 11,
-    "lucro_dia": 6.95,
-    "lucro_acum": 22.21
+    "sinais": 8,
+    "lucro_dia": 2.9,
+    "lucro_acum": 15.99
    },
    {
     "data": "2026-10-11",
-    "sinais": 7,
-    "lucro_dia": -3.0,
-    "lucro_acum": 19.21
+    "sinais": 6,
+    "lucro_dia": -2.0,
+    "lucro_acum": 13.99
    },
    {
     "data": "2026-10-12",
-    "sinais": 6,
-    "lucro_dia": 2.48,
-    "lucro_acum": 21.69
+    "sinais": 4,
+    "lucro_dia": 2.45,
+    "lucro_acum": 16.44
    },
    {
     "data": "2026-10-13",
-    "sinais": 3,
-    "lucro_dia": 1.21,
-    "lucro_acum": 22.9
+    "sinais": 2,
+    "lucro_dia": 2.21,
+    "lucro_acum": 18.65
    },
    {
     "data": "2026-10-14",
     "sinais": 2,
     "lucro_dia": -2.0,
-    "lucro_acum": 20.9
+    "lucro_acum": 16.65
    },
    {
     "data": "2026-10-16",
-    "sinais": 6,
-    "lucro_dia": -6.0,
-    "lucro_acum": 14.9
+    "sinais": 5,
+    "lucro_dia": -5.0,
+    "lucro_acum": 11.65
    },
    {
     "data": "2026-10-17",
-    "sinais": 8,
-    "lucro_dia": 2.65,
-    "lucro_acum": 17.55
+    "sinais": 6,
+    "lucro_dia": -1.35,
+    "lucro_acum": 10.3
    },
    {
     "data": "2026-10-18",
-    "sinais": 10,
-    "lucro_dia": -3.7,
-    "lucro_acum": 13.85
+    "sinais": 8,
+    "lucro_dia": -1.7,
+    "lucro_acum": 8.6
    },
    {
     "data": "2026-10-20",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": 12.85
+    "lucro_acum": 7.6
    },
    {
     "data": "2026-10-21",
     "sinais": 2,
     "lucro_dia": 0.3,
-    "lucro_acum": 13.15
+    "lucro_acum": 7.9
    },
    {
     "data": "2026-10-23",
-    "sinais": 3,
-    "lucro_dia": -0.7,
-    "lucro_acum": 12.45
+    "sinais": 2,
+    "lucro_dia": -2.0,
+    "lucro_acum": 5.9
    },
    {
     "data": "2026-10-24",
-    "sinais": 11,
-    "lucro_dia": -0.12,
-    "lucro_acum": 12.33
+    "sinais": 10,
+    "lucro_dia": 0.88,
+    "lucro_acum": 6.78
    },
    {
     "data": "2026-10-25",
-    "sinais": 6,
-    "lucro_dia": -0.95,
-    "lucro_acum": 11.38
+    "sinais": 5,
+    "lucro_dia": -3.2,
+    "lucro_acum": 3.58
    },
    {
     "data": "2026-10-26",
-    "sinais": 7,
-    "lucro_dia": -0.36,
-    "lucro_acum": 11.02
-   },
-   {
-    "data": "2026-10-27",
-    "sinais": 1,
-    "lucro_dia": -1.0,
-    "lucro_acum": 10.02
+    "sinais": 5,
+    "lucro_dia": -0.26,
+    "lucro_acum": 3.32
    },
    {
     "data": "2026-10-28",
-    "sinais": 7,
-    "lucro_dia": 1.21,
-    "lucro_acum": 11.23
-   },
-   {
-    "data": "2026-10-29",
-    "sinais": 1,
-    "lucro_dia": -1.0,
-    "lucro_acum": 10.23
-   },
-   {
-    "data": "2026-10-30",
-    "sinais": 1,
-    "lucro_dia": 1.75,
-    "lucro_acum": 11.98
+    "sinais": 6,
+    "lucro_dia": 2.21,
+    "lucro_acum": 5.53
    },
    {
     "data": "2026-10-31",
-    "sinais": 7,
-    "lucro_dia": -2.88,
-    "lucro_acum": 9.11
+    "sinais": 6,
+    "lucro_dia": -3.98,
+    "lucro_acum": 1.55
    },
    {
     "data": "2026-11-01",
     "sinais": 5,
     "lucro_dia": -0.8,
-    "lucro_acum": 8.31
+    "lucro_acum": 0.75
    },
    {
     "data": "2026-11-02",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": 7.31
+    "lucro_acum": -0.25
    },
    {
     "data": "2026-11-03",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": 6.31
+    "lucro_acum": -1.25
    },
    {
     "data": "2026-11-04",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": 5.31
+    "lucro_acum": -2.25
    },
    {
     "data": "2026-11-06",
     "sinais": 5,
     "lucro_dia": -0.95,
-    "lucro_acum": 4.36
+    "lucro_acum": -3.2
    },
    {
     "data": "2026-11-07",
-    "sinais": 5,
-    "lucro_dia": -0.15,
-    "lucro_acum": 4.21
+    "sinais": 3,
+    "lucro_dia": -0.9,
+    "lucro_acum": -4.1
    },
    {
     "data": "2026-11-08",
-    "sinais": 9,
-    "lucro_dia": 0.5,
-    "lucro_acum": 4.71
+    "sinais": 6,
+    "lucro_dia": 3.5,
+    "lucro_acum": -0.6
    },
    {
     "data": "2026-11-14",
     "sinais": 6,
     "lucro_dia": -1.72,
-    "lucro_acum": 2.99
+    "lucro_acum": -2.31
    },
    {
     "data": "2026-11-15",
     "sinais": 3,
     "lucro_dia": 0.87,
-    "lucro_acum": 3.86
+    "lucro_acum": -1.44
    },
    {
     "data": "2026-11-21",
-    "sinais": 10,
-    "lucro_dia": 2.67,
-    "lucro_acum": 6.53
+    "sinais": 7,
+    "lucro_dia": 3.17,
+    "lucro_acum": 1.73
    },
    {
     "data": "2026-11-22",
-    "sinais": 2,
-    "lucro_dia": 0.3,
-    "lucro_acum": 6.83
+    "sinais": 1,
+    "lucro_dia": 1.3,
+    "lucro_acum": 3.03
    },
    {
     "data": "2026-11-23",
-    "sinais": 5,
-    "lucro_dia": -2.83,
-    "lucro_acum": 4.0
+    "sinais": 4,
+    "lucro_dia": -1.83,
+    "lucro_acum": 1.2
    },
    {
     "data": "2026-11-24",
     "sinais": 1,
     "lucro_dia": 0.93,
-    "lucro_acum": 4.93
-   },
-   {
-    "data": "2026-11-26",
-    "sinais": 1,
-    "lucro_dia": -1.0,
-    "lucro_acum": 3.93
+    "lucro_acum": 2.13
    },
    {
     "data": "2026-11-27",
-    "sinais": 3,
-    "lucro_dia": 1.0,
-    "lucro_acum": 4.93
+    "sinais": 2,
+    "lucro_dia": -0.2,
+    "lucro_acum": 1.93
    },
    {
     "data": "2026-11-28",
     "sinais": 8,
     "lucro_dia": 4.38,
-    "lucro_acum": 9.31
+    "lucro_acum": 6.31
    },
    {
     "data": "2026-11-29",
     "sinais": 4,
     "lucro_dia": 1.87,
-    "lucro_acum": 11.18
+    "lucro_acum": 8.18
    }
   ],
   "Golos (arquivo)": [
@@ -1568,327 +1520,291 @@
    },
    {
     "data": "2026-08-10",
-    "sinais": 2,
-    "lucro_dia": 2.45,
-    "lucro_acum": -2.26
+    "sinais": 1,
+    "lucro_dia": 1.08,
+    "lucro_acum": -3.63
    },
    {
     "data": "2026-08-15",
     "sinais": 3,
     "lucro_dia": -0.8,
-    "lucro_acum": -3.06
+    "lucro_acum": -4.43
    },
    {
     "data": "2026-08-16",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": -4.06
+    "lucro_acum": -5.43
    },
    {
     "data": "2026-08-19",
     "sinais": 2,
     "lucro_dia": -2.0,
-    "lucro_acum": -6.06
+    "lucro_acum": -7.43
    },
    {
     "data": "2026-08-21",
     "sinais": 1,
     "lucro_dia": 1.38,
-    "lucro_acum": -4.68
+    "lucro_acum": -6.06
    },
    {
     "data": "2026-08-22",
     "sinais": 2,
     "lucro_dia": -2.0,
-    "lucro_acum": -6.68
+    "lucro_acum": -8.06
    },
    {
     "data": "2026-08-23",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": -7.68
+    "lucro_acum": -9.06
    },
    {
     "data": "2026-09-13",
     "sinais": 3,
     "lucro_dia": -1.52,
-    "lucro_acum": -9.21
+    "lucro_acum": -10.58
    },
    {
     "data": "2026-09-16",
     "sinais": 2,
     "lucro_dia": -0.27,
-    "lucro_acum": -9.48
+    "lucro_acum": -10.86
    },
    {
     "data": "2026-09-17",
     "sinais": 1,
     "lucro_dia": 1.05,
-    "lucro_acum": -8.43
+    "lucro_acum": -9.81
    },
    {
     "data": "2026-09-18",
     "sinais": 1,
     "lucro_dia": 0.85,
-    "lucro_acum": -7.58
+    "lucro_acum": -8.96
    },
    {
     "data": "2026-09-19",
-    "sinais": 7,
-    "lucro_dia": 2.0,
-    "lucro_acum": -5.58
+    "sinais": 4,
+    "lucro_dia": -1.8,
+    "lucro_acum": -10.76
    },
    {
     "data": "2026-09-20",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": -6.58
+    "lucro_acum": -11.76
    },
    {
     "data": "2026-09-26",
     "sinais": 2,
     "lucro_dia": -2.0,
-    "lucro_acum": -8.58
+    "lucro_acum": -13.76
    },
    {
     "data": "2026-09-27",
-    "sinais": 2,
-    "lucro_dia": 0.15,
-    "lucro_acum": -8.43
+    "sinais": 1,
+    "lucro_dia": 1.15,
+    "lucro_acum": -12.61
    },
    {
     "data": "2026-09-28",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": -9.43
+    "lucro_acum": -13.61
    },
    {
     "data": "2026-09-30",
     "sinais": 1,
     "lucro_dia": 0.85,
-    "lucro_acum": -8.58
+    "lucro_acum": -12.76
    },
    {
     "data": "2026-10-03",
-    "sinais": 5,
-    "lucro_dia": -0.3,
-    "lucro_acum": -8.88
+    "sinais": 4,
+    "lucro_dia": 0.7,
+    "lucro_acum": -12.06
    },
    {
     "data": "2026-10-04",
-    "sinais": 4,
-    "lucro_dia": 0.58,
-    "lucro_acum": -8.31
+    "sinais": 3,
+    "lucro_dia": 1.58,
+    "lucro_acum": -10.48
    },
    {
     "data": "2026-10-05",
     "sinais": 1,
     "lucro_dia": 0.9,
-    "lucro_acum": -7.41
+    "lucro_acum": -9.58
    },
    {
     "data": "2026-10-09",
     "sinais": 4,
     "lucro_dia": 4.1,
-    "lucro_acum": -3.31
+    "lucro_acum": -5.48
    },
    {
     "data": "2026-10-10",
-    "sinais": 11,
-    "lucro_dia": 6.95,
-    "lucro_acum": 3.64
+    "sinais": 8,
+    "lucro_dia": 2.9,
+    "lucro_acum": -2.58
    },
    {
     "data": "2026-10-11",
-    "sinais": 2,
-    "lucro_dia": -2.0,
-    "lucro_acum": 1.64
+    "sinais": 1,
+    "lucro_dia": -1.0,
+    "lucro_acum": -3.58
    },
    {
     "data": "2026-10-12",
-    "sinais": 6,
-    "lucro_dia": 2.48,
-    "lucro_acum": 4.12
+    "sinais": 4,
+    "lucro_dia": 2.45,
+    "lucro_acum": -1.13
    },
    {
     "data": "2026-10-13",
-    "sinais": 3,
-    "lucro_dia": 1.21,
-    "lucro_acum": 5.33
+    "sinais": 2,
+    "lucro_dia": 2.21,
+    "lucro_acum": 1.08
    },
    {
     "data": "2026-10-14",
     "sinais": 2,
     "lucro_dia": -2.0,
-    "lucro_acum": 3.33
+    "lucro_acum": -0.92
    },
    {
     "data": "2026-10-16",
-    "sinais": 6,
-    "lucro_dia": -6.0,
-    "lucro_acum": -2.67
+    "sinais": 5,
+    "lucro_dia": -5.0,
+    "lucro_acum": -5.92
    },
    {
     "data": "2026-10-17",
-    "sinais": 8,
-    "lucro_dia": 2.65,
-    "lucro_acum": -0.02
+    "sinais": 6,
+    "lucro_dia": -1.35,
+    "lucro_acum": -7.27
    },
    {
     "data": "2026-10-18",
-    "sinais": 10,
-    "lucro_dia": -3.7,
-    "lucro_acum": -3.72
+    "sinais": 8,
+    "lucro_dia": -1.7,
+    "lucro_acum": -8.97
    },
    {
     "data": "2026-10-20",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": -4.72
+    "lucro_acum": -9.97
    },
    {
     "data": "2026-10-21",
     "sinais": 1,
     "lucro_dia": 1.3,
-    "lucro_acum": -3.42
+    "lucro_acum": -8.67
    },
    {
     "data": "2026-10-23",
-    "sinais": 3,
-    "lucro_dia": -0.7,
-    "lucro_acum": -4.12
+    "sinais": 2,
+    "lucro_dia": -2.0,
+    "lucro_acum": -10.67
    },
    {
     "data": "2026-10-24",
-    "sinais": 11,
-    "lucro_dia": -0.12,
-    "lucro_acum": -4.24
+    "sinais": 10,
+    "lucro_dia": 0.88,
+    "lucro_acum": -9.79
    },
    {
     "data": "2026-10-25",
-    "sinais": 5,
-    "lucro_dia": 0.05,
-    "lucro_acum": -4.19
+    "sinais": 4,
+    "lucro_dia": -2.2,
+    "lucro_acum": -11.99
    },
    {
     "data": "2026-10-26",
-    "sinais": 4,
-    "lucro_dia": -2.1,
-    "lucro_acum": -6.29
-   },
-   {
-    "data": "2026-10-27",
-    "sinais": 1,
-    "lucro_dia": -1.0,
-    "lucro_acum": -7.29
+    "sinais": 2,
+    "lucro_dia": -2.0,
+    "lucro_acum": -13.99
    },
    {
     "data": "2026-10-28",
-    "sinais": 2,
-    "lucro_dia": -2.0,
-    "lucro_acum": -9.29
-   },
-   {
-    "data": "2026-10-29",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": -10.29
-   },
-   {
-    "data": "2026-10-30",
-    "sinais": 1,
-    "lucro_dia": 1.75,
-    "lucro_acum": -8.54
+    "lucro_acum": -14.99
    },
    {
     "data": "2026-10-31",
-    "sinais": 6,
-    "lucro_dia": -1.88,
-    "lucro_acum": -10.42
+    "sinais": 5,
+    "lucro_dia": -2.98,
+    "lucro_acum": -17.96
    },
    {
     "data": "2026-11-01",
     "sinais": 5,
     "lucro_dia": -0.8,
-    "lucro_acum": -11.22
+    "lucro_acum": -18.77
    },
    {
     "data": "2026-11-02",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": -12.22
+    "lucro_acum": -19.77
    },
    {
     "data": "2026-11-03",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": -13.22
+    "lucro_acum": -20.77
    },
    {
     "data": "2026-11-04",
     "sinais": 1,
     "lucro_dia": -1.0,
-    "lucro_acum": -14.22
-   },
-   {
-    "data": "2026-11-07",
-    "sinais": 2,
-    "lucro_dia": 0.75,
-    "lucro_acum": -13.47
+    "lucro_acum": -21.77
    },
    {
     "data": "2026-11-08",
-    "sinais": 9,
-    "lucro_dia": 0.5,
-    "lucro_acum": -12.97
+    "sinais": 6,
+    "lucro_dia": 3.5,
+    "lucro_acum": -18.27
    },
    {
     "data": "2026-11-14",
     "sinais": 2,
     "lucro_dia": -2.0,
-    "lucro_acum": -14.97
+    "lucro_acum": -20.27
    },
    {
     "data": "2026-11-21",
-    "sinais": 8,
-    "lucro_dia": 2.38,
-    "lucro_acum": -12.59
+    "sinais": 5,
+    "lucro_dia": 2.88,
+    "lucro_acum": -17.39
    },
    {
     "data": "2026-11-22",
-    "sinais": 2,
-    "lucro_dia": 0.3,
-    "lucro_acum": -12.29
-   },
-   {
-    "data": "2026-11-23",
     "sinais": 1,
-    "lucro_dia": -1.0,
-    "lucro_acum": -13.29
-   },
-   {
-    "data": "2026-11-26",
-    "sinais": 1,
-    "lucro_dia": -1.0,
-    "lucro_acum": -14.29
+    "lucro_dia": 1.3,
+    "lucro_acum": -16.09
    },
    {
     "data": "2026-11-27",
-    "sinais": 2,
-    "lucro_dia": 2.0,
-    "lucro_acum": -12.29
+    "sinais": 1,
+    "lucro_dia": 0.8,
+    "lucro_acum": -15.29
    },
    {
     "data": "2026-11-28",
     "sinais": 7,
     "lucro_dia": 5.38,
-    "lucro_acum": -6.92
+    "lucro_acum": -9.91
    },
    {
     "data": "2026-11-29",
     "sinais": 2,
     "lucro_dia": 0.05,
-    "lucro_acum": -6.87
+    "lucro_acum": -9.86
    }
   ],
   "Sharp Pick": [
@@ -2277,10 +2193,10 @@
    "geral": {
     "inicio": "2026-06-06",
     "fim": "2026-11-29",
-    "sinais": 472,
-    "sinais_financeiros": 456,
-    "ganhos": 227,
-    "perdidos": 224,
+    "sinais": 431,
+    "sinais_financeiros": 415,
+    "ganhos": 209,
+    "perdidos": 201,
     "push": 5,
     "pendentes": 0,
     "condicionais": 16,
@@ -2288,9 +2204,9 @@
     "condicionais_perdidos": 9,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 50.3,
-    "lucro_u": 11.18,
-    "roi": 2.5,
+    "wr": 51.0,
+    "lucro_u": 8.18,
+    "roi": 2.0,
     "por_estrategia": {
      "Golos (arquivo)": {
       "n": 31,
@@ -2319,17 +2235,17 @@
       "wr": 52.4
      },
      "Golos 2ª Parte": {
-      "n": 231,
-      "g": 98,
-      "p": 117,
-      "lucro": -6.86,
+      "n": 190,
+      "g": 80,
+      "p": 94,
+      "lucro": -9.86,
       "condicionais": 16,
       "condicionais_g": 7,
       "condicionais_p": 9,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 215,
-      "wr": 45.6
+      "n_financeiros": 174,
+      "wr": 46.0
      }
     }
    },
@@ -2374,10 +2290,10 @@
    "mensal": {
     "inicio": "2026-11-01",
     "fim": "2026-11-30",
-    "sinais": 70,
-    "sinais_financeiros": 70,
-    "ganhos": 35,
-    "perdidos": 35,
+    "sinais": 58,
+    "sinais_financeiros": 58,
+    "ganhos": 32,
+    "perdidos": 26,
     "push": 0,
     "pendentes": 0,
     "condicionais": 0,
@@ -2385,22 +2301,22 @@
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 50.0,
-    "lucro_u": 2.07,
-    "roi": 3.0,
+    "wr": 55.2,
+    "lucro_u": 6.62,
+    "roi": 11.4,
     "por_estrategia": {
      "Golos 2ª Parte": {
-      "n": 44,
-      "g": 23,
-      "p": 21,
-      "lucro": 3.55,
+      "n": 32,
+      "g": 20,
+      "p": 12,
+      "lucro": 8.1,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 44,
-      "wr": 52.3
+      "n_financeiros": 32,
+      "wr": 62.5
      },
      "Sharp Pick": {
       "n": 26,
@@ -2642,412 +2558,388 @@
     },
     {
      "data": "2026-08-10",
-     "sinais": 2,
-     "lucro_dia": 2.45,
-     "lucro_acum": 19.69
+     "sinais": 1,
+     "lucro_dia": 1.08,
+     "lucro_acum": 18.32
     },
     {
      "data": "2026-08-12",
      "sinais": 2,
      "lucro_dia": 1.97,
-     "lucro_acum": 21.66
+     "lucro_acum": 20.29
     },
     {
      "data": "2026-08-13",
      "sinais": 3,
      "lucro_dia": -3.0,
-     "lucro_acum": 18.66
+     "lucro_acum": 17.29
     },
     {
      "data": "2026-08-15",
      "sinais": 3,
      "lucro_dia": -0.8,
-     "lucro_acum": 17.86
+     "lucro_acum": 16.48
     },
     {
      "data": "2026-08-16",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": 16.86
+     "lucro_acum": 15.48
     },
     {
      "data": "2026-08-19",
      "sinais": 3,
      "lucro_dia": -3.0,
-     "lucro_acum": 13.86
+     "lucro_acum": 12.48
     },
     {
      "data": "2026-08-21",
      "sinais": 1,
      "lucro_dia": 1.38,
-     "lucro_acum": 15.23
+     "lucro_acum": 13.86
     },
     {
      "data": "2026-08-22",
      "sinais": 2,
      "lucro_dia": -2.0,
-     "lucro_acum": 13.23
+     "lucro_acum": 11.86
     },
     {
      "data": "2026-08-23",
      "sinais": 2,
      "lucro_dia": -2.0,
-     "lucro_acum": 11.23
+     "lucro_acum": 9.86
     },
     {
      "data": "2026-08-26",
      "sinais": 2,
      "lucro_dia": 1.89,
-     "lucro_acum": 13.12
+     "lucro_acum": 11.75
     },
     {
      "data": "2026-09-03",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": 12.12
+     "lucro_acum": 10.75
     },
     {
      "data": "2026-09-05",
      "sinais": 1,
      "lucro_dia": 1.14,
-     "lucro_acum": 13.27
+     "lucro_acum": 11.89
     },
     {
      "data": "2026-09-07",
      "sinais": 2,
      "lucro_dia": -2.0,
-     "lucro_acum": 11.27
+     "lucro_acum": 9.89
     },
     {
      "data": "2026-09-10",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": 10.27
+     "lucro_acum": 8.89
     },
     {
      "data": "2026-09-12",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": 9.27
+     "lucro_acum": 7.89
     },
     {
      "data": "2026-09-13",
      "sinais": 6,
      "lucro_dia": -2.52,
-     "lucro_acum": 6.74
+     "lucro_acum": 5.37
     },
     {
      "data": "2026-09-16",
      "sinais": 2,
      "lucro_dia": -0.27,
-     "lucro_acum": 6.47
+     "lucro_acum": 5.09
     },
     {
      "data": "2026-09-17",
      "sinais": 5,
      "lucro_dia": -1.04,
-     "lucro_acum": 5.43
+     "lucro_acum": 4.05
     },
     {
      "data": "2026-09-18",
      "sinais": 2,
      "lucro_dia": -0.15,
-     "lucro_acum": 5.28
+     "lucro_acum": 3.9
     },
     {
      "data": "2026-09-19",
-     "sinais": 7,
-     "lucro_dia": 2.0,
-     "lucro_acum": 7.28
+     "sinais": 4,
+     "lucro_dia": -1.8,
+     "lucro_acum": 2.1
     },
     {
      "data": "2026-09-20",
      "sinais": 11,
      "lucro_dia": -0.91,
-     "lucro_acum": 6.37
+     "lucro_acum": 1.19
     },
     {
      "data": "2026-09-21",
      "sinais": 2,
      "lucro_dia": 2.2,
-     "lucro_acum": 8.57
+     "lucro_acum": 3.39
     },
     {
      "data": "2026-09-25",
      "sinais": 3,
      "lucro_dia": 1.95,
-     "lucro_acum": 10.52
+     "lucro_acum": 5.34
     },
     {
      "data": "2026-09-26",
      "sinais": 4,
      "lucro_dia": -1.63,
-     "lucro_acum": 8.89
+     "lucro_acum": 3.71
     },
     {
      "data": "2026-09-27",
-     "sinais": 2,
-     "lucro_dia": 0.15,
-     "lucro_acum": 9.04
+     "sinais": 1,
+     "lucro_dia": 1.15,
+     "lucro_acum": 4.86
     },
     {
      "data": "2026-09-28",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": 8.04
+     "lucro_acum": 3.86
     },
     {
      "data": "2026-09-30",
      "sinais": 1,
      "lucro_dia": 0.85,
-     "lucro_acum": 8.89
+     "lucro_acum": 4.71
     },
     {
      "data": "2026-10-03",
-     "sinais": 5,
-     "lucro_dia": -0.3,
-     "lucro_acum": 8.59
+     "sinais": 4,
+     "lucro_dia": 0.7,
+     "lucro_acum": 5.41
     },
     {
      "data": "2026-10-04",
-     "sinais": 4,
-     "lucro_dia": 0.58,
-     "lucro_acum": 9.16
+     "sinais": 3,
+     "lucro_dia": 1.58,
+     "lucro_acum": 6.99
     },
     {
      "data": "2026-10-05",
      "sinais": 2,
      "lucro_dia": 2.0,
-     "lucro_acum": 11.16
+     "lucro_acum": 8.99
     },
     {
      "data": "2026-10-09",
      "sinais": 4,
      "lucro_dia": 4.1,
-     "lucro_acum": 15.26
+     "lucro_acum": 13.09
     },
     {
      "data": "2026-10-10",
-     "sinais": 11,
-     "lucro_dia": 6.95,
-     "lucro_acum": 22.21
+     "sinais": 8,
+     "lucro_dia": 2.9,
+     "lucro_acum": 15.99
     },
     {
      "data": "2026-10-11",
-     "sinais": 7,
-     "lucro_dia": -3.0,
-     "lucro_acum": 19.21
+     "sinais": 6,
+     "lucro_dia": -2.0,
+     "lucro_acum": 13.99
     },
     {
      "data": "2026-10-12",
-     "sinais": 6,
-     "lucro_dia": 2.48,
-     "lucro_acum": 21.69
+     "sinais": 4,
+     "lucro_dia": 2.45,
+     "lucro_acum": 16.44
     },
     {
      "data": "2026-10-13",
-     "sinais": 3,
-     "lucro_dia": 1.21,
-     "lucro_acum": 22.9
+     "sinais": 2,
+     "lucro_dia": 2.21,
+     "lucro_acum": 18.65
     },
     {
      "data": "2026-10-14",
      "sinais": 2,
      "lucro_dia": -2.0,
-     "lucro_acum": 20.9
+     "lucro_acum": 16.65
     },
     {
      "data": "2026-10-16",
-     "sinais": 6,
-     "lucro_dia": -6.0,
-     "lucro_acum": 14.9
+     "sinais": 5,
+     "lucro_dia": -5.0,
+     "lucro_acum": 11.65
     },
     {
      "data": "2026-10-17",
-     "sinais": 8,
-     "lucro_dia": 2.65,
-     "lucro_acum": 17.55
+     "sinais": 6,
+     "lucro_dia": -1.35,
+     "lucro_acum": 10.3
     },
     {
      "data": "2026-10-18",
-     "sinais": 10,
-     "lucro_dia": -3.7,
-     "lucro_acum": 13.85
+     "sinais": 8,
+     "lucro_dia": -1.7,
+     "lucro_acum": 8.6
     },
     {
      "data": "2026-10-20",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": 12.85
+     "lucro_acum": 7.6
     },
     {
      "data": "2026-10-21",
      "sinais": 2,
      "lucro_dia": 0.3,
-     "lucro_acum": 13.15
+     "lucro_acum": 7.9
     },
     {
      "data": "2026-10-23",
-     "sinais": 3,
-     "lucro_dia": -0.7,
-     "lucro_acum": 12.45
+     "sinais": 2,
+     "lucro_dia": -2.0,
+     "lucro_acum": 5.9
     },
     {
      "data": "2026-10-24",
-     "sinais": 11,
-     "lucro_dia": -0.12,
-     "lucro_acum": 12.33
+     "sinais": 10,
+     "lucro_dia": 0.88,
+     "lucro_acum": 6.78
     },
     {
      "data": "2026-10-25",
-     "sinais": 6,
-     "lucro_dia": -0.95,
-     "lucro_acum": 11.38
+     "sinais": 5,
+     "lucro_dia": -3.2,
+     "lucro_acum": 3.58
     },
     {
      "data": "2026-10-26",
-     "sinais": 7,
-     "lucro_dia": -0.36,
-     "lucro_acum": 11.02
-    },
-    {
-     "data": "2026-10-27",
-     "sinais": 1,
-     "lucro_dia": -1.0,
-     "lucro_acum": 10.02
+     "sinais": 5,
+     "lucro_dia": -0.26,
+     "lucro_acum": 3.32
     },
     {
      "data": "2026-10-28",
-     "sinais": 7,
-     "lucro_dia": 1.21,
-     "lucro_acum": 11.23
-    },
-    {
-     "data": "2026-10-29",
-     "sinais": 1,
-     "lucro_dia": -1.0,
-     "lucro_acum": 10.23
-    },
-    {
-     "data": "2026-10-30",
-     "sinais": 1,
-     "lucro_dia": 1.75,
-     "lucro_acum": 11.98
+     "sinais": 6,
+     "lucro_dia": 2.21,
+     "lucro_acum": 5.53
     },
     {
      "data": "2026-10-31",
-     "sinais": 7,
-     "lucro_dia": -2.88,
-     "lucro_acum": 9.11
+     "sinais": 6,
+     "lucro_dia": -3.98,
+     "lucro_acum": 1.55
     },
     {
      "data": "2026-11-01",
      "sinais": 5,
      "lucro_dia": -0.8,
-     "lucro_acum": 8.31
+     "lucro_acum": 0.75
     },
     {
      "data": "2026-11-02",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": 7.31
+     "lucro_acum": -0.25
     },
     {
      "data": "2026-11-03",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": 6.31
+     "lucro_acum": -1.25
     },
     {
      "data": "2026-11-04",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": 5.31
+     "lucro_acum": -2.25
     },
     {
      "data": "2026-11-06",
      "sinais": 5,
      "lucro_dia": -0.95,
-     "lucro_acum": 4.36
+     "lucro_acum": -3.2
     },
     {
      "data": "2026-11-07",
-     "sinais": 5,
-     "lucro_dia": -0.15,
-     "lucro_acum": 4.21
+     "sinais": 3,
+     "lucro_dia": -0.9,
+     "lucro_acum": -4.1
     },
     {
      "data": "2026-11-08",
-     "sinais": 9,
-     "lucro_dia": 0.5,
-     "lucro_acum": 4.71
+     "sinais": 6,
+     "lucro_dia": 3.5,
+     "lucro_acum": -0.6
     },
     {
      "data": "2026-11-14",
      "sinais": 6,
      "lucro_dia": -1.72,
-     "lucro_acum": 2.99
+     "lucro_acum": -2.31
     },
     {
      "data": "2026-11-15",
      "sinais": 3,
      "lucro_dia": 0.87,
-     "lucro_acum": 3.86
+     "lucro_acum": -1.44
     },
     {
      "data": "2026-11-21",
-     "sinais": 10,
-     "lucro_dia": 2.67,
-     "lucro_acum": 6.53
+     "sinais": 7,
+     "lucro_dia": 3.17,
+     "lucro_acum": 1.73
     },
     {
      "data": "2026-11-22",
-     "sinais": 2,
-     "lucro_dia": 0.3,
-     "lucro_acum": 6.83
+     "sinais": 1,
+     "lucro_dia": 1.3,
+     "lucro_acum": 3.03
     },
     {
      "data": "2026-11-23",
-     "sinais": 5,
-     "lucro_dia": -2.83,
-     "lucro_acum": 4.0
+     "sinais": 4,
+     "lucro_dia": -1.83,
+     "lucro_acum": 1.2
     },
     {
      "data": "2026-11-24",
      "sinais": 1,
      "lucro_dia": 0.93,
-     "lucro_acum": 4.93
-    },
-    {
-     "data": "2026-11-26",
-     "sinais": 1,
-     "lucro_dia": -1.0,
-     "lucro_acum": 3.93
+     "lucro_acum": 2.13
     },
     {
      "data": "2026-11-27",
-     "sinais": 3,
-     "lucro_dia": 1.0,
-     "lucro_acum": 4.93
+     "sinais": 2,
+     "lucro_dia": -0.2,
+     "lucro_acum": 1.93
     },
     {
      "data": "2026-11-28",
      "sinais": 8,
      "lucro_dia": 4.38,
-     "lucro_acum": 9.31
+     "lucro_acum": 6.31
     },
     {
      "data": "2026-11-29",
      "sinais": 4,
      "lucro_dia": 1.87,
-     "lucro_acum": 11.18
+     "lucro_acum": 8.18
     }
    ],
    "streak_atual": 0,
    "streak_melhor": 10,
    "forma": [
-    "perdido",
     "ganho",
+    "perdido",
     "ganho",
     "ganho",
     "ganho",
@@ -3064,8 +2956,8 @@
    ],
    "melhor_dia": 8.35,
    "melhor_dia_data": "2026-06-07",
-   "maior_odd": 3.25,
-   "dias_verde_pct": 43.3
+   "maior_odd": 3.1,
+   "dias_verde_pct": 43.0
   },
   "Golos (arquivo)": {
    "geral": {
@@ -3206,10 +3098,10 @@
    "geral": {
     "inicio": "2026-06-06",
     "fim": "2026-11-29",
-    "sinais": 231,
-    "sinais_financeiros": 215,
-    "ganhos": 98,
-    "perdidos": 117,
+    "sinais": 190,
+    "sinais_financeiros": 174,
+    "ganhos": 80,
+    "perdidos": 94,
     "push": 0,
     "pendentes": 0,
     "condicionais": 16,
@@ -3217,22 +3109,22 @@
     "condicionais_perdidos": 9,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 45.6,
-    "lucro_u": -6.86,
-    "roi": -3.2,
+    "wr": 46.0,
+    "lucro_u": -9.86,
+    "roi": -5.7,
     "por_estrategia": {
      "Golos 2ª Parte": {
-      "n": 231,
-      "g": 98,
-      "p": 117,
-      "lucro": -6.86,
+      "n": 190,
+      "g": 80,
+      "p": 94,
+      "lucro": -9.86,
       "condicionais": 16,
       "condicionais_g": 7,
       "condicionais_p": 9,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 215,
-      "wr": 45.6
+      "n_financeiros": 174,
+      "wr": 46.0
      }
     }
    },
@@ -3277,10 +3169,10 @@
    "mensal": {
     "inicio": "2026-11-01",
     "fim": "2026-11-30",
-    "sinais": 44,
-    "sinais_financeiros": 44,
-    "ganhos": 23,
-    "perdidos": 21,
+    "sinais": 32,
+    "sinais_financeiros": 32,
+    "ganhos": 20,
+    "perdidos": 12,
     "push": 0,
     "pendentes": 0,
     "condicionais": 0,
@@ -3288,22 +3180,22 @@
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 52.3,
-    "lucro_u": 3.55,
-    "roi": 8.1,
+    "wr": 62.5,
+    "lucro_u": 8.1,
+    "roi": 25.3,
     "por_estrategia": {
      "Golos 2ª Parte": {
-      "n": 44,
-      "g": 23,
-      "p": 21,
-      "lucro": 3.55,
+      "n": 32,
+      "g": 20,
+      "p": 12,
+      "lucro": 8.1,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
-      "n_financeiros": 44,
-      "wr": 52.3
+      "n_financeiros": 32,
+      "wr": 62.5
      }
     }
    },
@@ -3406,336 +3298,300 @@
     },
     {
      "data": "2026-08-10",
-     "sinais": 2,
-     "lucro_dia": 2.45,
-     "lucro_acum": -2.26
+     "sinais": 1,
+     "lucro_dia": 1.08,
+     "lucro_acum": -3.63
     },
     {
      "data": "2026-08-15",
      "sinais": 3,
      "lucro_dia": -0.8,
-     "lucro_acum": -3.06
+     "lucro_acum": -4.43
     },
     {
      "data": "2026-08-16",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": -4.06
+     "lucro_acum": -5.43
     },
     {
      "data": "2026-08-19",
      "sinais": 2,
      "lucro_dia": -2.0,
-     "lucro_acum": -6.06
+     "lucro_acum": -7.43
     },
     {
      "data": "2026-08-21",
      "sinais": 1,
      "lucro_dia": 1.38,
-     "lucro_acum": -4.68
+     "lucro_acum": -6.06
     },
     {
      "data": "2026-08-22",
      "sinais": 2,
      "lucro_dia": -2.0,
-     "lucro_acum": -6.68
+     "lucro_acum": -8.06
     },
     {
      "data": "2026-08-23",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": -7.68
+     "lucro_acum": -9.06
     },
     {
      "data": "2026-09-13",
      "sinais": 3,
      "lucro_dia": -1.52,
-     "lucro_acum": -9.21
+     "lucro_acum": -10.58
     },
     {
      "data": "2026-09-16",
      "sinais": 2,
      "lucro_dia": -0.27,
-     "lucro_acum": -9.48
+     "lucro_acum": -10.86
     },
     {
      "data": "2026-09-17",
      "sinais": 1,
      "lucro_dia": 1.05,
-     "lucro_acum": -8.43
+     "lucro_acum": -9.81
     },
     {
      "data": "2026-09-18",
      "sinais": 1,
      "lucro_dia": 0.85,
-     "lucro_acum": -7.58
+     "lucro_acum": -8.96
     },
     {
      "data": "2026-09-19",
-     "sinais": 7,
-     "lucro_dia": 2.0,
-     "lucro_acum": -5.58
+     "sinais": 4,
+     "lucro_dia": -1.8,
+     "lucro_acum": -10.76
     },
     {
      "data": "2026-09-20",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": -6.58
+     "lucro_acum": -11.76
     },
     {
      "data": "2026-09-26",
      "sinais": 2,
      "lucro_dia": -2.0,
-     "lucro_acum": -8.58
+     "lucro_acum": -13.76
     },
     {
      "data": "2026-09-27",
-     "sinais": 2,
-     "lucro_dia": 0.15,
-     "lucro_acum": -8.43
+     "sinais": 1,
+     "lucro_dia": 1.15,
+     "lucro_acum": -12.61
     },
     {
      "data": "2026-09-28",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": -9.43
+     "lucro_acum": -13.61
     },
     {
      "data": "2026-09-30",
      "sinais": 1,
      "lucro_dia": 0.85,
-     "lucro_acum": -8.58
+     "lucro_acum": -12.76
     },
     {
      "data": "2026-10-03",
-     "sinais": 5,
-     "lucro_dia": -0.3,
-     "lucro_acum": -8.88
+     "sinais": 4,
+     "lucro_dia": 0.7,
+     "lucro_acum": -12.06
     },
     {
      "data": "2026-10-04",
-     "sinais": 4,
-     "lucro_dia": 0.58,
-     "lucro_acum": -8.31
+     "sinais": 3,
+     "lucro_dia": 1.58,
+     "lucro_acum": -10.48
     },
     {
      "data": "2026-10-05",
      "sinais": 1,
      "lucro_dia": 0.9,
-     "lucro_acum": -7.41
+     "lucro_acum": -9.58
     },
     {
      "data": "2026-10-09",
      "sinais": 4,
      "lucro_dia": 4.1,
-     "lucro_acum": -3.31
+     "lucro_acum": -5.48
     },
     {
      "data": "2026-10-10",
-     "sinais": 11,
-     "lucro_dia": 6.95,
-     "lucro_acum": 3.64
+     "sinais": 8,
+     "lucro_dia": 2.9,
+     "lucro_acum": -2.58
     },
     {
      "data": "2026-10-11",
-     "sinais": 2,
-     "lucro_dia": -2.0,
-     "lucro_acum": 1.64
+     "sinais": 1,
+     "lucro_dia": -1.0,
+     "lucro_acum": -3.58
     },
     {
      "data": "2026-10-12",
-     "sinais": 6,
-     "lucro_dia": 2.48,
-     "lucro_acum": 4.12
+     "sinais": 4,
+     "lucro_dia": 2.45,
+     "lucro_acum": -1.13
     },
     {
      "data": "2026-10-13",
-     "sinais": 3,
-     "lucro_dia": 1.21,
-     "lucro_acum": 5.33
+     "sinais": 2,
+     "lucro_dia": 2.21,
+     "lucro_acum": 1.08
     },
     {
      "data": "2026-10-14",
      "sinais": 2,
      "lucro_dia": -2.0,
-     "lucro_acum": 3.33
+     "lucro_acum": -0.92
     },
     {
      "data": "2026-10-16",
-     "sinais": 6,
-     "lucro_dia": -6.0,
-     "lucro_acum": -2.67
+     "sinais": 5,
+     "lucro_dia": -5.0,
+     "lucro_acum": -5.92
     },
     {
      "data": "2026-10-17",
-     "sinais": 8,
-     "lucro_dia": 2.65,
-     "lucro_acum": -0.02
+     "sinais": 6,
+     "lucro_dia": -1.35,
+     "lucro_acum": -7.27
     },
     {
      "data": "2026-10-18",
-     "sinais": 10,
-     "lucro_dia": -3.7,
-     "lucro_acum": -3.72
+     "sinais": 8,
+     "lucro_dia": -1.7,
+     "lucro_acum": -8.97
     },
     {
      "data": "2026-10-20",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": -4.72
+     "lucro_acum": -9.97
     },
     {
      "data": "2026-10-21",
      "sinais": 1,
      "lucro_dia": 1.3,
-     "lucro_acum": -3.42
+     "lucro_acum": -8.67
     },
     {
      "data": "2026-10-23",
-     "sinais": 3,
-     "lucro_dia": -0.7,
-     "lucro_acum": -4.12
+     "sinais": 2,
+     "lucro_dia": -2.0,
+     "lucro_acum": -10.67
     },
     {
      "data": "2026-10-24",
-     "sinais": 11,
-     "lucro_dia": -0.12,
-     "lucro_acum": -4.24
+     "sinais": 10,
+     "lucro_dia": 0.88,
+     "lucro_acum": -9.79
     },
     {
      "data": "2026-10-25",
-     "sinais": 5,
-     "lucro_dia": 0.05,
-     "lucro_acum": -4.19
+     "sinais": 4,
+     "lucro_dia": -2.2,
+     "lucro_acum": -11.99
     },
     {
      "data": "2026-10-26",
-     "sinais": 4,
-     "lucro_dia": -2.1,
-     "lucro_acum": -6.29
-    },
-    {
-     "data": "2026-10-27",
-     "sinais": 1,
-     "lucro_dia": -1.0,
-     "lucro_acum": -7.29
+     "sinais": 2,
+     "lucro_dia": -2.0,
+     "lucro_acum": -13.99
     },
     {
      "data": "2026-10-28",
-     "sinais": 2,
-     "lucro_dia": -2.0,
-     "lucro_acum": -9.29
-    },
-    {
-     "data": "2026-10-29",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": -10.29
-    },
-    {
-     "data": "2026-10-30",
-     "sinais": 1,
-     "lucro_dia": 1.75,
-     "lucro_acum": -8.54
+     "lucro_acum": -14.99
     },
     {
      "data": "2026-10-31",
-     "sinais": 6,
-     "lucro_dia": -1.88,
-     "lucro_acum": -10.42
+     "sinais": 5,
+     "lucro_dia": -2.98,
+     "lucro_acum": -17.96
     },
     {
      "data": "2026-11-01",
      "sinais": 5,
      "lucro_dia": -0.8,
-     "lucro_acum": -11.22
+     "lucro_acum": -18.77
     },
     {
      "data": "2026-11-02",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": -12.22
+     "lucro_acum": -19.77
     },
     {
      "data": "2026-11-03",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": -13.22
+     "lucro_acum": -20.77
     },
     {
      "data": "2026-11-04",
      "sinais": 1,
      "lucro_dia": -1.0,
-     "lucro_acum": -14.22
-    },
-    {
-     "data": "2026-11-07",
-     "sinais": 2,
-     "lucro_dia": 0.75,
-     "lucro_acum": -13.47
+     "lucro_acum": -21.77
     },
     {
      "data": "2026-11-08",
-     "sinais": 9,
-     "lucro_dia": 0.5,
-     "lucro_acum": -12.97
+     "sinais": 6,
+     "lucro_dia": 3.5,
+     "lucro_acum": -18.27
     },
     {
      "data": "2026-11-14",
      "sinais": 2,
      "lucro_dia": -2.0,
-     "lucro_acum": -14.97
+     "lucro_acum": -20.27
     },
     {
      "data": "2026-11-21",
-     "sinais": 8,
-     "lucro_dia": 2.38,
-     "lucro_acum": -12.59
+     "sinais": 5,
+     "lucro_dia": 2.88,
+     "lucro_acum": -17.39
     },
     {
      "data": "2026-11-22",
-     "sinais": 2,
-     "lucro_dia": 0.3,
-     "lucro_acum": -12.29
-    },
-    {
-     "data": "2026-11-23",
      "sinais": 1,
-     "lucro_dia": -1.0,
-     "lucro_acum": -13.29
-    },
-    {
-     "data": "2026-11-26",
-     "sinais": 1,
-     "lucro_dia": -1.0,
-     "lucro_acum": -14.29
+     "lucro_dia": 1.3,
+     "lucro_acum": -16.09
     },
     {
      "data": "2026-11-27",
-     "sinais": 2,
-     "lucro_dia": 2.0,
-     "lucro_acum": -12.29
+     "sinais": 1,
+     "lucro_dia": 0.8,
+     "lucro_acum": -15.29
     },
     {
      "data": "2026-11-28",
      "sinais": 7,
      "lucro_dia": 5.38,
-     "lucro_acum": -6.92
+     "lucro_acum": -9.91
     },
     {
      "data": "2026-11-29",
      "sinais": 2,
      "lucro_dia": 0.05,
-     "lucro_acum": -6.87
+     "lucro_acum": -9.86
     }
    ],
    "streak_atual": 0,
-   "streak_melhor": 7,
+   "streak_melhor": 9,
    "forma": [
+    "perdido",
     "ganho",
-    "perdido",
-    "perdido",
-    "perdido",
+    "ganho",
+    "ganho",
     "ganho",
     "ganho",
     "ganho",
@@ -3748,10 +3604,10 @@
     "ganho",
     "perdido"
    ],
-   "melhor_dia": 6.95,
-   "melhor_dia_data": "2026-10-10",
-   "maior_odd": 3.25,
-   "dias_verde_pct": 45.7
+   "melhor_dia": 5.38,
+   "melhor_dia_data": "2026-11-28",
+   "maior_odd": 2.65,
+   "dias_verde_pct": 45.3
   },
   "Sharp Pick": {
    "geral": {
@@ -4317,17 +4173,17 @@
    "wr": 52.4
   },
   "Golos 2ª Parte": {
-   "n": 231,
-   "g": 98,
-   "p": 117,
-   "lucro": -6.86,
+   "n": 190,
+   "g": 80,
+   "p": 94,
+   "lucro": -9.86,
    "condicionais": 16,
    "condicionais_g": 7,
    "condicionais_p": 9,
    "condicionais_push": 0,
    "condicionais_pendentes": 0,
-   "n_financeiros": 215,
-   "wr": 45.6
+   "n_financeiros": 174,
+   "wr": 46.0
   }
  },
  "combinada": {
@@ -11795,21 +11651,6 @@
    "resultado": "ganho"
   },
   {
-   "signal_id": "9db4b37557733cf7960c8c3e",
-   "fixture_id": 1551746,
-   "published_at": null,
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-08-10",
-   "hora": "20:39",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Eerste Divisie",
-   "jogo": "Jong PSV U21 vs FC Volendam",
-   "mercado": "Late Goal · Over 3.5 FT",
-   "odd": 2.375,
-   "resultado": "ganho"
-  },
-  {
    "signal_id": "680d873dd9a710fd5c0fda31",
    "fixture_id": 1547762,
    "published_at": null,
@@ -12425,36 +12266,6 @@
    "resultado": "perdido"
   },
   {
-   "signal_id": "6759d0b4c32efdc9b0f88e72",
-   "fixture_id": 1563176,
-   "published_at": "2026-09-19T14:04:50+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-09-19",
-   "hora": "14:04",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Championship",
-   "jogo": "Stoke City vs Sheffield Utd",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.25,
-   "resultado": "ganho"
-  },
-  {
-   "signal_id": "29360e3f94876f348931016b",
-   "fixture_id": 1601540,
-   "published_at": "2026-09-19T15:46:28+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-09-19",
-   "hora": "15:46",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Serie B",
-   "jogo": "Palermo vs Padova",
-   "mercado": "Late Goal · Over 2.5 FT",
-   "odd": 2.625,
-   "resultado": "ganho"
-  },
-  {
    "signal_id": "3b2ecf2fcb4fff19d1345bbb",
    "fixture_id": 1563167,
    "published_at": "2026-09-19T16:14:38+01:00",
@@ -12498,21 +12309,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 1.875,
    "resultado": "perdido"
-  },
-  {
-   "signal_id": "3682368ead91c60e0d3b31fa",
-   "fixture_id": 1575507,
-   "published_at": "2026-09-19T22:08:20+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-09-19",
-   "hora": "22:08",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Primeira Liga",
-   "jogo": "Sporting CP vs Arouca",
-   "mercado": "Late Goal · Over 2.5 FT",
-   "odd": 1.925,
-   "resultado": "ganho"
   },
   {
    "signal_id": "a13c7eec9e194ddd49caf91c",
@@ -12815,21 +12611,6 @@
    "resultado": "perdido"
   },
   {
-   "signal_id": "9c7c2450284c0682ed2b0f82",
-   "fixture_id": 1571574,
-   "published_at": "2026-09-27T16:09:43+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-09-27",
-   "hora": "16:09",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Vtora Liga",
-   "jogo": "Beroe vs Yantra 2019",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 3.0,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "7ccb69e41e4e0bf33c0f7c2f",
    "fixture_id": 1571577,
    "published_at": "2026-09-27T17:49:15+01:00",
@@ -12886,21 +12667,6 @@
    "liga": "Premier League",
    "jogo": "Briton Ferry vs Colwyn Bay",
    "mercado": "Over 1.5 · 2ª parte",
-   "odd": 2.05,
-   "resultado": "perdido"
-  },
-  {
-   "signal_id": "0f2fbfb7d96fe716b793ccc0",
-   "fixture_id": 1561151,
-   "published_at": "2026-10-03T15:32:28+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-03",
-   "hora": "15:32",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "2. Liga",
-   "jogo": "Galanta vs Považská Bystrica",
-   "mercado": "Late Goal · Over 5.5 FT",
    "odd": 2.05,
    "resultado": "perdido"
   },
@@ -12993,21 +12759,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 2.2,
    "resultado": "ganho"
-  },
-  {
-   "signal_id": "6b7cb058f5259a250384d7de",
-   "fixture_id": 1498848,
-   "published_at": "2026-10-04T20:40:24+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-04",
-   "hora": "20:40",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Primera Nacional",
-   "jogo": "Agropecuario vs Midland",
-   "mercado": "Late Goal · Over 0.5 FT",
-   "odd": 2.5,
-   "resultado": "perdido"
   },
   {
    "signal_id": "0f9a6d3ce3e4670c7aff8ad1",
@@ -13130,21 +12881,6 @@
    "resultado": "ganho"
   },
   {
-   "signal_id": "9f3b6ee7fd5c227a78298805",
-   "fixture_id": 1523269,
-   "published_at": "2026-10-10T14:10:21+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-10",
-   "hora": "14:10",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Chinese Super League",
-   "jogo": "Chengdu Better City vs Tianjin Teda",
-   "mercado": "Late Goal · Over 0.5 FT",
-   "odd": 2.5,
-   "resultado": "ganho"
-  },
-  {
    "signal_id": "884de8d36d9a55b4c550ab00",
    "fixture_id": 1561157,
    "published_at": "2026-10-10T15:12:56+01:00",
@@ -13158,21 +12894,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 2.5,
    "resultado": "perdido"
-  },
-  {
-   "signal_id": "933683f726fdb079737fc2fe",
-   "fixture_id": 1556675,
-   "published_at": "2026-10-10T16:42:13+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-10",
-   "hora": "16:42",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Premiership",
-   "jogo": "Rangers vs Kilmarnock",
-   "mercado": "Late Goal · Over 3.5 FT",
-   "odd": 2.45,
-   "resultado": "ganho"
   },
   {
    "signal_id": "fd91ff008e9ee3ea2263ede0",
@@ -13203,21 +12924,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 1.8,
    "resultado": "perdido"
-  },
-  {
-   "signal_id": "bc0efbb1387dbab1262efe88",
-   "fixture_id": 1551350,
-   "published_at": "2026-10-10T19:04:56+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-10",
-   "hora": "19:04",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "1. Division",
-   "jogo": "Hobro vs Kolding IF",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.1,
-   "resultado": "ganho"
   },
   {
    "signal_id": "c0b8ab770067294bf87bee36",
@@ -13263,21 +12969,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 2.35,
    "resultado": "ganho"
-  },
-  {
-   "signal_id": "87d1cdeb5165f91cd8c3544a",
-   "fixture_id": 1606694,
-   "published_at": "2026-10-11T08:41:32+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-11",
-   "hora": "08:41",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "J2 League",
-   "jogo": "Iwaki vs Blaublitz Akita",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 3.25,
-   "resultado": "perdido"
   },
   {
    "signal_id": "bde1010308776168a138c86e",
@@ -13430,36 +13121,6 @@
    "resultado": "perdido"
   },
   {
-   "signal_id": "b54242cb6ec584158fa832e5",
-   "fixture_id": 1553119,
-   "published_at": "2026-10-12T21:10:19+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-12",
-   "hora": "21:10",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Ekstraklasa",
-   "jogo": "GKS Katowice vs Wieczysta Kraków",
-   "mercado": "Late Goal · Over 3.5 FT",
-   "odd": 2.5,
-   "resultado": "perdido"
-  },
-  {
-   "signal_id": "a26a851a80863e770e7bc89c",
-   "fixture_id": 1520927,
-   "published_at": "2026-10-13T00:43:13+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-12",
-   "hora": "00:43",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Serie B",
-   "jogo": "Novorizontino vs Ponte Preta",
-   "mercado": "Late Goal · Over 4.5 FT",
-   "odd": 2.025,
-   "resultado": "ganho"
-  },
-  {
    "signal_id": "c766c73bdb868ff46d9460bf",
    "fixture_id": 1571586,
    "published_at": "2026-10-13T17:03:00+01:00",
@@ -13488,21 +13149,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 1.909,
    "resultado": "ganho"
-  },
-  {
-   "signal_id": "438be3dce5477ca42550a49a",
-   "fixture_id": 1563192,
-   "published_at": "2026-10-13T21:18:39+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-13",
-   "hora": "21:18",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Championship",
-   "jogo": "Bristol City vs Blackburn",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.25,
-   "resultado": "perdido"
   },
   {
    "signal_id": "445f9e6637eda69f94c4e088",
@@ -13580,21 +13226,6 @@
    "resultado": "perdido"
   },
   {
-   "signal_id": "72e4f0cf6a8cc99347e82ddb",
-   "fixture_id": 1558024,
-   "published_at": "2026-10-16T18:13:14+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-16",
-   "hora": "18:13",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "1. SNL",
-   "jogo": "Aluminij vs Olimpija Ljubljana",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 3.0,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "3b95b3d79cd82b9b96411307",
    "fixture_id": 1584037,
    "published_at": "2026-10-16T18:53:01+01:00",
@@ -13623,21 +13254,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 1.975,
    "resultado": "perdido"
-  },
-  {
-   "signal_id": "f5ac1dc7457c1a81acb05cf9",
-   "fixture_id": 1602509,
-   "published_at": "2026-10-17T10:42:17+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-17",
-   "hora": "10:42",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Liga II",
-   "jogo": "Dumbrăviţa vs Bihor Oradea",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 3.25,
-   "resultado": "ganho"
   },
   {
    "signal_id": "ecc0c6cbd62b90db38861c1a",
@@ -13697,21 +13313,6 @@
    "jogo": "Polonia Bytom vs Chrobry Głogów",
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 2.15,
-   "resultado": "ganho"
-  },
-  {
-   "signal_id": "6d11d0cd202fbcd2dc866afc",
-   "fixture_id": 1563213,
-   "published_at": "2026-10-17T16:52:51+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-17",
-   "hora": "16:52",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Championship",
-   "jogo": "West Brom vs Blackburn",
-   "mercado": "Late Goal · Over 4.5 FT",
-   "odd": 2.75,
    "resultado": "ganho"
   },
   {
@@ -13850,21 +13451,6 @@
    "resultado": "perdido"
   },
   {
-   "signal_id": "4f4172e84ee40cd79f468108",
-   "fixture_id": 1558027,
-   "published_at": "2026-10-18T18:40:52+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-18",
-   "hora": "18:40",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "1. SNL",
-   "jogo": "Maribor vs Celje",
-   "mercado": "Late Goal · Over 0.5 FT",
-   "odd": 2.5,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "8405d262a5336490ca1e5447",
    "fixture_id": 1593337,
    "published_at": "2026-10-18T19:52:10+01:00",
@@ -13878,21 +13464,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 2.25,
    "resultado": "ganho"
-  },
-  {
-   "signal_id": "ed51a25b8101e9047040dedf",
-   "fixture_id": 1492415,
-   "published_at": "2026-10-18T21:44:27+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-18",
-   "hora": "21:44",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Serie A",
-   "jogo": "Fluminense vs Santos",
-   "mercado": "Late Goal · Over 3.5 FT",
-   "odd": 2.35,
-   "resultado": "perdido"
   },
   {
    "signal_id": "5381d84ff3aaac8ffd855f96",
@@ -13968,21 +13539,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 1.95,
    "resultado": "perdido"
-  },
-  {
-   "signal_id": "e560fb1ed7ade1d613dd4337",
-   "fixture_id": 1552794,
-   "published_at": "2026-10-23T21:20:07+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-23",
-   "hora": "21:20",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Ligue 1",
-   "jogo": "Stade Brestois 29 vs Nice",
-   "mercado": "Late Goal · Over 2.5 FT",
-   "odd": 2.3,
-   "resultado": "ganho"
   },
   {
    "signal_id": "2d15cf6d6c4920ab17589016",
@@ -14135,21 +13691,6 @@
    "resultado": "ganho"
   },
   {
-   "signal_id": "84e87f7928e1f045e6b3d49b",
-   "fixture_id": 1570425,
-   "published_at": "2026-10-24T21:41:01+01:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-24",
-   "hora": "21:41",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "La Liga",
-   "jogo": "Atletico Madrid vs Deportivo La Coruna",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.25,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "c0baa82655029ffdd4030b48",
    "fixture_id": 1552202,
    "published_at": "2026-10-25T12:12:13+00:00",
@@ -14163,21 +13704,6 @@
    "mercado": "Over 1.5 FT",
    "odd": 2.15,
    "resultado": "perdido"
-  },
-  {
-   "signal_id": "7cbd27a338e0650400e519c4",
-   "fixture_id": 1552202,
-   "published_at": "2026-10-25T12:57:50+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-25",
-   "hora": "12:57",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Eredivisie",
-   "jogo": "Fortuna Sittard vs Excelsior",
-   "mercado": "Late Goal · Over 0.5 FT",
-   "odd": 3.25,
-   "resultado": "ganho"
   },
   {
    "signal_id": "bad38f6f7048122da4fcdb9f",
@@ -14238,36 +13764,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 2.15,
    "resultado": "perdido"
-  },
-  {
-   "signal_id": "6fc7a428a60eedd284bcef68",
-   "fixture_id": 1590197,
-   "published_at": "2026-10-26T14:39:59+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-26",
-   "hora": "14:39",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Prva NL",
-   "jogo": "Mladost Ždralovi vs Jadran LP",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.85,
-   "resultado": "perdido"
-  },
-  {
-   "signal_id": "d07aaa59bf8a543f32294915",
-   "fixture_id": 1584440,
-   "published_at": "2026-10-26T17:33:53+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-26",
-   "hora": "17:33",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Süper Lig",
-   "jogo": "Beşiktaş vs Başakşehir",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 1.9,
-   "resultado": "ganho"
   },
   {
    "signal_id": "000d271aa03ea7411967670d",
@@ -14345,21 +13841,6 @@
    "resultado": "ganho"
   },
   {
-   "signal_id": "bfa9d56af5a0b8081d38ee61",
-   "fixture_id": 1564325,
-   "published_at": "2026-10-27T21:27:45+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-27",
-   "hora": "21:27",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "League One",
-   "jogo": "Milton Keynes Dons vs Bromley",
-   "mercado": "Late Goal · Over 5.5 FT",
-   "odd": 3.25,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "d7a15f9ae11693d9f8a920d4",
    "fixture_id": 1558979,
    "published_at": "2026-10-28T14:35:58+00:00",
@@ -14403,21 +13884,6 @@
    "mercado": "Over 4.5 FT",
    "odd": 2.37,
    "resultado": "ganho"
-  },
-  {
-   "signal_id": "5aa0d8aa2b2926499366aa97",
-   "fixture_id": 1551527,
-   "published_at": "2026-10-28T18:38:54+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-28",
-   "hora": "18:38",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Super Liga",
-   "jogo": "FK Košice vs Dunajska Streda",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.5,
-   "resultado": "perdido"
   },
   {
    "signal_id": "ac3c1a31c189669955e48b79",
@@ -14465,36 +13931,6 @@
    "resultado": "perdido"
   },
   {
-   "signal_id": "15c58431c37b016d6f7f8cc4",
-   "fixture_id": 1558029,
-   "published_at": "2026-10-29T18:41:38+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-29",
-   "hora": "18:41",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "1. SNL",
-   "jogo": "Brinje-Grosuplje vs Bravo",
-   "mercado": "Late Goal · Over 0.5 FT",
-   "odd": 3.4,
-   "resultado": "perdido"
-  },
-  {
-   "signal_id": "aa18f7e77b7cbdbdb228264e",
-   "fixture_id": 1590208,
-   "published_at": "2026-10-30T14:36:00+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-30",
-   "hora": "14:36",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Prva NL",
-   "jogo": "Opatija vs Mladost Ždralovi",
-   "mercado": "Late Goal · Over 2.5 FT",
-   "odd": 2.75,
-   "resultado": "ganho"
-  },
-  {
    "signal_id": "a8506871221b3867611434f6",
    "fixture_id": 1509211,
    "published_at": "2026-10-31T11:52:09+00:00",
@@ -14508,21 +13944,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 2.2,
    "resultado": "perdido"
-  },
-  {
-   "signal_id": "db653ac98c8eef5b78948530",
-   "fixture_id": 1561184,
-   "published_at": "2026-10-31T13:34:59+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-10-31",
-   "hora": "13:34",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "2. Liga",
-   "jogo": "Inter Bratislava vs Baník Lehota p.Vtáčnikom",
-   "mercado": "Late Goal · Over 4.5 FT",
-   "odd": 2.1,
-   "resultado": "ganho"
   },
   {
    "signal_id": "41650cd1b404590d1e0e9f45",
@@ -14810,36 +14231,6 @@
    "resultado": "ganho"
   },
   {
-   "signal_id": "ae7b28eaf3c2c2701e474ffc",
-   "fixture_id": 1550187,
-   "published_at": "2026-11-07T21:25:07+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-07",
-   "hora": "21:25",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Serie A",
-   "jogo": "AS Roma vs Sassuolo",
-   "mercado": "Late Goal · Over 3.5 FT",
-   "odd": 2.3,
-   "resultado": "perdido"
-  },
-  {
-   "signal_id": "b4faca68130f4ab6f850b765",
-   "fixture_id": 1493237,
-   "published_at": "2026-11-07T22:15:24+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-07",
-   "hora": "22:15",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Liga Profesional",
-   "jogo": "Rosario Central vs Estudiantes de Rio Cuarto",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.75,
-   "resultado": "ganho"
-  },
-  {
    "signal_id": "d8c939a7844eb6349afb825f",
    "fixture_id": 1490606,
    "published_at": "2026-11-07T22:47:57+00:00",
@@ -14915,21 +14306,6 @@
    "resultado": "ganho"
   },
   {
-   "signal_id": "5b06a4de106f060ac20a24dc",
-   "fixture_id": 1558040,
-   "published_at": "2026-11-08T15:37:45+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-08",
-   "hora": "15:37",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "1. SNL",
-   "jogo": "Brinje-Grosuplje vs Aluminij",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.25,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "6a4f1386efb04d3133c4a2e1",
    "fixture_id": 1556705,
    "published_at": "2026-11-08T15:58:09+00:00",
@@ -14958,36 +14334,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 1.9,
    "resultado": "ganho"
-  },
-  {
-   "signal_id": "05f4173ff6d336e1e4c7343c",
-   "fixture_id": 1575216,
-   "published_at": "2026-11-08T18:11:04+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-08",
-   "hora": "18:11",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Bundesliga",
-   "jogo": "SC Freiburg vs Union Berlin",
-   "mercado": "Late Goal · Over 2.5 FT",
-   "odd": 2.8,
-   "resultado": "perdido"
-  },
-  {
-   "signal_id": "5b4b0e4afd10cd23691ada98",
-   "fixture_id": 1565295,
-   "published_at": "2026-11-08T18:36:18+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-08",
-   "hora": "18:36",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Liga I",
-   "jogo": "CFR 1907 Cluj vs Universitatea Craiova",
-   "mercado": "Late Goal · Over 0.5 FT",
-   "odd": 2.5,
-   "resultado": "perdido"
   },
   {
    "signal_id": "e62853954a6ce74348737cc9",
@@ -15140,21 +14486,6 @@
    "resultado": "ganho"
   },
   {
-   "signal_id": "3c3c21977ec98d67c9caf86c",
-   "fixture_id": 1590224,
-   "published_at": "2026-11-21T12:37:21+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-21",
-   "hora": "12:37",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Prva NL",
-   "jogo": "Orijent 1919 vs Sesvete",
-   "mercado": "Late Goal · Over 2.5 FT",
-   "odd": 3.0,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "693bee8785f7e42069eb1645",
    "fixture_id": 1576241,
    "published_at": "2026-11-21T12:47:14+00:00",
@@ -15168,36 +14499,6 @@
    "mercado": "Over 1.5 · 2ª parte",
    "odd": 1.85,
    "resultado": "ganho"
-  },
-  {
-   "signal_id": "3c1d9fa52af0162561443973",
-   "fixture_id": 1563270,
-   "published_at": "2026-11-21T14:08:56+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-21",
-   "hora": "14:08",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Championship",
-   "jogo": "Southampton vs Derby",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.5,
-   "resultado": "ganho"
-  },
-  {
-   "signal_id": "3c5a047938ce8c85b52b6c46",
-   "fixture_id": 1548563,
-   "published_at": "2026-11-21T15:37:12+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-21",
-   "hora": "15:37",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "HNL",
-   "jogo": "NK Lokomotiva Zagreb vs HNK Hajduk Split",
-   "mercado": "Late Goal · Over 3.5 FT",
-   "odd": 2.15,
-   "resultado": "perdido"
   },
   {
    "signal_id": "df94ae382373bcce63f31d08",
@@ -15290,21 +14591,6 @@
    "resultado": "ganho"
   },
   {
-   "signal_id": "6fe79f0423c80cb342fb7044",
-   "fixture_id": 1565307,
-   "published_at": "2026-11-22T20:10:58+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-22",
-   "hora": "20:10",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Liga I",
-   "jogo": "Arges Pitesti vs FCSB",
-   "mercado": "Late Goal · Over 0.5 FT",
-   "odd": 3.0,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "7457abb6d69f03fd33f07428",
    "fixture_id": 1505567,
    "published_at": "2026-11-23T00:19:06+00:00",
@@ -15380,21 +14666,6 @@
    "resultado": "perdido"
   },
   {
-   "signal_id": "31ecd07cb1fef899b2865872",
-   "fixture_id": 1552536,
-   "published_at": "2026-11-23T21:21:09+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-23",
-   "hora": "21:21",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Ligue 2",
-   "jogo": "Nantes vs Grenoble",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.675,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "34af2b40cb9b67218fd0c469",
    "fixture_id": 1563281,
    "published_at": "2026-11-24T21:19:54+00:00",
@@ -15410,21 +14681,6 @@
    "resultado": "ganho"
   },
   {
-   "signal_id": "b715a099677516a4385fafb4",
-   "fixture_id": 1551383,
-   "published_at": "2026-11-26T19:34:33+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-26",
-   "hora": "19:34",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "1. Division",
-   "jogo": "Aalborg vs Esbjerg",
-   "mercado": "Late Goal · Over 4.5 FT",
-   "odd": 1.925,
-   "resultado": "perdido"
-  },
-  {
    "signal_id": "c6d82aabf3e9f2771282cc48",
    "fixture_id": 1565317,
    "published_at": "2026-11-27T17:15:52+00:00",
@@ -15438,21 +14694,6 @@
    "mercado": "Late Goal · Over 1.5 FT",
    "odd": 2.17,
    "resultado": "perdido"
-  },
-  {
-   "signal_id": "503acc3a30974cab9453a0f2",
-   "fixture_id": 1553921,
-   "published_at": "2026-11-27T17:34:58+00:00",
-   "origem": "automatico",
-   "produto": "late_goal",
-   "data": "2026-11-27",
-   "hora": "17:34",
-   "estrategia": "Golos 2ª Parte",
-   "liga": "Super Liga",
-   "jogo": "IMT Novi Beograd vs Macva",
-   "mercado": "Late Goal · Over 1.5 FT",
-   "odd": 2.2,
-   "resultado": "ganho"
   },
   {
    "signal_id": "a152fcd7c6613192f4683042",
