@@ -269,18 +269,18 @@ footer{border-top:1px solid var(--gold-b);padding:2.5rem 2rem;text-align:center}
   <div class="section-label reveal">O Que Recebes</div>
   <div class="section-title reveal">Duas janelas. Critérios próprios.</div>
   <div class="gold-line"></div>
-  <p class="section-sub reveal" style="margin-bottom:3rem">Over 2.ª Parte e Late Goal fazem parte do Goal. O pré-live gratuito é acompanhado à parte.</p>
+  <p class="section-sub reveal" style="margin-bottom:3rem">HT automático e Elite/manual são acompanhados separadamente. O Late Goal pertence ao Elite e é escolhido pelo responsável. Pré-live à parte.</p>
   <div class="strats">
     <div class="strat reveal"><div class="flag">Core</div>
-      <span class="tagline">Intervalo</span><h3>Over 1.5 na 2.ª Parte</h3>
+      <span class="tagline">HT automático</span><h3>Over 1.5 na 2.ª Parte</h3>
       <p>Seleção centrada no intervalo, para acompanhar os golos da segunda parte.
         O alerta identifica o mercado e a odd mínima; as reavaliações dependem das regras e do estado do jogo.</p>
       <div class="stat"><b>2.ª parte</b><span>seleção por contexto</span></div></div>
     <div class="strat reveal">
-      <span class="tagline">Reta Final</span><h3>Late Goal</h3>
-      <p>Outra leitura entre os 75 e os 82 minutos, para a possibilidade de mais um golo até ao fim.
-        Tem critérios e controlo de exposição próprios. Pode não haver entrada.</p>
-      <div class="stat"><b>75–82′</b><span>janela de análise, não promessa de golo</span></div></div>
+      <span class="tagline">Elite · manual</span><h3>Late Goal</h3>
+      <p>Escolha do responsável a partir da leitura do jogo ao vivo, para a possibilidade de mais um golo até ao fim.
+        Não é um sinal automático do bot. Pode não haver entrada.</p>
+      <div class="stat"><b>Leitura ao vivo</b><span>decisão manual, sem garantia de golo</span></div></div>
     
   </div>
 </section>
@@ -289,8 +289,8 @@ footer{border-top:1px solid var(--gold-b);padding:2.5rem 2rem;text-align:center}
   <div class="section-label reveal">Registo Público</div>
   <div class="section-title reveal">Histórico do Goal, com contexto</div>
   <div class="gold-line"></div>
-  <p class="section-sub reveal">Totais de HT, Late Goal e Elite/manual, calculados a partir dos mesmos registos do dashboard «Todos». Não são resultados isolados da versão atual do bot.
-    Pré-live à parte; arquivo de Golos e testes shadow excluídos.</p>
+  <p class="section-sub reveal">Totais de HT automático e Elite/manual, incluindo Late manual, iguais ao dashboard «Todos». Não são resultados isolados da versão atual do bot.
+    Pré-live à parte. O Late automático foi descontinuado e o seu histórico arquivado; arquivo de Golos e testes shadow excluídos.</p>
   <p id="goal-data-status" class="goal-data-status" role="status" aria-live="polite">A carregar o período e a amostra…</p>
   <div class="kstrip reveal">
     <div class="kbox"><span class="v gold" data-k="wr">—</span><span class="l">Taxa de Acerto</span></div>
@@ -409,7 +409,7 @@ footer{border-top:1px solid var(--gold-b);padding:2.5rem 2rem;text-align:center}
   <a href="sharp-signals-pt.html" class="on">PT</a>
 </div>
 
-<script src="goal-dashboard.js?v=20261125-monthly"></script>
+<script src="goal-dashboard.js?v=20261130-ht-elite"></script>
 <script>
 const GOAL_TELEGRAM = "https://t.me/sharsignalselite";
 const GOAL_PT = document.documentElement.lang.toLowerCase().startsWith('pt');

@@ -1,7 +1,7 @@
 /* Goal-only public dashboard. No changes to signal selection or settlement. */
 (function () {
   'use strict';
-  const categories = ['live', 'late', 'prelive', 'elite'];
+  const categories = ['live', 'prelive', 'elite'];
   const preliveStart = '2026-11-06'; // First confirmed PDF-origin publications, not installation date.
   const preliveViews = ['pdf', 'archive', 'complete'];
   function scopePrelive(rows, view = 'pdf') {
@@ -21,7 +21,7 @@
   function category(s) {
     if (/arquivo/i.test(s.estrategia || '')) return null;
     if (s.origem === 'manual' || s.estrategia === 'Sharp Pick') return 'elite';
-    if (isLate(s)) return 'late';
+    if (isLate(s)) return null; // Retired automatic Late is archived, never relabelled as owner Elite.
     if (s.estrategia === 'Golos 2ª Parte' || s.produto === 'over2p') return 'live';
     return null; // Unknown products must not silently enter Goal accounts.
   }
@@ -249,18 +249,19 @@
 
   const pt = document.documentElement.lang.startsWith('pt');
   const tr = (a,b) => pt ? a : b;
-  const labels = {all:tr('Todos','All'), live:tr('Live 2.ª parte','Live 2nd half'), late:'Late Goal',
+  const labels = {all:tr('Todos','All'), live:tr('HT automático','Automatic HT'),
     prelive:tr('Pré-live','Pre-live'), elite:tr('Elite / manual','Elite / manual')};
   const aliases = {Total:'all',LIVE:'live','Golos 2ª Parte':'live','Sharp Pick':'elite',
-    'Combinada do Dia':'prelive','Pré-Live Grátis':'prelive',Late:'late'};
+    'Combinada do Dia':'prelive','Pré-Live Grátis':'prelive',Late:'elite',late:'elite'};
   const query = new URLSearchParams(location.search).get('strat');
   let active = categories.includes(query) ? query : aliases[query] || 'all', page = 1, fallback = null;
   const requestedView = new URLSearchParams(location.search).get('prelive_scope');
   let preliveView = preliveViews.includes(requestedView) ? requestedView : 'pdf';
   const manualKeys=['all','over_ft','over_2h','late','other'];
-  const manualLabels={all:tr('Todos os mercados','All markets'),over_ft:'Over FT',over_2h:tr('Over 2.ª parte','2nd-half Over'),late:'Late Goal',other:tr('Outros · histórico','Other · history')};
+  const manualLabels={all:tr('Todos os mercados','All markets'),over_ft:'Over FT',over_2h:tr('Over 2.ª parte','2nd-half Over'),late:tr('Late Goal — manual','Late Goal — manual'),other:tr('Outros · histórico','Other · history')};
   const params=new URLSearchParams(location.search);
   let eliteMarket=manualKeys.includes(params.get('elite_market'))?params.get('elite_market'):'all';
+  if (query==='late'||query==='Late') eliteMarket='late'; // Old links now open the owner's Late, not bot history.
   let period=/^\d{4}-(0[1-9]|1[0-2])$/.test(params.get('month')||'')?params.get('month'):'all';
   const monthLabel=m=>new Intl.DateTimeFormat(pt?'pt-PT':'en-GB',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(m+'-01T12:00:00Z'));
   function manualControls(rows) {
@@ -376,12 +377,12 @@
     document.getElementById('app').innerHTML=`<div class="segwrap"><div class="segs" aria-label="${tr('Filtrar produto','Filter product')}">
       ${['all',...categories].map(k=>`<button class="seg ${k===active?'on':''}" aria-pressed="${k===active}" data-filter="${k}">${labels[k]}</button>`).join('')}</div></div>
       <div class="scope-head"><h2>${title}</h2><p>${active==='all'
-        ? tr('Totais de Live 2.ª parte, Late Goal e Elite/manual. Pré-live da versão atual à parte; métodos anteriores no arquivo Pré-live.',
-             'Totals for Live 2nd half, Late Goal and Elite/manual. Current-version pre-live is separate; earlier methods are in the Pre-live archive.')
+        ? tr('Totais de HT automático e Elite/manual, incluindo o Late manual. Pré-live à parte. O Late automático foi descontinuado e o seu histórico arquivado.',
+             'Automatic HT and Elite/manual totals, including manual Late. Pre-live is separate. Automatic Late has been discontinued and its history archived.')
         : pre ? tr('Publicações confirmadas do período indicado. Cada bilhete conta uma vez. O histórico completo continua disponível abaixo.',
                    'Confirmed publications for the stated period. Each ticket counts once. Full history remains available below.')
-        : active==='elite' ? tr('Entradas manuais, incluindo Late Goal enviado para o Elite.','Manual entries, including Late Goal sent to Elite.')
-        : tr('Sinais automáticos do bot. Entradas manuais estão no Elite.','Automatic bot signals. Manual entries are under Elite.')}</p></div>
+        : active==='elite' ? tr('Entradas do responsável, incluindo Late Goal — manual. Seleciona o mercado abaixo.','Owner entries, including Late Goal — manual. Select a market below.')
+        : tr('Over 1,5 golos na 2.ª parte, selecionado automaticamente ao intervalo. O Late é exclusivamente manual, no Elite.','Over 1.5 second-half goals, selected automatically at half-time. Late is exclusively manual, under Elite.')}</p></div>
       ${pre?preliveScopeControls(allRows,view):''}
       ${active==='elite'?manualControls(scoped):''}
       <p class="period-heading">${tr('Período:','Period:')} ${period==='all'?tr('Histórico completo','Full history'):monthLabel(period)}</p>
