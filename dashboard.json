@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-01T06:06:40",
+ "atualizado": "2026-12-01T06:17:10",
  "dia_trading": "2026-12-01",
  "geral": {
   "inicio": "2026-06-06",
@@ -4109,7 +4109,32 @@
    "dias_verde_pct": 42.9
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "17:45",
+   "liga": "Ligat Ha'al",
+   "jogo": "Hapoel Jerusalem vs Hapoel Haifa",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.95,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-01:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  },
+  {
+   "hora": "19:45",
+   "liga": "League One",
+   "jogo": "Cambridge vs Leicester",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.91,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-01:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4155,79 +4180,79 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 44,
+  "boletins": 45,
   "greens": 10,
   "reds": 33,
-  "pendentes": 1,
+  "pendentes": 2,
   "lucro": 8.66,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-11-30:1",
+    "ticket_id": "prelive:2026-12-01:1",
     "ticket_slot": 1,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-11-30",
+    "data": "2026-12-01",
     "tipo": "dupla",
-    "odd": 3.82,
+    "odd": 3.72,
     "resultado": null,
     "u": 1.0,
-    "published_at": "2026-11-30T06:15:50+00:00",
+    "published_at": "2026-12-01T06:15:47+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1570045,
-      "casa": "Oviedo",
-      "fora": "Celta Vigo B",
+      "fixture_id": 1555556,
+      "casa": "Hapoel Jerusalem",
+      "fora": "Hapoel Haifa",
       "liga": null,
-      "hora": "19:30",
+      "hora": "17:45",
       "mercado": null,
-      "odd": 1.93,
-      "resultado": "ganho"
+      "odd": 1.95,
+      "resultado": null
      },
      {
-      "fixture_id": 1571638,
-      "casa": "CSKA Sofia II",
-      "fora": "Vihren",
+      "fixture_id": 1564443,
+      "casa": "Cambridge",
+      "fora": "Leicester",
       "liga": null,
-      "hora": "12:30",
+      "hora": "19:45",
       "mercado": null,
-      "odd": 1.98,
+      "odd": 1.91,
       "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-11-30:1",
+   "ticket_id": "prelive:2026-12-01:1",
    "ticket_slot": 1,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-11-30",
+   "data": "2026-12-01",
    "tipo": "dupla",
-   "odd": 3.82,
+   "odd": 3.72,
    "resultado": null,
    "u": 1.0,
-   "published_at": "2026-11-30T06:15:50+00:00",
+   "published_at": "2026-12-01T06:15:47+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1570045,
-     "casa": "Oviedo",
-     "fora": "Celta Vigo B",
+     "fixture_id": 1555556,
+     "casa": "Hapoel Jerusalem",
+     "fora": "Hapoel Haifa",
      "liga": null,
-     "hora": "19:30",
+     "hora": "17:45",
      "mercado": null,
-     "odd": 1.93,
-     "resultado": "ganho"
+     "odd": 1.95,
+     "resultado": null
     },
     {
-     "fixture_id": 1571638,
-     "casa": "CSKA Sofia II",
-     "fora": "Vihren",
+     "fixture_id": 1564443,
+     "casa": "Cambridge",
+     "fora": "Leicester",
      "liga": null,
-     "hora": "12:30",
+     "hora": "19:45",
      "mercado": null,
-     "odd": 1.98,
+     "odd": 1.91,
      "resultado": null
     }
    ]
@@ -5919,6 +5944,41 @@
       "hora": "12:30",
       "mercado": null,
       "odd": 1.98,
+      "resultado": null
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-01:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-01",
+    "tipo": "dupla",
+    "odd": 3.72,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-01T06:15:47+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1555556,
+      "casa": "Hapoel Jerusalem",
+      "fora": "Hapoel Haifa",
+      "liga": null,
+      "hora": "17:45",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1564443,
+      "casa": "Cambridge",
+      "fora": "Leicester",
+      "liga": null,
+      "hora": "19:45",
+      "mercado": null,
+      "odd": 1.91,
       "resultado": null
      }
     ]
@@ -8620,12 +8680,50 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2026-12-01:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-01",
+    "tipo": "dupla",
+    "odd": 3.72,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-01T06:15:47+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1555556,
+      "casa": "Hapoel Jerusalem",
+      "fora": "Hapoel Haifa",
+      "liga": null,
+      "hora": "17:45",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1564443,
+      "casa": "Cambridge",
+      "fora": "Leicester",
+      "liga": null,
+      "hora": "19:45",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 67,
+  "boletins": 68,
   "greens": 13,
   "reds": 52,
-  "pendentes": 2,
+  "pendentes": 3,
   "lucro": -2.99,
   "excluidos_sem_recibo_valido": 0
  },
