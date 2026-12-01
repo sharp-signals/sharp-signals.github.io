@@ -3,14 +3,10 @@
   'use strict';
   const categories = ['live', 'prelive', 'elite'];
   const preliveStart = '2026-11-06'; // First confirmed PDF-origin publications, not installation date.
-  const preliveViews = ['pdf', 'archive', 'complete'];
   function scopePrelive(rows, view = 'pdf') {
-    if (!preliveViews.includes(view)) view = 'pdf';
-    return rows.filter(s => {
-      if (s.category !== 'prelive' || view === 'complete') return true;
-      const current = /^\d{4}-\d{2}-\d{2}$/.test(s.data || '') && s.data >= preliveStart;
-      return view === 'pdf' ? current : !current;
-    });
+    // Legacy query parameters never reopen personal archives on the public site.
+    return rows.filter(s => s.category !== 'prelive' ||
+      /^\d{4}-\d{2}-\d{2}$/.test(s.data || '') && s.data >= preliveStart);
   }
   const esc = value => String(value ?? '').replace(/[&<>"']/g,
     c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
@@ -72,14 +68,14 @@
     const unique = new Map();
     for (const s of d.historico_sinais || []) {
       const c = category(s);
-      if (!c || s.conditional_signal) continue;
+      if (!c || s.conditional_signal || c==='elite' && manualKind(s)==='other') continue;
       // Legacy imported manual rows have no fixture ID and can share signal_id.
       // Preserve distinct games/times; only collapse truly identical records.
       const id = s.signal_id && s.fixture_id ? s.signal_id
         : [s.data,s.hora,s.estrategia,s.jogo,s.mercado,s.odd].join('|');
       unique.set(id, {...s, id, category:c, units:1, odd:number(s.odd), resultado:result(s.resultado)});
     }
-    return [...unique.values(), ...tickets(d, fallback)];
+    return scopePrelive([...unique.values(), ...tickets(d, fallback)]);
   }
   const priced = s => Number.isFinite(s.odd) && s.odd > 1 && Number.isFinite(s.units) && s.units > 0;
   const settled = s => priced(s) && ['ganho','perdido','push'].includes(s.resultado);
@@ -166,7 +162,7 @@
     return 'other';
   }
   function selectManual(rows,key='all') {
-    return rows.filter(s=>s.category==='elite' && (key==='all'||manualKind(s)===key));
+    return rows.filter(s=>s.category==='elite' && manualKind(s)!=='other' && (key==='all'||manualKind(s)===key));
   }
   function monthRows(rows,month='all') {
     return month==='all'?rows:rows.filter(s=>String(s.data||'').slice(0,7)===month);
@@ -255,10 +251,8 @@
     'Combinada do Dia':'prelive','Pré-Live Grátis':'prelive',Late:'elite',late:'elite'};
   const query = new URLSearchParams(location.search).get('strat');
   let active = categories.includes(query) ? query : aliases[query] || 'all', page = 1, fallback = null;
-  const requestedView = new URLSearchParams(location.search).get('prelive_scope');
-  let preliveView = preliveViews.includes(requestedView) ? requestedView : 'pdf';
-  const manualKeys=['all','over_ft','over_2h','late','other'];
-  const manualLabels={all:tr('Todos os mercados','All markets'),over_ft:'Over FT',over_2h:tr('Over 2.ª parte','2nd-half Over'),late:tr('Late Goal — manual','Late Goal — manual'),other:tr('Outros · histórico','Other · history')};
+  const manualKeys=['all','over_ft','over_2h','late'];
+  const manualLabels={all:tr('Todos os mercados','All markets'),over_ft:'Over FT',over_2h:tr('Over 2.ª parte','2nd-half Over'),late:tr('Late Goal — manual','Late Goal — manual')};
   const params=new URLSearchParams(location.search);
   let eliteMarket=manualKeys.includes(params.get('elite_market'))?params.get('elite_market'):'all';
   if (query==='late'||query==='Late') eliteMarket='late'; // Old links now open the owner's Late, not bot history.
@@ -278,23 +272,12 @@
   }
   function syncURL() {
     const u=new URL(location.href);u.searchParams.set('strat',active);
-    if(active==='prelive'&&preliveView!=='pdf')u.searchParams.set('prelive_scope',preliveView);else u.searchParams.delete('prelive_scope');
+    u.searchParams.delete('prelive_scope');
     if(active==='elite'&&eliteMarket!=='all')u.searchParams.set('elite_market',eliteMarket);else u.searchParams.delete('elite_market');
     if(period!=='all')u.searchParams.set('month',period);else u.searchParams.delete('month');
     window.history.replaceState(null,'',u);
   }
-  const viewLabel = view => view === 'archive' ? tr('Pré-live · arquivo anterior a 06/11/2026','Pre-live · archive before 06 Nov 2026')
-    : view === 'complete' ? tr('Pré-live · histórico completo','Pre-live · full history')
-    : tr('Pré-live · versão atual — desde 06/11/2026','Pre-live · current version — since 06 Nov 2026');
-  function preliveScopeControls(all, view) {
-    const current = stats(select(scopePrelive(all, 'pdf'), 'prelive'));
-    const archived = stats(select(scopePrelive(all, 'archive'), 'prelive'));
-    return `<div class="card"><div class="segs" aria-label="${tr('Período do Pré-live','Pre-live period')}">${preliveViews.map(v=>
-      `<button class="seg ${v===view?'on':''}" data-prelive-scope="${v}" aria-pressed="${v===view}">${v==='pdf'?tr('Versão atual','Current version'):v==='archive'?tr('Arquivo anterior','Earlier archive'):tr('Histórico completo','Full history')}</button>`).join('')}</div>
-      <p class="scope-note">${tr('Versão atual desde 06/11/2026. As versões anteriores continuam no arquivo, com ganhos, perdas e pendentes.','Current version since 06 Nov 2026. Earlier versions remain in the archive, including wins, losses and pending tickets.')}</p>
-      <p class="scope-note">${tr('Versão atual','Current version')}: ${current.sinais} ${tr('bilhetes','tickets')} · ${f2(current.lucro_u)}u.
-      ${tr('Arquivo anterior','Earlier archive')}: ${archived.sinais} ${tr('bilhetes','tickets')} · ${f2(archived.lucro_u)}u · ${archived.pendentes} ${tr('pendentes','pending')}.</p></div>`;
-  }
+  const viewLabel = () => tr('Pré-live','Pre-live');
   const pageSize = 40, odds = n => Number.isFinite(n) && n > 1 ? n.toFixed(2) : '—';
   const badge = r => `<span class="badge ${r==='ganho'?'b-g':r==='perdido'?'b-p':r==='push'?'b-x':'b-w'}">${
     r==='ganho'?tr('GANHO','WIN'):r==='perdido'?tr('PERDIDO','LOSS'):r==='push'?'PUSH':tr('PENDENTE','PENDING')}</span>`;
@@ -362,7 +345,7 @@
     }).join('');
   }
   function render() {
-    const allRows=normalize(DATA,fallback), view=active==='prelive'?preliveView:'pdf';
+    const allRows=normalize(DATA,fallback), view='pdf';
     const scoped=scopePrelive(allRows,view), base=active==='elite'?selectManual(scoped,eliteMarket):select(scoped,active,true);
     const months=monthlyStats(base);
     if(period!=='all'&&!months.some(m=>m.month===period))period='all';
@@ -377,13 +360,12 @@
     document.getElementById('app').innerHTML=`<div class="segwrap"><div class="segs" aria-label="${tr('Filtrar produto','Filter product')}">
       ${['all',...categories].map(k=>`<button class="seg ${k===active?'on':''}" aria-pressed="${k===active}" data-filter="${k}">${labels[k]}</button>`).join('')}</div></div>
       <div class="scope-head"${active==='all'?'':' id="estrat"'}><h2>${title}</h2><p>${active==='all'
-        ? tr('Soma de HT automático, Elite/manual (incluindo Late manual) e Pré-live da versão atual, desde 06/11/2026. Cada simples e cada bilhete contam uma vez, a 1u. O Late automático permanece arquivado.',
-             'Sum of automatic HT, Elite/manual (including manual Late) and current-version Pre-live since 06 Nov 2026. Each single and ticket counts once, at 1u. Automatic Late remains archived.')
-        : pre ? tr('Publicações confirmadas do período indicado. Cada bilhete conta uma vez. O histórico completo continua disponível abaixo.',
-                   'Confirmed publications for the stated period. Each ticket counts once. Full history remains available below.')
+        ? tr('Soma de HT automático, Elite/manual (incluindo Late manual) e Pré-live desde 06/11/2026. Cada simples e cada bilhete contam uma vez, a 1u.',
+             'Sum of automatic HT, Elite/manual (including manual Late) and Pre-live since 06 Nov 2026. Each single and ticket counts once, at 1u.')
+        : pre ? tr('Bilhetes publicados desde 06/11/2026. Cada bilhete conta uma vez.',
+                   'Tickets published since 06 Nov 2026. Each ticket counts once.')
         : active==='elite' ? tr('Entradas do responsável, incluindo Late Goal — manual. Seleciona o mercado abaixo.','Owner entries, including Late Goal — manual. Select a market below.')
         : tr('Over 1,5 golos na 2.ª parte, selecionado automaticamente ao intervalo. O Late é exclusivamente manual, no Elite.','Over 1.5 second-half goals, selected automatically at half-time. Late is exclusively manual, under Elite.')}</p></div>
-      ${pre?preliveScopeControls(allRows,view):''}
       ${active==='elite'?manualControls(scoped):''}
       <p class="period-heading">${tr('Período:','Period:')} ${period==='all'?tr('Histórico completo','Full history'):monthLabel(period)}</p>
       ${(partialPrelive||DATA.combinada?.indisponivel)&&(pre||active==='all')?`<p class="scope-note">${tr('Histórico Pré-live temporariamente indisponível ou incompleto.','Pre-live history temporarily unavailable or incomplete.')}</p>`:''}
@@ -398,14 +380,9 @@
       <div class="sec-t" id="banca">${tr('Evolução em unidades','Cumulative units')} — ${title}</div>${monthControls(months)}${chart(equitySeries(financial))}${monthlyCards(months)}
       ${active==='all'||pre?ticketCard(rows,today,view):''}
       ${active==='all'?`<div class="sec-t" id="estrat">${tr('Resultados por produto · componentes do total','Results by product · total breakdown')}</div><div class="grid estrats">${productCards(rows,view)}</div>`:''}
-      <div class="sec-t" id="hist">${tr('Histórico','History')} — ${active==='all'?tr('todos os produtos · Pré-live Versão atual','all products · Pre-live Current version'):title}</div>${history(visible)}
-      <p class="scope-note">${tr('Os registos originais foram preservados. O Pré-live anterior a 06/11 está no arquivo separado e não entra nos totais da versão atual. O antigo arquivo de Golos continua fora desta vista.',
-        'Original records are preserved. Pre-live before 06 Nov is in a separate archive and excluded from current-version totals. The old Goals archive remains outside this view.')}</p>`;
+      <div class="sec-t" id="hist">${tr('Histórico','History')} — ${active==='all'?tr('todos os produtos','all products'):title}</div>${history(visible)}`;
     document.querySelectorAll('[data-filter]').forEach(el=>el.addEventListener('click',()=>{
-      active=el.dataset.filter;page=1;preliveView='pdf';eliteMarket='all';render();syncURL();
-    }));
-    document.querySelectorAll('[data-prelive-scope]').forEach(el=>el.addEventListener('click',()=>{
-      preliveView=el.dataset.preliveScope;page=1;render();syncURL();
+      active=el.dataset.filter;page=1;eliteMarket='all';render();syncURL();
     }));
     document.querySelectorAll('[data-manual]').forEach(el=>el.addEventListener('click',()=>{
       eliteMarket=el.dataset.manual;page=1;render();syncURL();
@@ -418,7 +395,7 @@
     }));
     bindChart(document.querySelector('.chart-plot'),equitySeries(financial),{pt,stake:STAKE});
     document.querySelectorAll('.langswitch a').forEach(a=>{const url=new URL(a.href);url.searchParams.set('strat',active);
-      if(active==='prelive'&&preliveView!=='pdf')url.searchParams.set('prelive_scope',preliveView);else url.searchParams.delete('prelive_scope');
+      url.searchParams.delete('prelive_scope');
       if(active==='elite'&&eliteMarket!=='all')url.searchParams.set('elite_market',eliteMarket);else url.searchParams.delete('elite_market');
       if(period!=='all')url.searchParams.set('month',period);else url.searchParams.delete('month');a.href=url.href;});
     runAnims();document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
@@ -433,7 +410,7 @@
       if(!Array.isArray(DATA.combinada?.historico)) {
         try {const r=await fetch('goal-prelive-history.json?v=20261011-free-only',{cache:'no-store'});if(r.ok)fallback=await r.json();} catch (_) { /* only verified free tickets may remain visible */ }
       }
-      render();
+      render();syncURL();
     } catch (_) {
       document.getElementById('app').innerHTML=`<div class="err">${tr('Não foi possível carregar os resultados. Tenta atualizar a página.','Results could not be loaded. Please refresh the page.')}</div>`;
     }
