@@ -376,7 +376,7 @@
     document.getElementById('upd').textContent=tr('Dados atualizados: ','Data updated: ')+(DATA.atualizado || '').replace('T',' ');
     document.getElementById('app').innerHTML=`<div class="segwrap"><div class="segs" aria-label="${tr('Filtrar produto','Filter product')}">
       ${['all',...categories].map(k=>`<button class="seg ${k===active?'on':''}" aria-pressed="${k===active}" data-filter="${k}">${labels[k]}</button>`).join('')}</div></div>
-      <div class="scope-head"><h2>${title}</h2><p>${active==='all'
+      <div class="scope-head"${active==='all'?'':' id="estrat"'}><h2>${title}</h2><p>${active==='all'
         ? tr('Soma de HT automático, Elite/manual (incluindo Late manual) e Pré-live da versão atual, desde 06/11/2026. Cada simples e cada bilhete contam uma vez, a 1u. O Late automático permanece arquivado.',
              'Sum of automatic HT, Elite/manual (including manual Late) and current-version Pre-live since 06 Nov 2026. Each single and ticket counts once, at 1u. Automatic Late remains archived.')
         : pre ? tr('Publicações confirmadas do período indicado. Cada bilhete conta uma vez. O histórico completo continua disponível abaixo.',
