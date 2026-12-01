@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-01T20:00:45",
+ "atualizado": "2026-12-01T22:01:23",
  "dia_trading": "2026-12-01",
  "geral": {
   "inicio": "2026-06-06",
@@ -4132,7 +4132,7 @@
    "ticket_id": "prelive:2026-12-01:1",
    "ticket_slot": 1,
    "fire": false,
-   "resultado": null
+   "resultado": "perdido"
   }
  ],
  "por_estrategia": {
@@ -4182,9 +4182,9 @@
   "publication_scope": "free_confirmed_only",
   "boletins": 45,
   "greens": 11,
-  "reds": 33,
-  "pendentes": 1,
-  "lucro": 9.59,
+  "reds": 34,
+  "pendentes": 0,
+  "lucro": 8.59,
   "ultimos": [
    {
     "ticket_id": "prelive:2026-12-01:1",
@@ -4194,7 +4194,7 @@
     "data": "2026-12-01",
     "tipo": "dupla",
     "odd": 3.72,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-01T06:15:47+00:00",
     "publication_confirmed": true,
@@ -4217,7 +4217,7 @@
       "hora": "19:45",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      }
     ]
    }
@@ -4230,7 +4230,7 @@
    "data": "2026-12-01",
    "tipo": "dupla",
    "odd": 3.72,
-   "resultado": null,
+   "resultado": "red",
    "u": 1.0,
    "published_at": "2026-12-01T06:15:47+00:00",
    "publication_confirmed": true,
@@ -4253,7 +4253,7 @@
      "hora": "19:45",
      "mercado": null,
      "odd": 1.91,
-     "resultado": null
+     "resultado": "perdido"
     }
    ]
   },
@@ -5956,7 +5956,7 @@
     "data": "2026-12-01",
     "tipo": "dupla",
     "odd": 3.72,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-01T06:15:47+00:00",
     "publication_confirmed": true,
@@ -5979,7 +5979,7 @@
       "hora": "19:45",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      }
     ]
    }
@@ -8689,7 +8689,7 @@
     "data": "2026-12-01",
     "tipo": "dupla",
     "odd": 3.72,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-01T06:15:47+00:00",
     "publication_confirmed": true,
@@ -8712,7 +8712,7 @@
       "hora": "19:45",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      }
     ],
     "accounting_confirmed": true,
@@ -8722,9 +8722,9 @@
   ],
   "boletins": 68,
   "greens": 14,
-  "reds": 52,
-  "pendentes": 2,
-  "lucro": -2.06,
+  "reds": 53,
+  "pendentes": 1,
+  "lucro": -3.06,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
