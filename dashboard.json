@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-01T22:01:23",
+ "atualizado": "2026-12-01T23:01:44",
  "dia_trading": "2026-12-01",
  "geral": {
   "inicio": "2026-06-06",
@@ -7909,8 +7909,8 @@
     "ticket_slot": 1,
     "data": "2026-11-02",
     "tipo": "dupla",
-    "odd": 4.55,
-    "resultado": null,
+    "odd": 2.3,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-11-02T06:07:56+00:00",
     "publication_confirmed": true,
@@ -7918,8 +7918,29 @@
     "publication_channel": "goal",
     "free_publication_confirmed": false,
     "leg_count": 2,
-    "legs_disclosed": false,
-    "pernas": []
+    "legs_disclosed": true,
+    "pernas": [
+     {
+      "fixture_id": 1571601,
+      "casa": "Dobrudzha",
+      "fora": "Fratria",
+      "liga": null,
+      "hora": "15:30",
+      "mercado": null,
+      "odd": 1.0,
+      "resultado": "push"
+     },
+     {
+      "fixture_id": 1552803,
+      "casa": "Lorient",
+      "fora": "Brestois",
+      "liga": null,
+      "hora": "19:45",
+      "mercado": null,
+      "odd": 2.3,
+      "resultado": "ganho"
+     }
+    ]
    },
    {
     "ticket_id": "prelive:2026-11-02:2",
@@ -8721,10 +8742,10 @@
    }
   ],
   "boletins": 68,
-  "greens": 14,
+  "greens": 15,
   "reds": 53,
-  "pendentes": 1,
-  "lucro": -3.06,
+  "pendentes": 0,
+  "lucro": -1.76,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
