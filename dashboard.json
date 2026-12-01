@@ -4181,10 +4181,10 @@
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
   "boletins": 45,
-  "greens": 10,
+  "greens": 11,
   "reds": 33,
-  "pendentes": 2,
-  "lucro": 8.66,
+  "pendentes": 1,
+  "lucro": 9.59,
   "ultimos": [
    {
     "ticket_id": "prelive:2026-12-01:1",
@@ -5920,8 +5920,8 @@
     "publication_channel": "free",
     "data": "2026-11-30",
     "tipo": "dupla",
-    "odd": 3.82,
-    "resultado": null,
+    "odd": 1.93,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-11-30T06:15:50+00:00",
     "publication_confirmed": true,
@@ -5943,8 +5943,8 @@
       "liga": null,
       "hora": "12:30",
       "mercado": null,
-      "odd": 1.98,
-      "resultado": null
+      "odd": 1.0,
+      "resultado": "push"
      }
     ]
    },
@@ -8650,8 +8650,8 @@
     "publication_channel": "free",
     "data": "2026-11-30",
     "tipo": "dupla",
-    "odd": 3.82,
-    "resultado": null,
+    "odd": 1.93,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-11-30T06:15:50+00:00",
     "publication_confirmed": true,
@@ -8673,8 +8673,8 @@
       "liga": null,
       "hora": "12:30",
       "mercado": null,
-      "odd": 1.98,
-      "resultado": null
+      "odd": 1.0,
+      "resultado": "push"
      }
     ],
     "accounting_confirmed": true,
@@ -8721,10 +8721,10 @@
    }
   ],
   "boletins": 68,
-  "greens": 13,
+  "greens": 14,
   "reds": 52,
-  "pendentes": 3,
-  "lucro": -2.99,
+  "pendentes": 2,
+  "lucro": -2.06,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [

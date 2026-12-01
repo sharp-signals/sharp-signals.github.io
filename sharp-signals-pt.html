@@ -269,7 +269,7 @@ footer{border-top:1px solid var(--gold-b);padding:2.5rem 2rem;text-align:center}
   <div class="section-label reveal">O Que Recebes</div>
   <div class="section-title reveal">Duas janelas. Critérios próprios.</div>
   <div class="gold-line"></div>
-  <p class="section-sub reveal" style="margin-bottom:3rem">HT automático e Elite/manual são acompanhados separadamente. O Late Goal pertence ao Elite e é escolhido pelo responsável. Pré-live à parte.</p>
+  <p class="section-sub reveal" style="margin-bottom:3rem">HT automático, Elite/manual e Pré-live têm resultados por produto. O Late Goal pertence ao Elite e é escolhido pelo responsável. O total reúne os três produtos.</p>
   <div class="strats">
     <div class="strat reveal"><div class="flag">Core</div>
       <span class="tagline">HT automático</span><h3>Over 1.5 na 2.ª Parte</h3>
@@ -289,7 +289,7 @@ footer{border-top:1px solid var(--gold-b);padding:2.5rem 2rem;text-align:center}
   <div class="section-label reveal">Registo Público</div>
   <div class="section-title reveal">Histórico do Goal, com contexto</div>
   <div class="gold-line"></div>
-  <p class="section-sub reveal">Totais de HT automático e Elite/manual, incluindo Late manual, iguais ao dashboard «Todos». Não são resultados isolados da versão atual do bot.
+  <p class="section-sub reveal">Totais de HT automático, Elite/manual e Pré-live da versão atual, iguais ao dashboard «Todos». Não são resultados isolados da versão atual do bot.
     Pré-live à parte. O Late automático foi descontinuado e o seu histórico arquivado; arquivo de Golos e testes shadow excluídos.</p>
   <p id="goal-data-status" class="goal-data-status" role="status" aria-live="polite">A carregar o período e a amostra…</p>
   <div class="kstrip reveal">
@@ -409,7 +409,7 @@ footer{border-top:1px solid var(--gold-b);padding:2.5rem 2rem;text-align:center}
   <a href="sharp-signals-pt.html" class="on">PT</a>
 </div>
 
-<script src="goal-dashboard.js?v=20261130-ht-elite"></script>
+<script src="goal-dashboard.js?v=20261130-all-products-void"></script>
 <script>
 const GOAL_TELEGRAM = "https://t.me/sharsignalselite";
 const GOAL_PT = document.documentElement.lang.toLowerCase().startsWith('pt');
@@ -452,8 +452,8 @@ function goalRender(data) {
   const fmt=date=>GOAL_PT ? date.split('-').reverse().join('/') : date;
   const period=g.start ? fmt(g.start)+' – '+fmt(g.end) : (GOAL_PT?'Período indisponível':'Date range unavailable');
   document.getElementById('goal-data-status').textContent=GOAL_PT
-    ? period+' · '+g.n+' sinais · '+g.settled+' apurados · '+g.pending+' pendentes. Saldo teórico a 1u por entrada. '+g.sem_preco+' sem odd válida fora do acerto e saldo. Mesmo conjunto de «Todos»: HT + Late + Elite/manual; pré-live separado.'
-    : period+' · '+g.n+' alerts · '+g.settled+' settled · '+g.pending+' pending. Theoretical balance at 1u per entry. '+g.sem_preco+' without valid odds excluded from win rate and balance. Same cohort as All: HT + Late + Elite/manual; pre-live separate.';
+    ? period+' · '+g.n+' entradas · '+g.settled+' apuradas · '+g.pending+' pendentes. Saldo teórico a 1u por simples ou bilhete. '+g.sem_preco+' sem odd válida fora do acerto e saldo. Mesmo conjunto de «Todos»: HT + Elite/manual + Pré-live desde 06/11/2026. Totais antes do arredondamento.'
+    : period+' · '+g.n+' entries · '+g.settled+' settled · '+g.pending+' pending. Theoretical balance at 1u per single or ticket. '+g.sem_preco+' without valid odds excluded from win rate and balance. Same cohort as All: HT + Elite/manual + Pre-live since 06 Nov 2026. Totals before rounding.';
 }
 fetch('dashboard.json?'+Date.now(),{cache:'no-store'})
   .then(response=>{if(!response.ok)throw new Error('public-data-unavailable');return response.json();})

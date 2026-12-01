@@ -134,7 +134,7 @@
       dias_verde_pct:daily.size ? Math.round([...daily.values()].filter(v=>v>0).length/daily.size*100) : 0};
   }
   function select(rows, key, financial = false) {
-    return key === 'all' ? rows.filter(s => !financial || s.category !== 'prelive')
+    return key === 'all' ? rows.filter(s => categories.includes(s.category))
       : rows.filter(s => s.category === key);
   }
   function publicSummary(data) {
@@ -314,7 +314,7 @@
     return b.legs.map(p => `<div class="ticket-leg"><div>${esc(p.casa)} vs ${esc(p.fora)}
       <small>${esc(p.hora || '')}${p.liga && !/^\d+$/.test(p.liga) ? ' · '+esc(p.liga) : ''}</small></div>
       <div>${esc(p.mercado || tr('Over 1,5 · 2.ª parte','Over 1.5 · 2nd half'))}
-      <b class="gold">@ ${odds(number(p.odd))}</b> ${badge(result(p.resultado))}</div></div>`).join('');
+      <b class="gold">@ ${number(p.odd)===1 && result(p.resultado)==='push'?'1.00':odds(number(p.odd))}</b> ${number(p.odd)===1 && result(p.resultado)==='push'?`<span class="badge b-x">${tr('ANULADO','VOID')}</span>`:badge(result(p.resultado))}</div></div>`).join('');
   }
   function legCount(b) { return b.leg_count ?? b.legs.length; }
   function ticketName(b) { return legCount(b) === 1 ? tr('Simples','Single') : legCount(b) === 2 ? tr('Dupla','Double') : tr('Tripla','Treble'); }
@@ -368,7 +368,7 @@
     if(period!=='all'&&!months.some(m=>m.month===period))period='all';
     const rows=monthRows(scoped,period),financial=monthRows(base,period),visible=active==='elite'?selectManual(rows,eliteMarket):select(rows,active);
     const today=tradingDay(), p=panel(financial,today), pre=active==='prelive';
-    const title=active==='all'?tr('Ao vivo + Elite','Live + Elite'):pre?viewLabel(view):labels[active]+(active==='elite'&&eliteMarket!=='all'?' · '+manualLabels[eliteMarket]:'');
+    const title=active==='all'?tr('Todos os produtos','All products'):pre?viewLabel(view):labels[active]+(active==='elite'&&eliteMarket!=='all'?' · '+manualLabels[eliteMarket]:'');
     const conditionals=(DATA.historico_condicionais || []).filter(s=>category(s) && (active==='all' || category(s)===active)).length;
     const partialPrelive = !Array.isArray(DATA.prelive_resultados?.historico) || DATA.prelive_resultados?.indisponivel;
     document.getElementById('brand').textContent='GOAL SHARP ELITE';
@@ -377,8 +377,8 @@
     document.getElementById('app').innerHTML=`<div class="segwrap"><div class="segs" aria-label="${tr('Filtrar produto','Filter product')}">
       ${['all',...categories].map(k=>`<button class="seg ${k===active?'on':''}" aria-pressed="${k===active}" data-filter="${k}">${labels[k]}</button>`).join('')}</div></div>
       <div class="scope-head"><h2>${title}</h2><p>${active==='all'
-        ? tr('Totais de HT automático e Elite/manual, incluindo o Late manual. Pré-live à parte. O Late automático foi descontinuado e o seu histórico arquivado.',
-             'Automatic HT and Elite/manual totals, including manual Late. Pre-live is separate. Automatic Late has been discontinued and its history archived.')
+        ? tr('Soma de HT automático, Elite/manual (incluindo Late manual) e Pré-live da versão atual, desde 06/11/2026. Cada simples e cada bilhete contam uma vez, a 1u. O Late automático permanece arquivado.',
+             'Sum of automatic HT, Elite/manual (including manual Late) and current-version Pre-live since 06 Nov 2026. Each single and ticket counts once, at 1u. Automatic Late remains archived.')
         : pre ? tr('Publicações confirmadas do período indicado. Cada bilhete conta uma vez. O histórico completo continua disponível abaixo.',
                    'Confirmed publications for the stated period. Each ticket counts once. Full history remains available below.')
         : active==='elite' ? tr('Entradas do responsável, incluindo Late Goal — manual. Seleciona o mercado abaixo.','Owner entries, including Late Goal — manual. Select a market below.')
@@ -389,6 +389,7 @@
       ${(partialPrelive||DATA.combinada?.indisponivel)&&(pre||active==='all')?`<p class="scope-note">${tr('Histórico Pré-live temporariamente indisponível ou incompleto.','Pre-live history temporarily unavailable or incomplete.')}</p>`:''}
       <div id="kpis">${kpisFor(p.geral).replace(pre?(pt?'Sinais':'Signals'):'__never__',tr('Bilhetes','Tickets'))}</div>
       <p class="scope-note accounting">${tr('Resultado teórico às odds registadas; não comprova apostas executadas.','Theoretical results at recorded odds; not proof of executed bets.')}
+      ${tr('Totais calculados antes do arredondamento; a soma dos valores apresentados pode diferir em 0,01u.','Totals are calculated before rounding; adding displayed values may differ by 0.01u.')}
       ${tr('Odd média: média simples de todas as cotações válidas do conjunto selecionado, incluindo pendentes.','Average odds: simple mean of all valid prices in the selected cohort, including pending entries.')}
       ${conditionals ? `${conditionals} ${tr('condicionais sem preço confirmado fora destas contas.','conditionals without confirmed odds excluded from these accounts.')}` : ''}
       ${p.geral.sem_preco ? `${p.geral.sem_preco} ${tr('registos sem preço válido excluídos de P/L e acerto.','records without valid odds excluded from P/L and win rate.')}` : ''}</p>
@@ -396,7 +397,7 @@
       <p class="scope-note">${tr('Dia de atividade:','Activity day:')} ${today} · 06:00–06:00 Europe/Lisbon</p>
       <div class="sec-t" id="banca">${tr('Evolução em unidades','Cumulative units')} — ${title}</div>${monthControls(months)}${chart(equitySeries(financial))}${monthlyCards(months)}
       ${active==='all'||pre?ticketCard(rows,today,view):''}
-      <div class="sec-t" id="estrat">${tr('Resultados por produto · todos os mercados','Results by product · all markets')}</div><div class="grid estrats">${productCards(rows,view)}</div>
+      ${active==='all'?`<div class="sec-t" id="estrat">${tr('Resultados por produto · componentes do total','Results by product · total breakdown')}</div><div class="grid estrats">${productCards(rows,view)}</div>`:''}
       <div class="sec-t" id="hist">${tr('Histórico','History')} — ${active==='all'?tr('todos os produtos · Pré-live Versão atual','all products · Pre-live Current version'):title}</div>${history(visible)}
       <p class="scope-note">${tr('Os registos originais foram preservados. O Pré-live anterior a 06/11 está no arquivo separado e não entra nos totais da versão atual. O antigo arquivo de Golos continua fora desta vista.',
         'Original records are preserved. Pre-live before 06 Nov is in a separate archive and excluded from current-version totals. The old Goals archive remains outside this view.')}</p>`;
