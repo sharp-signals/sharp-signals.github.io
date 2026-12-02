@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1331,
-  "ganhos": 741,
+  "apostas": 1332,
+  "ganhos": 742,
   "perdidos": 590,
   "wr": 55.7,
   "meses": [
@@ -89,14 +89,21 @@
     "cresc_pct": 3.7,
     "apostas": 99,
     "wr": 49.5
+   },
+   {
+    "mes": "2026-12",
+    "label": "Dez 26",
+    "cresc_pct": 1.01,
+    "apostas": 1,
+    "wr": 100.0
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 733,
+    "n": 734,
     "wr": 58.7,
-    "roi": 47.13,
+    "roi": 48.14,
     "pl_eur": 1369.94
    },
    {
@@ -145,7 +152,6 @@
   "forma": [
    "perdido",
    "perdido",
-   "perdido",
    "ganho",
    "perdido",
    "cashout",
@@ -157,7 +163,8 @@
    "perdido",
    "ganho",
    "cashout",
-   "perdido"
+   "perdido",
+   "ganho"
   ],
   "historico": [
    {
@@ -166,13 +173,13 @@
     "jogo": "Dundee x Celtic",
     "mercado": "⛳ Over 7.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": 1.013,
     "stake_pct": 1.25,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261202T210158117875Z:39719c08",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 8
    },
