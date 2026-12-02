@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T21:01:58Z",
-  "event_chain_head": "faceba1783ff1284980d738fbdf8bd00b3342995d78813972961c164c7177316",
+  "generated_at": "2026-12-02T21:43:23Z",
+  "event_chain_head": "34a4b9cad21ae9c18f15966c7e9fd473231998acf7244eeb49f4e11dd3102e8a",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1085,
+    "events": 1086,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "faceba1783ff1284980d738fbdf8bd00b3342995d78813972961c164c7177316"
+    "head": "34a4b9cad21ae9c18f15966c7e9fd473231998acf7244eeb49f4e11dd3102e8a"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 542,
-    "pending": 11,
+    "pending": 10,
     "signals_settled": 170,
-    "official_entries_settled": 307,
+    "official_entries_settled": 308,
     "cancelled": 88
   },
   "records": [
     {
       "id": "tip_proposal:20261202T210158117875Z:39719c08",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-02T21:01:58Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "633328f627dfd2acedf0a433464b9938f853c83b02fcb7952ee11e3f47d05aa8",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-02T21:43:23Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 1.013,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 8,
+        "entry_id": "tip_proposal:20261202T210158117875Z:39719c08",
+        "market": "⛳ Over 7.5 corners · FT",
+        "match": "Dundee x Celtic",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 1.25
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1561453:ht",
