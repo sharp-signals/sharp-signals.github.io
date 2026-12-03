@@ -5960,5 +5960,29 @@
       "golos_apos_casa": 0,
       "golos_apos_fora": 0
     }
+  ],
+  "2026-12-03": [
+    {
+      "alerta_id": "ce1:1650308:ht",
+      "fixture_id": 1650308,
+      "timestamp": "2026-12-03T16:33:41.807012",
+      "jogo": "Al Ahli Doha vs Al Sadd",
+      "liga": "Stars League",
+      "janela": "HT ATTACK",
+      "tempo_alerta": 26,
+      "estrelas": 9.0,
+      "cantos_no_ref": 3,
+      "cantos_final": 8,
+      "cantos_apos_alerta": 5,
+      "meta_cantos": 2,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "WIN",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 1,
+      "golos_apos_fora": 0
+    }
   ]
 }
