@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T15:58:17Z",
-  "event_chain_head": "426ae95082adacffe5ab76b389e4457686bc2decac752d01e5010f33ae0681ca",
+  "generated_at": "2026-12-03T16:33:47Z",
+  "event_chain_head": "92008f905d5d2d19b6b5ba146e909ebeb5b654dad5de4504b56ad55d2d7a2ffd",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1088,
+    "events": 1089,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "426ae95082adacffe5ab76b389e4457686bc2decac752d01e5010f33ae0681ca"
+    "head": "92008f905d5d2d19b6b5ba146e909ebeb5b654dad5de4504b56ad55d2d7a2ffd"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 544,
-    "pending": 12,
-    "signals_settled": 170,
+    "pending": 11,
+    "signals_settled": 171,
     "official_entries_settled": 308,
-    "cancelled": 88
+    "cancelled": 89
   },
   "records": [
     {
@@ -171,11 +171,39 @@
     {
       "id": "ce1:1650308:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-03T15:55:39Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "0e5704bd745fe2573df5a25221aa62e55ca57c575d5aa0ab19fa16b89a5f7be6",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-03T16:33:47Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 3,
+        "corners_final": 8,
+        "corners_after": 5,
+        "target": 2,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1650308:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 9.0,
+        "corners_at_alert": 2,
+        "league": "Stars League",
+        "match": "Al Ahli Doha vs Al Sadd",
+        "minimum_price": 1.8,
+        "minute": 26,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 3.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261202T210158117875Z:39719c08",
