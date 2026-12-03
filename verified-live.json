@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T16:33:47Z",
-  "event_chain_head": "92008f905d5d2d19b6b5ba146e909ebeb5b654dad5de4504b56ad55d2d7a2ffd",
+  "generated_at": "2026-12-03T17:28:31Z",
+  "event_chain_head": "f3cb671a6a50b99f52d0671f8c9d60d23fba69d2dc7225e0e1aedd86d18e5930",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1089,
+    "events": 1090,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "92008f905d5d2d19b6b5ba146e909ebeb5b654dad5de4504b56ad55d2d7a2ffd"
+    "head": "f3cb671a6a50b99f52d0671f8c9d60d23fba69d2dc7225e0e1aedd86d18e5930"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,8 +153,8 @@
   },
   "summary": {
     "total": 544,
-    "pending": 11,
-    "signals_settled": 171,
+    "pending": 10,
+    "signals_settled": 172,
     "official_entries_settled": 308,
     "cancelled": 89
   },
@@ -162,11 +162,39 @@
     {
       "id": "ce1:1603095:shark",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-03T15:58:17Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "475a2338b12500dea076bd3535472adfb8e75ebe3425a7786dd45b47bd7b3451",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-03T17:28:30Z",
+      "result": "WIN",
+      "outcome": {
+        "corners_reference": 8,
+        "corners_final": 12,
+        "corners_after": 4,
+        "target": 4,
+        "technical_result": "WIN",
+        "entry_status": "confirmada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1603095:shark",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 9.0,
+        "corners_at_alert": 8,
+        "league": "Pro League",
+        "match": "Al Shabab vs Al-Ettifaq",
+        "minimum_price": 1.8,
+        "minute": 58,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 11.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "SHARK ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1650308:ht",
