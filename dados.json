@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1333,
-  "ganhos": 742,
+  "apostas": 1334,
+  "ganhos": 743,
   "perdidos": 591,
   "wr": 55.7,
   "meses": [
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 0.26,
-    "apostas": 2,
-    "wr": 50.0
+    "cresc_pct": 0.87,
+    "apostas": 3,
+    "wr": 66.7
    }
   ],
   "por_mercado": [
@@ -108,9 +108,9 @@
    },
    {
     "mercado": "Over Cantos HT",
-    "n": 220,
-    "wr": 56.8,
-    "roi": 9.09,
+    "n": 221,
+    "wr": 57.0,
+    "roi": 9.7,
     "pl_eur": 417.66
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "perdido",
    "ganho",
    "perdido",
    "cashout",
@@ -164,7 +163,8 @@
    "cashout",
    "perdido",
    "ganho",
-   "perdido"
+   "perdido",
+   "ganho"
   ],
   "historico": [
    {
@@ -173,13 +173,13 @@
     "jogo": "Riffa x Hidd",
     "mercado": "⛳ Over 2 corners · 1st half",
     "categoria": "Over Cantos HT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": 0.608,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261204T152238780743Z:d55330b2",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
