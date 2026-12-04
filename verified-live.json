@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:31:29Z",
-  "event_chain_head": "6dd93bf8756abd5d2e3e1d38877123a02677b49783bec7ebf1d6971a57adf9db",
+  "generated_at": "2026-12-04T21:12:08Z",
+  "event_chain_head": "0bfd4a1339b6cf98cb10e93f18cdf0d1aabf1165c3de8e88b2fc885d3b67fa32",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1097,
+    "events": 1098,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "6dd93bf8756abd5d2e3e1d38877123a02677b49783bec7ebf1d6971a57adf9db"
+    "head": "0bfd4a1339b6cf98cb10e93f18cdf0d1aabf1165c3de8e88b2fc885d3b67fa32"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 548,
-    "pending": 11,
-    "signals_settled": 173,
+    "pending": 10,
+    "signals_settled": 174,
     "official_entries_settled": 310,
-    "cancelled": 90
+    "cancelled": 91
   },
   "records": [
     {
       "id": "ce1:1551911:mid",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-04T20:31:29Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "c1c1ef26053632cdbbda3895979286649c9dc82edb722123dce87d306cecb22a",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-04T21:12:08Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 6,
+        "corners_final": 9,
+        "corners_after": 3,
+        "target": 3,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "Não entrada — outro motivo",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1551911:mid",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 8.0,
+        "corners_at_alert": 5,
+        "league": "Eerste Divisie",
+        "match": "FC OSS vs Almere City FC",
+        "minimum_price": 1.8,
+        "minute": 69,
+        "score_at_alert": "1-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 7.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "MID PRESSURE"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1552543:ht",
