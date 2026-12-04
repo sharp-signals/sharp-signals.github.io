@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T15:22:39Z",
-  "event_chain_head": "5ba5c9bd53b7bbfe1b28fb7643666989a41b007342fd6e7b5b0313e4f0f3103e",
+  "generated_at": "2026-12-04T16:53:01Z",
+  "event_chain_head": "bb286dd7d327895f05293ddc8a732dff6ccf9f132a4d2890b6fab60b40ff5911",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1093,
+    "events": 1094,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "5ba5c9bd53b7bbfe1b28fb7643666989a41b007342fd6e7b5b0313e4f0f3103e"
+    "head": "bb286dd7d327895f05293ddc8a732dff6ccf9f132a4d2890b6fab60b40ff5911"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 546,
-    "pending": 11,
+    "pending": 10,
     "signals_settled": 172,
-    "official_entries_settled": 309,
+    "official_entries_settled": 310,
     "cancelled": 89
   },
   "records": [
     {
       "id": "tip_proposal:20261204T152238780743Z:d55330b2",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-04T15:22:39Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "676d63ba91e6d808363e1cb1cc23e98d2834cb7af3b1f4332d39ff6cbba0e8e6",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-04T16:53:01Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261204T152238780743Z:d55330b2",
+        "market": "⛳ Over 2 corners · 1st half",
+        "match": "Riffa x Hidd",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261204T133401050448Z:0369411c",
