@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T13:34:01Z",
-  "event_chain_head": "8b98823884957ea876a1177691479e3297be496dbf04eca3c240ed08c8716c70",
+  "generated_at": "2026-12-04T13:46:09Z",
+  "event_chain_head": "4d21feb24767ce44fc82f74cb6d740a2b5015afb5bbdeed69a210b0921574161",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1091,
+    "events": 1092,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "8b98823884957ea876a1177691479e3297be496dbf04eca3c240ed08c8716c70"
+    "head": "4d21feb24767ce44fc82f74cb6d740a2b5015afb5bbdeed69a210b0921574161"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 545,
-    "pending": 11,
+    "pending": 10,
     "signals_settled": 172,
-    "official_entries_settled": 308,
+    "official_entries_settled": 309,
     "cancelled": 89
   },
   "records": [
     {
       "id": "tip_proposal:20261204T133401050448Z:0369411c",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-04T13:34:01Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "5185dbb773748d41b5dd5a1f0c43cfb15fe693bd92f961fb861271afbb08c91f",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-04T13:46:09Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.98,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261204T133401050448Z:0369411c",
+        "market": "⛳ Over 3 corners · 1st half",
+        "match": "Ashdod x M. Nazareth",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1603095:shark",
