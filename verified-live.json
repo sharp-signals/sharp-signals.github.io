@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T19:29:20Z",
-  "event_chain_head": "19be7c649a90f9809bee98919f8db1c128aafbc7c98a30c9ff7dbb755a2de5c6",
+  "generated_at": "2026-12-04T20:27:24Z",
+  "event_chain_head": "7213aaa2358afb976cfa3fed94bd36a613ee561a0921909d4d197508e032b382",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1095,
+    "events": 1096,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "19be7c649a90f9809bee98919f8db1c128aafbc7c98a30c9ff7dbb755a2de5c6"
+    "head": "7213aaa2358afb976cfa3fed94bd36a613ee561a0921909d4d197508e032b382"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 547,
-    "pending": 11,
-    "signals_settled": 172,
+    "pending": 10,
+    "signals_settled": 173,
     "official_entries_settled": 310,
-    "cancelled": 89
+    "cancelled": 90
   },
   "records": [
     {
       "id": "ce1:1552543:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-04T19:29:20Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "c94fcfb2f708699794729f44df1b550aac4ff4e28133f245a40586112f0593be",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-04T20:27:23Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 6,
+        "corners_final": 9,
+        "corners_after": 3,
+        "target": 2,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1552543:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 9.0,
+        "corners_at_alert": 6,
+        "league": "Ligue 2",
+        "match": "Dijon vs Sochaux",
+        "minimum_price": 1.8,
+        "minute": 29,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 7.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261204T152238780743Z:d55330b2",
