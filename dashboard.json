@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-04T14:30:56",
+ "atualizado": "2026-12-04T14:51:09",
  "dia_trading": "2026-12-04",
  "geral": {
   "inicio": "2026-06-06",
@@ -25,17 +25,17 @@
   "sinais": 436,
   "sinais_financeiros": 420,
   "ganhos": 211,
-  "perdidos": 203,
+  "perdidos": 204,
   "push": 5,
-  "pendentes": 1,
+  "pendentes": 0,
   "condicionais": 16,
   "condicionais_ganhos": 7,
   "condicionais_perdidos": 9,
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
-  "wr": 51.0,
-  "lucro_u": 7.95,
-  "roi": 1.9,
+  "wr": 50.8,
+  "lucro_u": 6.95,
+  "roi": 1.7,
   "por_estrategia": {
    "Golos (arquivo)": {
     "n": 31,
@@ -53,15 +53,15 @@
    "Sharp Pick": {
     "n": 211,
     "g": 110,
-    "p": 100,
-    "lucro": 8.74,
+    "p": 101,
+    "lucro": 7.74,
     "condicionais": 0,
     "condicionais_g": 0,
     "condicionais_p": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
     "n_financeiros": 211,
-    "wr": 52.4
+    "wr": 52.1
    },
    "Golos 2ª Parte": {
     "n": 194,
@@ -118,23 +118,23 @@
   "sinais": 1,
   "sinais_financeiros": 1,
   "ganhos": 0,
-  "perdidos": 0,
+  "perdidos": 1,
   "push": 0,
-  "pendentes": 1,
+  "pendentes": 0,
   "condicionais": 0,
   "condicionais_ganhos": 0,
   "condicionais_perdidos": 0,
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
   "wr": 0.0,
-  "lucro_u": 0.0,
-  "roi": 0.0,
+  "lucro_u": -1.0,
+  "roi": -100.0,
   "por_estrategia": {
    "Sharp Pick": {
     "n": 1,
     "g": 0,
-    "p": 0,
-    "lucro": 0.0,
+    "p": 1,
+    "lucro": -1.0,
     "condicionais": 0,
     "condicionais_g": 0,
     "condicionais_p": 0,
@@ -151,17 +151,17 @@
   "sinais": 5,
   "sinais_financeiros": 5,
   "ganhos": 2,
-  "perdidos": 2,
+  "perdidos": 3,
   "push": 0,
-  "pendentes": 1,
+  "pendentes": 0,
   "condicionais": 0,
   "condicionais_ganhos": 0,
   "condicionais_perdidos": 0,
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
-  "wr": 50.0,
-  "lucro_u": -0.22,
-  "roi": -5.6,
+  "wr": 40.0,
+  "lucro_u": -1.22,
+  "roi": -24.5,
   "por_estrategia": {
    "Golos 2ª Parte": {
     "n": 4,
@@ -179,8 +179,8 @@
    "Sharp Pick": {
     "n": 1,
     "g": 0,
-    "p": 0,
-    "lucro": 0.0,
+    "p": 1,
+    "lucro": -1.0,
     "condicionais": 0,
     "condicionais_g": 0,
     "condicionais_p": 0,
@@ -197,17 +197,17 @@
   "sinais": 4,
   "sinais_financeiros": 4,
   "ganhos": 2,
-  "perdidos": 1,
+  "perdidos": 2,
   "push": 0,
-  "pendentes": 1,
+  "pendentes": 0,
   "condicionais": 0,
   "condicionais_ganhos": 0,
   "condicionais_perdidos": 0,
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
-  "wr": 66.7,
-  "lucro_u": 0.78,
-  "roi": 25.8,
+  "wr": 50.0,
+  "lucro_u": -0.22,
+  "roi": -5.6,
   "por_estrategia": {
    "Golos 2ª Parte": {
     "n": 3,
@@ -225,8 +225,8 @@
    "Sharp Pick": {
     "n": 1,
     "g": 0,
-    "p": 0,
-    "lucro": 0.0,
+    "p": 1,
+    "lucro": -1.0,
     "condicionais": 0,
     "condicionais_g": 0,
     "condicionais_p": 0,
@@ -853,8 +853,8 @@
   {
    "data": "2026-12-04",
    "sinais": 1,
-   "lucro_dia": 0.0,
-   "lucro_acum": 7.95
+   "lucro_dia": -1.0,
+   "lucro_acum": 6.95
   }
  ],
  "serie_por_estrategia": {
@@ -1474,8 +1474,8 @@
    {
     "data": "2026-12-04",
     "sinais": 1,
-    "lucro_dia": 0.0,
-    "lucro_acum": 7.95
+    "lucro_dia": -1.0,
+    "lucro_acum": 6.95
    }
   ],
   "Golos (arquivo)": [
@@ -2278,8 +2278,8 @@
    {
     "data": "2026-12-04",
     "sinais": 1,
-    "lucro_dia": 0.0,
-    "lucro_acum": 8.74
+    "lucro_dia": -1.0,
+    "lucro_acum": 7.74
    }
   ]
  },
@@ -2291,17 +2291,17 @@
     "sinais": 436,
     "sinais_financeiros": 420,
     "ganhos": 211,
-    "perdidos": 203,
+    "perdidos": 204,
     "push": 5,
-    "pendentes": 1,
+    "pendentes": 0,
     "condicionais": 16,
     "condicionais_ganhos": 7,
     "condicionais_perdidos": 9,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 51.0,
-    "lucro_u": 7.95,
-    "roi": 1.9,
+    "wr": 50.8,
+    "lucro_u": 6.95,
+    "roi": 1.7,
     "por_estrategia": {
      "Golos (arquivo)": {
       "n": 31,
@@ -2319,15 +2319,15 @@
      "Sharp Pick": {
       "n": 211,
       "g": 110,
-      "p": 100,
-      "lucro": 8.74,
+      "p": 101,
+      "lucro": 7.74,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
       "n_financeiros": 211,
-      "wr": 52.4
+      "wr": 52.1
      },
      "Golos 2ª Parte": {
       "n": 194,
@@ -2350,23 +2350,23 @@
     "sinais": 1,
     "sinais_financeiros": 1,
     "ganhos": 0,
-    "perdidos": 0,
+    "perdidos": 1,
     "push": 0,
-    "pendentes": 1,
+    "pendentes": 0,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
     "wr": 0.0,
-    "lucro_u": 0.0,
-    "roi": 0.0,
+    "lucro_u": -1.0,
+    "roi": -100.0,
     "por_estrategia": {
      "Sharp Pick": {
       "n": 1,
       "g": 0,
-      "p": 0,
-      "lucro": 0.0,
+      "p": 1,
+      "lucro": -1.0,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
@@ -2383,17 +2383,17 @@
     "sinais": 5,
     "sinais_financeiros": 5,
     "ganhos": 2,
-    "perdidos": 2,
+    "perdidos": 3,
     "push": 0,
-    "pendentes": 1,
+    "pendentes": 0,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 50.0,
-    "lucro_u": -0.22,
-    "roi": -5.6,
+    "wr": 40.0,
+    "lucro_u": -1.22,
+    "roi": -24.5,
     "por_estrategia": {
      "Golos 2ª Parte": {
       "n": 4,
@@ -2411,8 +2411,8 @@
      "Sharp Pick": {
       "n": 1,
       "g": 0,
-      "p": 0,
-      "lucro": 0.0,
+      "p": 1,
+      "lucro": -1.0,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
@@ -2429,17 +2429,17 @@
     "sinais": 4,
     "sinais_financeiros": 4,
     "ganhos": 2,
-    "perdidos": 1,
+    "perdidos": 2,
     "push": 0,
-    "pendentes": 1,
+    "pendentes": 0,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 66.7,
-    "lucro_u": 0.78,
-    "roi": 25.8,
+    "wr": 50.0,
+    "lucro_u": -0.22,
+    "roi": -5.6,
     "por_estrategia": {
      "Golos 2ª Parte": {
       "n": 3,
@@ -2457,8 +2457,8 @@
      "Sharp Pick": {
       "n": 1,
       "g": 0,
-      "p": 0,
-      "lucro": 0.0,
+      "p": 1,
+      "lucro": -1.0,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
@@ -3085,14 +3085,13 @@
     {
      "data": "2026-12-04",
      "sinais": 1,
-     "lucro_dia": 0.0,
-     "lucro_acum": 7.95
+     "lucro_dia": -1.0,
+     "lucro_acum": 6.95
     }
    ],
-   "streak_atual": 2,
+   "streak_atual": 0,
    "streak_melhor": 10,
    "forma": [
-    "ganho",
     "perdido",
     "ganho",
     "ganho",
@@ -3106,7 +3105,8 @@
     "perdido",
     "perdido",
     "ganho",
-    "ganho"
+    "ganho",
+    "perdido"
    ],
    "melhor_dia": 8.35,
    "melhor_dia_data": "2026-06-07",
@@ -3796,30 +3796,30 @@
     "sinais": 211,
     "sinais_financeiros": 211,
     "ganhos": 110,
-    "perdidos": 100,
+    "perdidos": 101,
     "push": 0,
-    "pendentes": 1,
+    "pendentes": 0,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 52.4,
-    "lucro_u": 8.74,
-    "roi": 4.2,
+    "wr": 52.1,
+    "lucro_u": 7.74,
+    "roi": 3.7,
     "por_estrategia": {
      "Sharp Pick": {
       "n": 211,
       "g": 110,
-      "p": 100,
-      "lucro": 8.74,
+      "p": 101,
+      "lucro": 7.74,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
       "condicionais_push": 0,
       "condicionais_pendentes": 0,
       "n_financeiros": 211,
-      "wr": 52.4
+      "wr": 52.1
      }
     }
    },
@@ -3829,23 +3829,23 @@
     "sinais": 1,
     "sinais_financeiros": 1,
     "ganhos": 0,
-    "perdidos": 0,
+    "perdidos": 1,
     "push": 0,
-    "pendentes": 1,
+    "pendentes": 0,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
     "wr": 0.0,
-    "lucro_u": 0.0,
-    "roi": 0.0,
+    "lucro_u": -1.0,
+    "roi": -100.0,
     "por_estrategia": {
      "Sharp Pick": {
       "n": 1,
       "g": 0,
-      "p": 0,
-      "lucro": 0.0,
+      "p": 1,
+      "lucro": -1.0,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
@@ -3862,23 +3862,23 @@
     "sinais": 1,
     "sinais_financeiros": 1,
     "ganhos": 0,
-    "perdidos": 0,
+    "perdidos": 1,
     "push": 0,
-    "pendentes": 1,
+    "pendentes": 0,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
     "wr": 0.0,
-    "lucro_u": 0.0,
-    "roi": 0.0,
+    "lucro_u": -1.0,
+    "roi": -100.0,
     "por_estrategia": {
      "Sharp Pick": {
       "n": 1,
       "g": 0,
-      "p": 0,
-      "lucro": 0.0,
+      "p": 1,
+      "lucro": -1.0,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
@@ -3895,23 +3895,23 @@
     "sinais": 1,
     "sinais_financeiros": 1,
     "ganhos": 0,
-    "perdidos": 0,
+    "perdidos": 1,
     "push": 0,
-    "pendentes": 1,
+    "pendentes": 0,
     "condicionais": 0,
     "condicionais_ganhos": 0,
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
     "wr": 0.0,
-    "lucro_u": 0.0,
-    "roi": 0.0,
+    "lucro_u": -1.0,
+    "roi": -100.0,
     "por_estrategia": {
      "Sharp Pick": {
       "n": 1,
       "g": 0,
-      "p": 0,
-      "lucro": 0.0,
+      "p": 1,
+      "lucro": -1.0,
       "condicionais": 0,
       "condicionais_g": 0,
       "condicionais_p": 0,
@@ -4304,14 +4304,13 @@
     {
      "data": "2026-12-04",
      "sinais": 1,
-     "lucro_dia": 0.0,
-     "lucro_acum": 8.74
+     "lucro_dia": -1.0,
+     "lucro_acum": 7.74
     }
    ],
-   "streak_atual": 2,
+   "streak_atual": 0,
    "streak_melhor": 7,
    "forma": [
-    "ganho",
     "perdido",
     "ganho",
     "ganho",
@@ -4325,7 +4324,8 @@
     "perdido",
     "perdido",
     "ganho",
-    "ganho"
+    "ganho",
+    "perdido"
    ],
    "melhor_dia": 6.49,
    "melhor_dia_data": "2026-07-05",
@@ -4376,15 +4376,15 @@
   "Sharp Pick": {
    "n": 211,
    "g": 110,
-   "p": 100,
-   "lucro": 8.74,
+   "p": 101,
+   "lucro": 7.74,
    "condicionais": 0,
    "condicionais_g": 0,
    "condicionais_p": 0,
    "condicionais_push": 0,
    "condicionais_pendentes": 0,
    "n_financeiros": 211,
-   "wr": 52.4
+   "wr": 52.1
   },
   "Golos 2ª Parte": {
    "n": 194,
@@ -15434,7 +15434,7 @@
    "jogo": "Ajman vs Dubai United",
    "mercado": "Late Goal · Over 2.5 FT",
    "odd": 2.05,
-   "resultado": null
+   "resultado": "perdido"
   }
  ],
  "historico_condicionais": [
