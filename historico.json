@@ -6052,5 +6052,29 @@
       "golos_apos_casa": 1,
       "golos_apos_fora": 0
     }
+  ],
+  "2026-12-05": [
+    {
+      "alerta_id": "ce1:1555567:ht",
+      "fixture_id": 1555567,
+      "timestamp": "2026-12-05T14:14:13.537972",
+      "jogo": "Maccabi Tel Aviv vs Ironi Tiberias",
+      "liga": "Ligat Ha'al",
+      "janela": "HT ATTACK",
+      "tempo_alerta": 26,
+      "estrelas": 8.0,
+      "cantos_no_ref": 5,
+      "cantos_final": 7,
+      "cantos_apos_alerta": 2,
+      "meta_cantos": 2,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "VOID",
+      "condicao_preco": "Precisava de mais um canto do que o alvo para WIN",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 1,
+      "golos_apos_fora": 0
+    }
   ]
 }
