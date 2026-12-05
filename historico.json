@@ -6141,6 +6141,28 @@
       "justificacao_void": "Não entrada — preço demasiado alto",
       "golos_apos_casa": 0,
       "golos_apos_fora": 0
+    },
+    {
+      "alerta_id": "ce1:1550225:shark",
+      "fixture_id": 1550225,
+      "timestamp": "2026-12-05T22:28:34.520308",
+      "jogo": "Napoli vs Lecce",
+      "liga": "Serie A",
+      "janela": "SHARK ATTACK",
+      "tempo_alerta": 58,
+      "estrelas": 7.5,
+      "cantos_no_ref": 9,
+      "cantos_final": 15,
+      "cantos_apos_alerta": 6,
+      "meta_cantos": 4,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "WIN",
+      "condicao_preco": "Precisava de mais um canto do que o alvo para WIN",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 0,
+      "golos_apos_fora": 0
     }
   ]
 }
