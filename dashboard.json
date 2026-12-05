@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-05T19:26:32",
+ "atualizado": "2026-12-05T21:57:16",
  "dia_trading": "2026-12-05",
  "geral": {
   "inicio": "2026-06-06",
@@ -4386,7 +4386,7 @@
    "ticket_id": "prelive:2026-12-05:1",
    "ticket_slot": 1,
    "fire": false,
-   "resultado": null
+   "resultado": "ganho"
   }
  ],
  "por_estrategia": {
@@ -4435,10 +4435,10 @@
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
   "boletins": 48,
-  "greens": 12,
+  "greens": 13,
   "reds": 35,
-  "pendentes": 1,
-  "lucro": 10.6,
+  "pendentes": 0,
+  "lucro": 13.34,
   "ultimos": [
    {
     "ticket_id": "prelive:2026-12-05:1",
@@ -4448,7 +4448,7 @@
     "data": "2026-12-05",
     "tipo": "dupla",
     "odd": 3.74,
-    "resultado": null,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-12-05T06:15:45+00:00",
     "publication_confirmed": true,
@@ -4471,7 +4471,7 @@
       "hora": "18:15",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "ganho"
      }
     ]
    }
@@ -4484,7 +4484,7 @@
    "data": "2026-12-05",
    "tipo": "dupla",
    "odd": 3.74,
-   "resultado": null,
+   "resultado": "green",
    "u": 1.0,
    "published_at": "2026-12-05T06:15:45+00:00",
    "publication_confirmed": true,
@@ -4507,7 +4507,7 @@
      "hora": "18:15",
      "mercado": null,
      "odd": 1.91,
-     "resultado": null
+     "resultado": "ganho"
     }
    ]
   },
@@ -6315,7 +6315,7 @@
     "data": "2026-12-05",
     "tipo": "dupla",
     "odd": 3.74,
-    "resultado": null,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-12-05T06:15:45+00:00",
     "publication_confirmed": true,
@@ -6338,7 +6338,7 @@
       "hora": "18:15",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "ganho"
      }
     ]
    }
@@ -9221,7 +9221,7 @@
     "data": "2026-12-05",
     "tipo": "dupla",
     "odd": 3.74,
-    "resultado": null,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-12-05T06:15:45+00:00",
     "publication_confirmed": true,
@@ -9244,7 +9244,7 @@
       "hora": "18:15",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "ganho"
      }
     ],
     "accounting_confirmed": true,
@@ -9253,10 +9253,10 @@
    }
   ],
   "boletins": 72,
-  "greens": 16,
+  "greens": 17,
   "reds": 55,
-  "pendentes": 1,
-  "lucro": -0.75,
+  "pendentes": 0,
+  "lucro": 1.99,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
