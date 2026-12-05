@@ -6097,6 +6097,28 @@
       "justificacao_void": "Não entrada — preço demasiado alto",
       "golos_apos_casa": 2,
       "golos_apos_fora": 1
+    },
+    {
+      "alerta_id": "ce1:1552840:ht",
+      "fixture_id": 1552840,
+      "timestamp": "2026-12-05T20:54:17.183590",
+      "jogo": "Monaco vs Angers",
+      "liga": "Ligue 1",
+      "janela": "HT ATTACK",
+      "tempo_alerta": 30,
+      "estrelas": 9.5,
+      "cantos_no_ref": 6,
+      "cantos_final": 7,
+      "cantos_apos_alerta": 1,
+      "meta_cantos": 2,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "LOSS",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "LOSS",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 0,
+      "golos_apos_fora": 0
     }
   ]
 }
