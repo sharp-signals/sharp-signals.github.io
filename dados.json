@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1339,
-  "ganhos": 746,
+  "apostas": 1340,
+  "ganhos": 747,
   "perdidos": 593,
   "wr": 55.7,
   "meses": [
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 1.26,
-    "apostas": 8,
-    "wr": 62.5
+    "cresc_pct": 1.95,
+    "apostas": 9,
+    "wr": 66.7
    }
   ],
   "por_mercado": [
@@ -122,9 +122,9 @@
    },
    {
     "mercado": "Over cantos Individual",
-    "n": 81,
-    "wr": 45.7,
-    "roi": -9.25,
+    "n": 82,
+    "wr": 46.3,
+    "roi": -8.56,
     "pl_eur": -339.22
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "ganho",
    "cashout",
    "perdido",
    "perdido",
@@ -164,6 +163,7 @@
    "ganho",
    "ganho",
    "perdido",
+   "ganho",
    "ganho"
   ],
   "historico": [
@@ -173,13 +173,13 @@
     "jogo": "Santa Clara x Porto",
     "mercado": "⛳ Over 1.5 corners · Porto · 1st half",
     "categoria": "Over cantos Individual",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.92,
+    "pl_pct": 0.69,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261205T183809799108Z:905b9aa2",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
