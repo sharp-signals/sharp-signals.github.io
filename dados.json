@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1335,
-  "ganhos": 743,
+  "apostas": 1336,
+  "ganhos": 744,
   "perdidos": 592,
   "wr": 55.7,
   "meses": [
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 0.12,
-    "apostas": 4,
-    "wr": 50.0
+    "cresc_pct": 0.74,
+    "apostas": 5,
+    "wr": 60.0
    }
   ],
   "por_mercado": [
@@ -129,9 +129,9 @@
    },
    {
     "mercado": "Race to X corners",
-    "n": 57,
-    "wr": 66.7,
-    "roi": 10.97,
+    "n": 58,
+    "wr": 67.2,
+    "roi": 11.59,
     "pl_eur": 324.76
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "perdido",
    "cashout",
    "ganho",
    "cashout",
@@ -164,7 +163,8 @@
    "ganho",
    "perdido",
    "ganho",
-   "perdido"
+   "perdido",
+   "ganho"
   ],
   "historico": [
    {
@@ -173,13 +173,13 @@
     "jogo": "Bellunesi x Cittadela",
     "mercado": "🏁 Race to 9 corners · Cittadela",
     "categoria": "Race to X corners",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.83,
+    "pl_pct": 0.623,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261205T150038325354Z:1b215c07",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
