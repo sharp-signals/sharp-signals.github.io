@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1338,
-  "ganhos": 745,
+  "apostas": 1339,
+  "ganhos": 746,
   "perdidos": 593,
   "wr": 55.7,
   "meses": [
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 0.62,
-    "apostas": 7,
-    "wr": 57.1
+    "cresc_pct": 1.26,
+    "apostas": 8,
+    "wr": 62.5
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 737,
-    "wr": 58.6,
-    "roi": 47.27,
+    "n": 738,
+    "wr": 58.7,
+    "roi": 47.91,
     "pl_eur": 1369.94
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "cashout",
    "ganho",
    "cashout",
    "perdido",
@@ -164,7 +163,8 @@
    "perdido",
    "ganho",
    "ganho",
-   "perdido"
+   "perdido",
+   "ganho"
   ],
   "historico": [
    {
@@ -173,13 +173,13 @@
     "jogo": "Forli x Spezia",
     "mercado": "⛳ Over 8 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.85,
+    "pl_pct": 0.638,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261205T180923658561Z:1f3d2359",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
