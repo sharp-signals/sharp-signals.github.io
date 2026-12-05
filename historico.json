@@ -6075,6 +6075,28 @@
       "justificacao_void": "Não entrada — preço demasiado alto",
       "golos_apos_casa": 1,
       "golos_apos_fora": 0
+    },
+    {
+      "alerta_id": "ce1:1576255:shark",
+      "fixture_id": 1576255,
+      "timestamp": "2026-12-05T14:32:47.157827",
+      "jogo": "1. FC Kaiserslautern vs SpVgg Greuther Fürth",
+      "liga": "2. Bundesliga",
+      "janela": "SHARK ATTACK",
+      "tempo_alerta": 58,
+      "estrelas": 7.0,
+      "cantos_no_ref": 14,
+      "cantos_final": 16,
+      "cantos_apos_alerta": 2,
+      "meta_cantos": 4,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "LOSS",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "LOSS",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 2,
+      "golos_apos_fora": 1
     }
   ]
 }
