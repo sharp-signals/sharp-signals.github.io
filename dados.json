@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1340,
+  "apostas": 1341,
   "ganhos": 747,
-  "perdidos": 593,
+  "perdidos": 594,
   "wr": 55.7,
   "meses": [
    {
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 1.95,
-    "apostas": 9,
-    "wr": 66.7
+    "cresc_pct": 1.2,
+    "apostas": 10,
+    "wr": 60.0
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 738,
-    "wr": 58.7,
-    "roi": 47.91,
+    "n": 739,
+    "wr": 58.6,
+    "roi": 47.16,
     "pl_eur": 1369.94
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "cashout",
    "perdido",
    "perdido",
    "ganho",
@@ -164,7 +163,8 @@
    "ganho",
    "perdido",
    "ganho",
-   "ganho"
+   "ganho",
+   "perdido"
   ],
   "historico": [
    {
@@ -173,13 +173,13 @@
     "jogo": "Monaco x Angers",
     "mercado": "⛳ Over 11.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.89,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261205T210325261463Z:1d04eb3b",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
