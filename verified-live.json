@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:48:12Z",
-  "event_chain_head": "8112b74558b10ed0f674ce37c4fdc7ccbe51fcf4919c42d266d816641016b0c5",
+  "generated_at": "2026-12-06T18:48:36Z",
+  "event_chain_head": "914fe394e79ce2f111a285d82fcf8c4dfdf7a44d6a4f58bbdadea15af89d36cd",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1127,
+    "events": 1128,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "8112b74558b10ed0f674ce37c4fdc7ccbe51fcf4919c42d266d816641016b0c5"
+    "head": "914fe394e79ce2f111a285d82fcf8c4dfdf7a44d6a4f58bbdadea15af89d36cd"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 565,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 176,
-    "official_entries_settled": 319,
+    "official_entries_settled": 320,
     "cancelled": 94
   },
   "records": [
     {
       "id": "tip_proposal:20261206T184015944133Z:dca00c17",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T18:40:16Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "b207af34208fb9986c528d4c42fbec10a1baf32f9515a34f9382f29fecb51c06",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T18:48:35Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 2.0,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T184015944133Z:dca00c17",
+        "market": "⛳ Over 3.5 corners · Guimaraes · 1st half",
+        "match": "Estoril x Guimaraes",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T181140964047Z:f0ca4122",
