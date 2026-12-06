@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:41:57Z",
-  "event_chain_head": "e7513d4a79d71342c600287f0510d84dcff16f1f89fe81b68a811c6c3ad27851",
+  "generated_at": "2026-12-06T12:55:47Z",
+  "event_chain_head": "fc80bf946427de81b9c0534eaa620e28dc0fab5d5352c71755baf1697a19ef8a",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1107,
+    "events": 1108,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "e7513d4a79d71342c600287f0510d84dcff16f1f89fe81b68a811c6c3ad27851"
+    "head": "fc80bf946427de81b9c0534eaa620e28dc0fab5d5352c71755baf1697a19ef8a"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 555,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 174,
-    "official_entries_settled": 312,
+    "official_entries_settled": 313,
     "cancelled": 91
   },
   "records": [
     {
       "id": "tip_proposal:20261206T124156891936Z:e58514f0",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T12:41:57Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "4da2fb59c353f3b3282178daad2f6e4c2db0101bbb917f02a26240908d3f2924",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T12:55:46Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.8,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.6,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T124156891936Z:e58514f0",
+        "market": "🏁 Race to 9 corners · Belenenses",
+        "match": "Belenenses x Louletano",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T122706861682Z:f11e1010",
