@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:35:05Z",
-  "event_chain_head": "a7d5492234a91b0899f5a8498764eb5670248e31a3d964f7b65585351f1b0684",
+  "generated_at": "2026-12-06T17:46:58Z",
+  "event_chain_head": "7751c57ddffb9bd0d0535e3ee531c6161536a0849409dd54a3942d017a0bbf94",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1123,
+    "events": 1124,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "a7d5492234a91b0899f5a8498764eb5670248e31a3d964f7b65585351f1b0684"
+    "head": "7751c57ddffb9bd0d0535e3ee531c6161536a0849409dd54a3942d017a0bbf94"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 563,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 176,
-    "official_entries_settled": 317,
+    "official_entries_settled": 318,
     "cancelled": 94
   },
   "records": [
     {
       "id": "tip_proposal:20261206T173504987392Z:b7b075df",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T17:35:05Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "4fbe5fd63ba889f7453d65b158ca949c1b405e463b3ba120fab6b33d76e036f0",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T17:46:58Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T173504987392Z:b7b075df",
+        "market": "⛳ Over 6.5 corners · FT",
+        "match": "ASKO Kara x Al Ahly Cairo",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T154540960547Z:e8138d60",
