@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-06T06:18:57",
+ "atualizado": "2026-12-06T14:01:29",
  "dia_trading": "2026-12-06",
  "geral": {
   "inicio": "2026-06-06",
@@ -4344,7 +4344,7 @@
    "ticket_id": "prelive:2026-12-06:1",
    "ticket_slot": 1,
    "fire": false,
-   "resultado": null
+   "resultado": "ganho"
   }
  ],
  "por_estrategia": {
@@ -4429,7 +4429,7 @@
       "hora": "10:30",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "ganho"
      }
     ]
    }
@@ -4465,7 +4465,7 @@
      "hora": "10:30",
      "mercado": null,
      "odd": 1.91,
-     "resultado": null
+     "resultado": "ganho"
     }
    ]
   },
@@ -6331,7 +6331,7 @@
       "hora": "10:30",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "ganho"
      }
     ]
    }
@@ -9275,7 +9275,7 @@
       "hora": "10:30",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "ganho"
      }
     ],
     "accounting_confirmed": true,
