@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:58:13Z",
-  "event_chain_head": "41600773d4bad06194863b21e25a9fa7478548f2ed65d932641c6d396d645dc8",
+  "generated_at": "2026-12-06T15:11:49Z",
+  "event_chain_head": "9923a0c5ca7337a069aa80e451b8be18c00f9b279bc95df9cac6af4b59b166f6",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1119,
+    "events": 1120,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "41600773d4bad06194863b21e25a9fa7478548f2ed65d932641c6d396d645dc8"
+    "head": "9923a0c5ca7337a069aa80e451b8be18c00f9b279bc95df9cac6af4b59b166f6"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 561,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 176,
-    "official_entries_settled": 315,
+    "official_entries_settled": 316,
     "cancelled": 94
   },
   "records": [
     {
       "id": "tip_proposal:20261206T145812843741Z:75b4d925",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T14:58:13Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "373dfa5b787d3263fcabf46790f453df159351386ac3e362bf0429b2bebe10db",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T15:11:49Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 1.013,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 8,
+        "entry_id": "tip_proposal:20261206T145812843741Z:75b4d925",
+        "market": "⛳ Over 4.5 corners · FT",
+        "match": "Lok. Plovdiv x Levski",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 1.25
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T144042548272Z:74a06347",
