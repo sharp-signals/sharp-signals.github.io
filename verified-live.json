@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:20:36Z",
-  "event_chain_head": "62da4ca4338aa0b04a05e6281d48b656f669e215e9f8ca60c6a68cb1c255224e",
+  "generated_at": "2026-12-06T14:20:58Z",
+  "event_chain_head": "178a76412a38659ad49ce33f445766e464ee6fc796a3d93a3f72b42ee454b665",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1113,
+    "events": 1114,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "62da4ca4338aa0b04a05e6281d48b656f669e215e9f8ca60c6a68cb1c255224e"
+    "head": "178a76412a38659ad49ce33f445766e464ee6fc796a3d93a3f72b42ee454b665"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 559,
-    "pending": 17,
+    "pending": 16,
     "signals_settled": 174,
-    "official_entries_settled": 314,
+    "official_entries_settled": 315,
     "cancelled": 91
   },
   "records": [
     {
       "id": "tip_proposal:20261206T140420934643Z:8736aaae",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T14:04:21Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "124967f6a17f875b595da94d8cc34365479c3b9b53d55da4470fe49517ae38f4",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T14:20:58Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.82,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.615,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T140420934643Z:8736aaae",
+        "market": "⛳ Over 7.5 corners · FT",
+        "match": "Rochefortoise x Malinas",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1576258:mid",
