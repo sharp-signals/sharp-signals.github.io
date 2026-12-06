@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-06T06:07:59",
+ "atualizado": "2026-12-06T06:18:57",
  "dia_trading": "2026-12-06",
  "geral": {
   "inicio": "2026-06-06",
@@ -4321,7 +4321,32 @@
    "dias_verde_pct": 42.2
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "20:45",
+   "liga": "Major League Soccer",
+   "jogo": "Dallas vs St. Louis City",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.91,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-06:1",
+   "ticket_slot": 1,
+   "fire": true,
+   "resultado": null
+  },
+  {
+   "hora": "10:30",
+   "liga": "1. Lig",
+   "jogo": "Kayserispor vs Bodrumspor",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.91,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-06:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4367,80 +4392,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 48,
+  "boletins": 49,
   "greens": 13,
   "reds": 35,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 13.34,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-12-05:1",
+    "ticket_id": "prelive:2026-12-06:1",
     "ticket_slot": 1,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-12-05",
+    "data": "2026-12-06",
     "tipo": "dupla",
-    "odd": 3.74,
-    "resultado": "green",
+    "odd": 3.65,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-12-05T06:15:45+00:00",
+    "published_at": "2026-12-06T06:15:50+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1571653,
-      "casa": "Vihren",
-      "fora": "Hebar",
+      "fixture_id": 1653975,
+      "casa": "Dallas",
+      "fora": "St. Louis City",
+      "liga": null,
+      "hora": "20:45",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1585855,
+      "casa": "Kayserispor",
+      "fora": "Bodrumspor",
       "liga": null,
       "hora": "10:30",
       "mercado": null,
-      "odd": 1.96,
-      "resultado": "ganho"
-     },
-     {
-      "fixture_id": 1560293,
-      "casa": "Nyiregyhaza",
-      "fora": "MTK Budapest",
-      "liga": null,
-      "hora": "18:15",
-      "mercado": null,
       "odd": 1.91,
-      "resultado": "ganho"
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-12-05:1",
+   "ticket_id": "prelive:2026-12-06:1",
    "ticket_slot": 1,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-12-05",
+   "data": "2026-12-06",
    "tipo": "dupla",
-   "odd": 3.74,
-   "resultado": "green",
+   "odd": 3.65,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-12-05T06:15:45+00:00",
+   "published_at": "2026-12-06T06:15:50+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1571653,
-     "casa": "Vihren",
-     "fora": "Hebar",
+     "fixture_id": 1653975,
+     "casa": "Dallas",
+     "fora": "St. Louis City",
+     "liga": null,
+     "hora": "20:45",
+     "mercado": null,
+     "odd": 1.91,
+     "resultado": null
+    },
+    {
+     "fixture_id": 1585855,
+     "casa": "Kayserispor",
+     "fora": "Bodrumspor",
      "liga": null,
      "hora": "10:30",
      "mercado": null,
-     "odd": 1.96,
-     "resultado": "ganho"
-    },
-    {
-     "fixture_id": 1560293,
-     "casa": "Nyiregyhaza",
-     "fora": "MTK Budapest",
-     "liga": null,
-     "hora": "18:15",
-     "mercado": null,
      "odd": 1.91,
-     "resultado": "ganho"
+     "resultado": null
     }
    ]
   },
@@ -6272,6 +6297,41 @@
       "mercado": null,
       "odd": 1.91,
       "resultado": "ganho"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-06:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-06",
+    "tipo": "dupla",
+    "odd": 3.65,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-06T06:15:50+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1653975,
+      "casa": "Dallas",
+      "fora": "St. Louis City",
+      "liga": null,
+      "hora": "20:45",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1585855,
+      "casa": "Kayserispor",
+      "fora": "Bodrumspor",
+      "liga": null,
+      "hora": "10:30",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
      }
     ]
    }
@@ -9183,12 +9243,67 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2026-12-06:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-06",
+    "tipo": "dupla",
+    "odd": 3.65,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-06T06:15:50+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1653975,
+      "casa": "Dallas",
+      "fora": "St. Louis City",
+      "liga": null,
+      "hora": "20:45",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1585855,
+      "casa": "Kayserispor",
+      "fora": "Bodrumspor",
+      "liga": null,
+      "hora": "10:30",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2026-12-06:2",
+    "ticket_slot": 2,
+    "data": "2026-12-06",
+    "tipo": "dupla",
+    "odd": 3.44,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-06T06:15:49+00:00",
+    "publication_confirmed": true,
+    "accounting_confirmed": true,
+    "publication_channel": "goal",
+    "free_publication_confirmed": false,
+    "leg_count": 2,
+    "legs_disclosed": false,
+    "pernas": []
    }
   ],
-  "boletins": 72,
+  "boletins": 74,
   "greens": 17,
   "reds": 55,
-  "pendentes": 0,
+  "pendentes": 2,
   "lucro": 1.99,
   "excluidos_sem_recibo_valido": 0
  },
