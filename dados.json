@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1345,
-  "ganhos": 749,
+  "apostas": 1346,
+  "ganhos": 750,
   "perdidos": 596,
   "wr": 55.7,
   "meses": [
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 0.92,
-    "apostas": 14,
-    "wr": 57.1
+    "cresc_pct": 1.93,
+    "apostas": 15,
+    "wr": 60.0
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 740,
-    "wr": 58.6,
-    "roi": 47.77,
+    "n": 741,
+    "wr": 58.7,
+    "roi": 48.78,
     "pl_eur": 1369.94
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "perdido",
    "ganho",
    "perdido",
    "ganho",
@@ -164,6 +163,7 @@
    "perdido",
    "ganho",
    "perdido",
+   "ganho",
    "ganho"
   ],
   "historico": [
@@ -173,13 +173,13 @@
     "jogo": "Lok. Plovdiv x Levski",
     "mercado": "⛳ Over 4.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": 1.013,
     "stake_pct": 1.25,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261206T145812843741Z:75b4d925",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 8
    },
