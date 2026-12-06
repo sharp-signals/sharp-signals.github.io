@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:41:32Z",
-  "event_chain_head": "efcbaa2b3962b256048d1865be7ff22ad4f2c506420e74e3fd0c414ba9e853f1",
+  "generated_at": "2026-12-06T14:42:38Z",
+  "event_chain_head": "e5562a0d662cbb3bdc917c8ec5d06152c236a00e6244c4142907d17f7cf04861",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1116,
+    "events": 1117,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "efcbaa2b3962b256048d1865be7ff22ad4f2c506420e74e3fd0c414ba9e853f1"
+    "head": "e5562a0d662cbb3bdc917c8ec5d06152c236a00e6244c4142907d17f7cf04861"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 560,
-    "pending": 16,
-    "signals_settled": 174,
+    "pending": 15,
+    "signals_settled": 175,
     "official_entries_settled": 315,
-    "cancelled": 92
+    "cancelled": 93
   },
   "records": [
     {
@@ -267,11 +267,39 @@
     {
       "id": "ce1:1576258:shark",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T13:48:03Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "51d55c596a18df50ccfd57fde220bd3d2cf7078c6713f25bc906ff8166942214",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-06T14:42:38Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 12,
+        "corners_final": 19,
+        "corners_after": 7,
+        "target": 4,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "Precisava de mais um canto do que o alvo para WIN",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1576258:shark",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.5,
+        "corners_at_alert": 12,
+        "league": "2. Bundesliga",
+        "match": "FC St. Pauli vs 1. FC Heidenheim",
+        "minimum_price": 1.8,
+        "minute": 56,
+        "score_at_alert": "0-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 15.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "SHARK ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T124156891936Z:e58514f0",
