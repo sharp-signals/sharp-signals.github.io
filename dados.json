@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1344,
-  "ganhos": 748,
+  "apostas": 1345,
+  "ganhos": 749,
   "perdidos": 596,
   "wr": 55.7,
   "meses": [
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 0.3,
-    "apostas": 13,
-    "wr": 53.8
+    "cresc_pct": 0.92,
+    "apostas": 14,
+    "wr": 57.1
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 739,
+    "n": 740,
     "wr": 58.6,
-    "roi": 47.16,
+    "roi": 47.77,
     "pl_eur": 1369.94
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "cashout",
    "perdido",
    "ganho",
    "perdido",
@@ -164,7 +163,8 @@
    "perdido",
    "perdido",
    "ganho",
-   "perdido"
+   "perdido",
+   "ganho"
   ],
   "historico": [
    {
@@ -173,13 +173,13 @@
     "jogo": "Rochefortoise x Malinas",
     "mercado": "⛳ Over 7.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.82,
+    "pl_pct": 0.615,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261206T140420934643Z:8736aaae",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
