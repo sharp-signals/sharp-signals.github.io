@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:42:38Z",
-  "event_chain_head": "e5562a0d662cbb3bdc917c8ec5d06152c236a00e6244c4142907d17f7cf04861",
+  "generated_at": "2026-12-06T14:42:51Z",
+  "event_chain_head": "2722795362a3f24f0fe21ae5a7964c60368306ac7d0ac631111a9d6146a00f64",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1117,
+    "events": 1118,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "e5562a0d662cbb3bdc917c8ec5d06152c236a00e6244c4142907d17f7cf04861"
+    "head": "2722795362a3f24f0fe21ae5a7964c60368306ac7d0ac631111a9d6146a00f64"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 560,
-    "pending": 15,
-    "signals_settled": 175,
+    "pending": 14,
+    "signals_settled": 176,
     "official_entries_settled": 315,
-    "cancelled": 93
+    "cancelled": 94
   },
   "records": [
     {
@@ -226,11 +226,39 @@
     {
       "id": "ce1:1576258:mid",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T13:59:59Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "4c44c0a85ea6d8e7c355450072e2a1e92becb07ecc8239fb3fca54b30e0be4d1",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-06T14:42:51Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 15,
+        "corners_final": 19,
+        "corners_after": 4,
+        "target": 3,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "Precisava de mais um canto do que o alvo para WIN",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1576258:mid",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 8.0,
+        "corners_at_alert": 13,
+        "league": "2. Bundesliga",
+        "match": "FC St. Pauli vs 1. FC Heidenheim",
+        "minimum_price": 1.8,
+        "minute": 68,
+        "score_at_alert": "0-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 15.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "MID PRESSURE"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T135813445710Z:cf72c9f7",
