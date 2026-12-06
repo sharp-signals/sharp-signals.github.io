@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T21:00:26Z",
-  "event_chain_head": "5c9fd65fd020ff75d83b206ae96b0d5fe1feda80fefc496fb14e2566c1238938",
+  "generated_at": "2026-12-06T21:23:56Z",
+  "event_chain_head": "23c8269d53318bcbf033032cb71587eb5b3308c6958a21d498a1c9633f039d44",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1134,
+    "events": 1135,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "5c9fd65fd020ff75d83b206ae96b0d5fe1feda80fefc496fb14e2566c1238938"
+    "head": "23c8269d53318bcbf033032cb71587eb5b3308c6958a21d498a1c9633f039d44"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 568,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 176,
-    "official_entries_settled": 321,
+    "official_entries_settled": 322,
     "cancelled": 94
   },
   "records": [
     {
       "id": "tip_proposal:20261206T210026472498Z:5a0ba419",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T21:00:26Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "8d49aa351506c17b6d0183496204a4c50a88d9753df655077f74aa19bb6f0ee9",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T21:23:56Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T210026472498Z:5a0ba419",
+        "market": "⛳ Over 9.5 corners · FT",
+        "match": "Milan x Parma",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T192747999523Z:a0fbebc0",
