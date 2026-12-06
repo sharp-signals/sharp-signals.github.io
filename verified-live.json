@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:27:07Z",
-  "event_chain_head": "4b704cf2e44931f4ecdce269e94d9ee0d0b6c8d5265e1c71385ecdc36547dd2b",
+  "generated_at": "2026-12-06T12:37:54Z",
+  "event_chain_head": "94717c21bc48876ed0da8dcf9272cd8b0ba0a0d061478281e9047eb9625a6ceb",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1105,
+    "events": 1106,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "4b704cf2e44931f4ecdce269e94d9ee0d0b6c8d5265e1c71385ecdc36547dd2b"
+    "head": "94717c21bc48876ed0da8dcf9272cd8b0ba0a0d061478281e9047eb9625a6ceb"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 554,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 174,
-    "official_entries_settled": 311,
+    "official_entries_settled": 312,
     "cancelled": 91
   },
   "records": [
     {
       "id": "tip_proposal:20261206T122706861682Z:f11e1010",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T12:27:07Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "7f11b44a7e5ba81e34c80909dd5b6cfac4316f3ab51f0d4c37f0b88547b83065",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-06T12:37:53Z",
+      "result": "VOID",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.0,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 9,
+        "entry_id": "tip_proposal:20261206T122706861682Z:f11e1010",
+        "market": "⛳ Over 8 corners · FT",
+        "match": "Arda x Dunav Ruse",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 2.0
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T111844916175Z:0db06c2b",
