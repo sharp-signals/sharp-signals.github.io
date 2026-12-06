@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:40:16Z",
-  "event_chain_head": "2277bc78fcd05b593d23a8454a660c56f5c283cf80010360bf854e53db1c4b5a",
+  "generated_at": "2026-12-06T18:48:12Z",
+  "event_chain_head": "8112b74558b10ed0f674ce37c4fdc7ccbe51fcf4919c42d266d816641016b0c5",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1126,
+    "events": 1127,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "2277bc78fcd05b593d23a8454a660c56f5c283cf80010360bf854e53db1c4b5a"
+    "head": "8112b74558b10ed0f674ce37c4fdc7ccbe51fcf4919c42d266d816641016b0c5"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 565,
-    "pending": 16,
+    "pending": 15,
     "signals_settled": 176,
-    "official_entries_settled": 318,
+    "official_entries_settled": 319,
     "cancelled": 94
   },
   "records": [
@@ -171,11 +171,34 @@
     {
       "id": "tip_proposal:20261206T181140964047Z:f0ca4122",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T18:11:41Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "8155bf7c26bbc2ec82511b5b37d57371418f3a2b8dbb51bdad6521d3027ed1e9",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T18:48:11Z",
+      "result": "VOID",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.0,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T181140964047Z:f0ca4122",
+        "market": "⛳ Over 8 corners · FT",
+        "match": "Velez Mostar x Zrinjski",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T173504987392Z:b7b075df",
