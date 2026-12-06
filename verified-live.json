@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:27:48Z",
-  "event_chain_head": "ebbccd7a9e58fd6b5c8448b8c1fd398c50cec8bbfbccf9b549b870343728e4d8",
+  "generated_at": "2026-12-06T19:50:04Z",
+  "event_chain_head": "5fc436ce5966ca0e8e6a3dc33d71cbdd1ca59339beaa4970fa8bb95ed9886531",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1130,
+    "events": 1131,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "ebbccd7a9e58fd6b5c8448b8c1fd398c50cec8bbfbccf9b549b870343728e4d8"
+    "head": "5fc436ce5966ca0e8e6a3dc33d71cbdd1ca59339beaa4970fa8bb95ed9886531"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 567,
-    "pending": 16,
+    "pending": 15,
     "signals_settled": 176,
-    "official_entries_settled": 320,
+    "official_entries_settled": 321,
     "cancelled": 94
   },
   "records": [
@@ -171,11 +171,34 @@
     {
       "id": "tip_proposal:20261206T191933459962Z:f202b82a",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T19:19:33Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "f115a0fbe4ec8cc6ab3a271355b1ff98f97221c2cdb41f6af081c9667726feb4",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T19:50:04Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.112,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T191933459962Z:f202b82a",
+        "market": "⛳ Over 9.5 corners · FT",
+        "match": "Estoril x Guimaraes",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T184015944133Z:dca00c17",
