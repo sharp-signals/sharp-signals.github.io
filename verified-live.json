@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:04:21Z",
-  "event_chain_head": "72dc2532507dd02ffef49a36e47f5678030bfa1424246c2fffeca38b5cf93ae9",
+  "generated_at": "2026-12-06T14:20:36Z",
+  "event_chain_head": "62da4ca4338aa0b04a05e6281d48b656f669e215e9f8ca60c6a68cb1c255224e",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1112,
+    "events": 1113,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "72dc2532507dd02ffef49a36e47f5678030bfa1424246c2fffeca38b5cf93ae9"
+    "head": "62da4ca4338aa0b04a05e6281d48b656f669e215e9f8ca60c6a68cb1c255224e"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 559,
-    "pending": 18,
+    "pending": 17,
     "signals_settled": 174,
-    "official_entries_settled": 313,
+    "official_entries_settled": 314,
     "cancelled": 91
   },
   "records": [
@@ -180,11 +180,34 @@
     {
       "id": "tip_proposal:20261206T135813445710Z:cf72c9f7",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T13:58:13Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "4ddc6f019a08f30cd2abca64a7fefa9b06b6488f8802367b369f898410367308",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T14:20:36Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T135813445710Z:cf72c9f7",
+        "market": "⛳ Over 3 corners · 1st half",
+        "match": "Lok. Plovdiv x Levski Sofia",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1576258:shark",
