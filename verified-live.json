@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:45:41Z",
-  "event_chain_head": "4c5eee68312813f977a43ede634c6401fa5406f9039115dba689bc255574fc6b",
+  "generated_at": "2026-12-06T15:54:21Z",
+  "event_chain_head": "b5b1daa271ed3b08dbb7699f9f0cff431ca509a8722f5b6d262b90844067c06f",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1121,
+    "events": 1122,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "4c5eee68312813f977a43ede634c6401fa5406f9039115dba689bc255574fc6b"
+    "head": "b5b1daa271ed3b08dbb7699f9f0cff431ca509a8722f5b6d262b90844067c06f"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 562,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 176,
-    "official_entries_settled": 316,
+    "official_entries_settled": 317,
     "cancelled": 94
   },
   "records": [
     {
       "id": "tip_proposal:20261206T154540960547Z:e8138d60",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T15:45:41Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "a77b5909d061fff10bab3ab533d3e3e0b82e54ae05c20061ac4192ab57c3f63a",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T15:54:20Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T154540960547Z:e8138d60",
+        "market": "⛳ Over 10 corners · FT",
+        "match": "Maribor x Radomlje",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T145812843741Z:75b4d925",
