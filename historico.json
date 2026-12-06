@@ -6187,6 +6187,28 @@
       "justificacao_void": "Não entrada — preço demasiado alto",
       "golos_apos_casa": 2,
       "golos_apos_fora": 0
+    },
+    {
+      "alerta_id": "ce1:1576258:mid",
+      "fixture_id": 1576258,
+      "timestamp": "2026-12-06T14:42:46.016483",
+      "jogo": "FC St. Pauli vs 1. FC Heidenheim",
+      "liga": "2. Bundesliga",
+      "janela": "MID PRESSURE",
+      "tempo_alerta": 68,
+      "estrelas": 8.0,
+      "cantos_no_ref": 15,
+      "cantos_final": 19,
+      "cantos_apos_alerta": 4,
+      "meta_cantos": 3,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "WIN",
+      "condicao_preco": "Precisava de mais um canto do que o alvo para WIN",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 2,
+      "golos_apos_fora": 0
     }
   ]
 }
