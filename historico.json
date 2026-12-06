@@ -6164,5 +6164,29 @@
       "golos_apos_casa": 0,
       "golos_apos_fora": 0
     }
+  ],
+  "2026-12-06": [
+    {
+      "alerta_id": "ce1:1576258:shark",
+      "fixture_id": 1576258,
+      "timestamp": "2026-12-06T14:42:32.959150",
+      "jogo": "FC St. Pauli vs 1. FC Heidenheim",
+      "liga": "2. Bundesliga",
+      "janela": "SHARK ATTACK",
+      "tempo_alerta": 56,
+      "estrelas": 7.5,
+      "cantos_no_ref": 12,
+      "cantos_final": 19,
+      "cantos_apos_alerta": 7,
+      "meta_cantos": 4,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "WIN",
+      "condicao_preco": "Precisava de mais um canto do que o alvo para WIN",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 2,
+      "golos_apos_fora": 0
+    }
   ]
 }
