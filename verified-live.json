@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:50:39Z",
-  "event_chain_head": "b9499e3996c3503e77cbd113deabb07b05ff359da5848e728edc31a4bd3bebfc",
+  "generated_at": "2026-12-06T19:58:05Z",
+  "event_chain_head": "92c8455abcb292dec6d02b436d452a01e859ebe30737d74ab2cd8286d528b12a",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1132,
+    "events": 1133,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "b9499e3996c3503e77cbd113deabb07b05ff359da5848e728edc31a4bd3bebfc"
+    "head": "92c8455abcb292dec6d02b436d452a01e859ebe30737d74ab2cd8286d528b12a"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 567,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 176,
-    "official_entries_settled": 320,
+    "official_entries_settled": 321,
     "cancelled": 94
   },
   "records": [
     {
       "id": "tip_proposal:20261206T192747999523Z:a0fbebc0",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T19:27:48Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "814d9f03b178376a22a7c6ca568bd7cd0ee5112f4a34743da255695bdab7bc85",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T19:58:05Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -1.25,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 8,
+        "entry_id": "tip_proposal:20261206T192747999523Z:a0fbebc0",
+        "market": "⛳ Over 5.5 corners · FT",
+        "match": "Petrolul x Craiova",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 1.25
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T191933459962Z:f202b82a",
