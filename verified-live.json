@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:40:42Z",
-  "event_chain_head": "e8e46dfcfdb0bd047027e872ba1cc949d1de65418b46122f8a67d448b63ec413",
+  "generated_at": "2026-12-06T14:41:32Z",
+  "event_chain_head": "efcbaa2b3962b256048d1865be7ff22ad4f2c506420e74e3fd0c414ba9e853f1",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1115,
+    "events": 1116,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "e8e46dfcfdb0bd047027e872ba1cc949d1de65418b46122f8a67d448b63ec413"
+    "head": "efcbaa2b3962b256048d1865be7ff22ad4f2c506420e74e3fd0c414ba9e853f1"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 560,
-    "pending": 17,
+    "pending": 16,
     "signals_settled": 174,
     "official_entries_settled": 315,
-    "cancelled": 91
+    "cancelled": 92
   },
   "records": [
     {
       "id": "tip_proposal:20261206T144042548272Z:74a06347",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-06T14:40:42Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "95204dd9d1f6e4a1ad63027e2b42f65b7cfa9c0e0c569b7657726f38a5f5479e",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-06T14:41:32Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261206T144042548272Z:74a06347",
+        "market": "⛳ Over 13 corners · FT",
+        "match": "Genclerbirligi x Eyuspor",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261206T140420934643Z:8736aaae",
