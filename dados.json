@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1355,
+  "apostas": 1356,
   "ganhos": 756,
-  "perdidos": 599,
+  "perdidos": 600,
   "wr": 55.8,
   "meses": [
    {
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 3.72,
-    "apostas": 24,
-    "wr": 62.5
+    "cresc_pct": 2.97,
+    "apostas": 25,
+    "wr": 60.0
    }
   ],
   "por_mercado": [
@@ -129,9 +129,9 @@
    },
    {
     "mercado": "Race to X corners",
-    "n": 59,
-    "wr": 67.8,
-    "roi": 12.19,
+    "n": 60,
+    "wr": 66.7,
+    "roi": 11.44,
     "pl_eur": 324.76
    },
    {
@@ -151,7 +151,6 @@
   ],
   "forma": [
    "perdido",
-   "perdido",
    "ganho",
    "perdido",
    "ganho",
@@ -164,6 +163,7 @@
    "ganho",
    "ganho",
    "ganho",
+   "perdido",
    "perdido"
   ],
   "historico": [
@@ -205,13 +205,13 @@
     "jogo": "Bnei Sakhnin x H. Tel Aviv",
     "mercado": "🏁 Race to 7 corners · H. Tel Aviv",
     "categoria": "Race to X corners",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.91,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261207T192647024954Z:a78f56d8",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
