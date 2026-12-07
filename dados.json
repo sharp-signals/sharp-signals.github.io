@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1354,
+  "apostas": 1355,
   "ganhos": 756,
-  "perdidos": 598,
+  "perdidos": 599,
   "wr": 55.8,
   "meses": [
    {
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 4.47,
-    "apostas": 23,
-    "wr": 65.2
+    "cresc_pct": 3.72,
+    "apostas": 24,
+    "wr": 62.5
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 745,
-    "wr": 58.8,
-    "roi": 49.36,
+    "n": 746,
+    "wr": 58.7,
+    "roi": 48.61,
     "pl_eur": 1369.94
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "ganho",
    "perdido",
    "perdido",
    "ganho",
@@ -164,7 +163,8 @@
    "perdido",
    "ganho",
    "ganho",
-   "ganho"
+   "ganho",
+   "perdido"
   ],
   "historico": [
    {
@@ -221,13 +221,13 @@
     "jogo": "Bnei Sakhnin x H. Tel Aviv",
     "mercado": "⛳ Over 8.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261207T192452388708Z:7a0b94f3",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
