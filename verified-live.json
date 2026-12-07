@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:52:25Z",
-  "event_chain_head": "0666eb7edb026d0abe7414600cf9065400d2f284eeb9815e95812b0f686c86ec",
+  "generated_at": "2026-12-07T15:52:46Z",
+  "event_chain_head": "43b24ba09a518c36b7bbb4e024e3269989774d556a7bcae382155455cd684e69",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1140,
+    "events": 1141,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "0666eb7edb026d0abe7414600cf9065400d2f284eeb9815e95812b0f686c86ec"
+    "head": "43b24ba09a518c36b7bbb4e024e3269989774d556a7bcae382155455cd684e69"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 571,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 177,
-    "official_entries_settled": 323,
+    "official_entries_settled": 324,
     "cancelled": 95
   },
   "records": [
     {
       "id": "tip_proposal:20261207T153401718406Z:e112d0aa",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-07T15:34:02Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "c0dd3b33f2dac523e5f6e501e86ebcf1350041f07c11be9bd567a8cdc50ca3da",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-07T15:52:46Z",
+      "result": "VOID",
+      "outcome": {
+        "odds": 1.84,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.0,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261207T153401718406Z:e112d0aa",
+        "market": "⛳ Over 2 corners · 1st half",
+        "match": "Shafa Baku x Neftchi Baku",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261207T152546806299Z:780b3b3e",
