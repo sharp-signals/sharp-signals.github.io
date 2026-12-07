@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-06T22:33:56",
+ "atualizado": "2026-12-07T00:04:18",
  "dia_trading": "2026-12-06",
  "geral": {
   "inicio": "2026-06-06",
@@ -4456,7 +4456,7 @@
    "ticket_id": "prelive:2026-12-06:1",
    "ticket_slot": 1,
    "fire": true,
-   "resultado": null
+   "resultado": "ganho"
   },
   {
    "hora": "10:30",
@@ -4517,10 +4517,10 @@
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
   "boletins": 49,
-  "greens": 13,
+  "greens": 14,
   "reds": 35,
-  "pendentes": 1,
-  "lucro": 13.34,
+  "pendentes": 0,
+  "lucro": 15.99,
   "ultimos": [
    {
     "ticket_id": "prelive:2026-12-06:1",
@@ -4530,7 +4530,7 @@
     "data": "2026-12-06",
     "tipo": "dupla",
     "odd": 3.65,
-    "resultado": null,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-12-06T06:15:50+00:00",
     "publication_confirmed": true,
@@ -4543,7 +4543,7 @@
       "hora": "20:45",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "ganho"
      },
      {
       "fixture_id": 1585855,
@@ -4566,7 +4566,7 @@
    "data": "2026-12-06",
    "tipo": "dupla",
    "odd": 3.65,
-   "resultado": null,
+   "resultado": "green",
    "u": 1.0,
    "published_at": "2026-12-06T06:15:50+00:00",
    "publication_confirmed": true,
@@ -4579,7 +4579,7 @@
      "hora": "20:45",
      "mercado": null,
      "odd": 1.91,
-     "resultado": null
+     "resultado": "ganho"
     },
     {
      "fixture_id": 1585855,
@@ -6432,7 +6432,7 @@
     "data": "2026-12-06",
     "tipo": "dupla",
     "odd": 3.65,
-    "resultado": null,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-12-06T06:15:50+00:00",
     "publication_confirmed": true,
@@ -6445,7 +6445,7 @@
       "hora": "20:45",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "ganho"
      },
      {
       "fixture_id": 1585855,
@@ -9376,7 +9376,7 @@
     "data": "2026-12-06",
     "tipo": "dupla",
     "odd": 3.65,
-    "resultado": null,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-12-06T06:15:50+00:00",
     "publication_confirmed": true,
@@ -9389,7 +9389,7 @@
       "hora": "20:45",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "ganho"
      },
      {
       "fixture_id": 1585855,
@@ -9446,10 +9446,10 @@
    }
   ],
   "boletins": 74,
-  "greens": 18,
+  "greens": 19,
   "reds": 55,
-  "pendentes": 1,
-  "lucro": 4.43,
+  "pendentes": 0,
+  "lucro": 7.08,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
