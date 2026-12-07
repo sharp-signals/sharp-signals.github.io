@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-07T06:03:58",
+ "atualizado": "2026-12-07T06:24:21",
  "dia_trading": "2026-12-07",
  "geral": {
   "inicio": "2026-06-06",
@@ -4281,7 +4281,32 @@
    "dias_verde_pct": 41.5
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "14:00",
+   "liga": "1. Lig",
+   "jogo": "Igdir FK vs Sivasspor",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.91,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-07:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  },
+  {
+   "hora": "18:00",
+   "liga": "Liga I",
+   "jogo": "Dinamo Bucuresti vs Otelul",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.95,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-07:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4327,80 +4352,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 49,
+  "boletins": 50,
   "greens": 14,
   "reds": 35,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 15.99,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-12-06:1",
+    "ticket_id": "prelive:2026-12-07:1",
     "ticket_slot": 1,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-12-06",
+    "data": "2026-12-07",
     "tipo": "dupla",
-    "odd": 3.65,
-    "resultado": "green",
+    "odd": 3.72,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-12-06T06:15:50+00:00",
+    "published_at": "2026-12-07T06:15:51+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1653975,
-      "casa": "Dallas",
-      "fora": "St. Louis City",
+      "fixture_id": 1585852,
+      "casa": "Igdir FK",
+      "fora": "Sivasspor",
       "liga": null,
-      "hora": "20:45",
+      "hora": "14:00",
       "mercado": null,
       "odd": 1.91,
-      "resultado": "ganho"
+      "resultado": null
      },
      {
-      "fixture_id": 1585855,
-      "casa": "Kayserispor",
-      "fora": "Bodrumspor",
+      "fixture_id": 1565321,
+      "casa": "Dinamo Bucuresti",
+      "fora": "Otelul",
       "liga": null,
-      "hora": "10:30",
+      "hora": "18:00",
       "mercado": null,
-      "odd": 1.91,
-      "resultado": "ganho"
+      "odd": 1.95,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-12-06:1",
+   "ticket_id": "prelive:2026-12-07:1",
    "ticket_slot": 1,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-12-06",
+   "data": "2026-12-07",
    "tipo": "dupla",
-   "odd": 3.65,
-   "resultado": "green",
+   "odd": 3.72,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-12-06T06:15:50+00:00",
+   "published_at": "2026-12-07T06:15:51+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1653975,
-     "casa": "Dallas",
-     "fora": "St. Louis City",
+     "fixture_id": 1585852,
+     "casa": "Igdir FK",
+     "fora": "Sivasspor",
      "liga": null,
-     "hora": "20:45",
+     "hora": "14:00",
      "mercado": null,
      "odd": 1.91,
-     "resultado": "ganho"
+     "resultado": null
     },
     {
-     "fixture_id": 1585855,
-     "casa": "Kayserispor",
-     "fora": "Bodrumspor",
+     "fixture_id": 1565321,
+     "casa": "Dinamo Bucuresti",
+     "fora": "Otelul",
      "liga": null,
-     "hora": "10:30",
+     "hora": "18:00",
      "mercado": null,
-     "odd": 1.91,
-     "resultado": "ganho"
+     "odd": 1.95,
+     "resultado": null
     }
    ]
   },
@@ -6267,6 +6292,41 @@
       "mercado": null,
       "odd": 1.91,
       "resultado": "ganho"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-07:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-07",
+    "tipo": "dupla",
+    "odd": 3.72,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-07T06:15:51+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1585852,
+      "casa": "Igdir FK",
+      "fora": "Sivasspor",
+      "liga": null,
+      "hora": "14:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1565321,
+      "casa": "Dinamo Bucuresti",
+      "fora": "Otelul",
+      "liga": null,
+      "hora": "18:00",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
      }
     ]
    }
@@ -9254,12 +9314,50 @@
       "resultado": "ganho"
      }
     ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-07:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-07",
+    "tipo": "dupla",
+    "odd": 3.72,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-07T06:15:51+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1585852,
+      "casa": "Igdir FK",
+      "fora": "Sivasspor",
+      "liga": null,
+      "hora": "14:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1565321,
+      "casa": "Dinamo Bucuresti",
+      "fora": "Otelul",
+      "liga": null,
+      "hora": "18:00",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 74,
+  "boletins": 75,
   "greens": 19,
   "reds": 55,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 7.08,
   "excluidos_sem_recibo_valido": 0
  },
