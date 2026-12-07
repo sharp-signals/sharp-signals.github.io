@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T17:18:45Z",
-  "event_chain_head": "696bf40c525db8653c36177f75e0eaa1bcbf8ede8f5cfaf5ed29308ec91401cb",
+  "generated_at": "2026-12-07T17:50:12Z",
+  "event_chain_head": "4cf5be05427e36a0b95d7bbe30b57b9258ea805378f1ba83b1432a2c197b2fa1",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1142,
+    "events": 1143,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "696bf40c525db8653c36177f75e0eaa1bcbf8ede8f5cfaf5ed29308ec91401cb"
+    "head": "4cf5be05427e36a0b95d7bbe30b57b9258ea805378f1ba83b1432a2c197b2fa1"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 572,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 177,
-    "official_entries_settled": 324,
+    "official_entries_settled": 325,
     "cancelled": 95
   },
   "records": [
     {
       "id": "tip_proposal:20261207T171844773161Z:31dbbe0c",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-07T17:18:45Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "6463f24c7ecdf482916d69fd1b2d90ea05dddcc12843553537da592abe35c78a",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-07T17:50:11Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.92,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.69,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261207T171844773161Z:31dbbe0c",
+        "market": "⛳ Over 2.5 corners · 1st half",
+        "match": "Rijeka x NK Lokomotiva",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261207T153401718406Z:e112d0aa",
