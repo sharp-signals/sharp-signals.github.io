@@ -6255,6 +6255,28 @@
       "justificacao_void": "",
       "golos_apos_casa": 1,
       "golos_apos_fora": 0
+    },
+    {
+      "alerta_id": "ce1:1550219:ht",
+      "fixture_id": 1550219,
+      "timestamp": "2026-12-07T20:50:58.148090",
+      "jogo": "Fiorentina vs Cagliari",
+      "liga": "Serie A",
+      "janela": "HT ATTACK",
+      "tempo_alerta": 28,
+      "estrelas": 7.5,
+      "cantos_no_ref": 3,
+      "cantos_final": 4,
+      "cantos_apos_alerta": 1,
+      "meta_cantos": 2,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "LOSS",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "LOSS",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 2,
+      "golos_apos_fora": 0
     }
   ]
 }
