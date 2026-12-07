@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T19:41:00Z",
-  "event_chain_head": "b1ede68207305d3fa89c328809db577ace1b1969fca8717bbc188328a3c61b9e",
+  "generated_at": "2026-12-07T19:41:57Z",
+  "event_chain_head": "f046455e59c46fb971f88d5ec8437697bd32169c75191c004a89918c36e9c1aa",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1146,
+    "events": 1147,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "b1ede68207305d3fa89c328809db577ace1b1969fca8717bbc188328a3c61b9e"
+    "head": "f046455e59c46fb971f88d5ec8437697bd32169c75191c004a89918c36e9c1aa"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 575,
-    "pending": 17,
+    "pending": 16,
     "signals_settled": 177,
     "official_entries_settled": 325,
-    "cancelled": 95
+    "cancelled": 96
   },
   "records": [
     {
       "id": "tip_proposal:20261207T194059943524Z:81ad759e",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-07T19:41:00Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "9471fd55d675957691f1ee380b8a5681a1623a29f3a4b117188cfab5b7c34f13",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-07T19:41:57Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261207T194059943524Z:81ad759e",
+        "market": "⛳ Over 8 corners · FT",
+        "match": "Bnei Sakhnin x H. Tel Aviv",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261207T192647024954Z:a78f56d8",
