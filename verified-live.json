@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T20:29:42Z",
-  "event_chain_head": "344903c3434771c12e9e69d008893e37d8a579cef2bf2121fb32935c9ec5feb5",
+  "generated_at": "2026-12-07T20:51:03Z",
+  "event_chain_head": "19c8f2a1a670ae44a8c3984430ea25d04ed2036af4e1aaf790602c65a207e99a",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1154,
+    "events": 1155,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "344903c3434771c12e9e69d008893e37d8a579cef2bf2121fb32935c9ec5feb5"
+    "head": "19c8f2a1a670ae44a8c3984430ea25d04ed2036af4e1aaf790602c65a207e99a"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 578,
-    "pending": 15,
-    "signals_settled": 178,
+    "pending": 14,
+    "signals_settled": 179,
     "official_entries_settled": 328,
-    "cancelled": 96
+    "cancelled": 97
   },
   "records": [
     {
       "id": "ce1:1550219:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-07T20:16:27Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "02127e0eeb867a03edc3c8b225f50697a4cb185eb5dce2831b1cfe8dae4647fc",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-07T20:51:03Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 3,
+        "corners_final": 4,
+        "corners_after": 1,
+        "target": 2,
+        "technical_result": "LOSS",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "LOSS",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1550219:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.5,
+        "corners_at_alert": 3,
+        "league": "Serie A",
+        "match": "Fiorentina vs Cagliari",
+        "minimum_price": 1.8,
+        "minute": 28,
+        "score_at_alert": "0-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 4.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1630003:final",
