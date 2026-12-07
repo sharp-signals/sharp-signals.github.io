@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T20:16:27Z",
-  "event_chain_head": "30bbb54f4fbefba3d8a8b2acfca74a0afc4a7508e520df095150ed545dcfd1c2",
+  "generated_at": "2026-12-07T20:29:42Z",
+  "event_chain_head": "344903c3434771c12e9e69d008893e37d8a579cef2bf2121fb32935c9ec5feb5",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1153,
+    "events": 1154,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "30bbb54f4fbefba3d8a8b2acfca74a0afc4a7508e520df095150ed545dcfd1c2"
+    "head": "344903c3434771c12e9e69d008893e37d8a579cef2bf2121fb32935c9ec5feb5"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,8 +153,8 @@
   },
   "summary": {
     "total": 578,
-    "pending": 16,
-    "signals_settled": 177,
+    "pending": 15,
+    "signals_settled": 178,
     "official_entries_settled": 328,
     "cancelled": 96
   },
@@ -171,11 +171,39 @@
     {
       "id": "ce1:1630003:final",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-07T19:56:03Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "941e2759d4bb52ea96ea643754ccc2d0f107b01a8141cf2c3a1685afe702789f",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-07T20:29:42Z",
+      "result": "WIN",
+      "outcome": {
+        "corners_reference": 8,
+        "corners_final": 11,
+        "corners_after": 3,
+        "target": 2,
+        "technical_result": "WIN",
+        "entry_status": "confirmada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1630003:final",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.0,
+        "corners_at_alert": 8,
+        "league": "AFC Champions League Elite",
+        "match": "Al-Hilal Saudi FC vs Al Ain",
+        "minimum_price": 1.8,
+        "minute": 79,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 9.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "FINAL PUSH"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261207T194242997964Z:f374130d",
