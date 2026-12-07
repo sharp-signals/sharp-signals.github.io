@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1352,
-  "ganhos": 754,
+  "apostas": 1353,
+  "ganhos": 755,
   "perdidos": 598,
   "wr": 55.8,
   "meses": [
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 3.15,
-    "apostas": 21,
-    "wr": 61.9
+    "cresc_pct": 3.78,
+    "apostas": 22,
+    "wr": 63.6
    }
   ],
   "por_mercado": [
@@ -108,9 +108,9 @@
    },
    {
     "mercado": "Over Cantos HT",
-    "n": 223,
-    "wr": 56.5,
-    "roi": 8.2,
+    "n": 224,
+    "wr": 56.7,
+    "roi": 8.83,
     "pl_eur": 417.66
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "perdido",
    "ganho",
    "ganho",
    "perdido",
@@ -164,6 +163,7 @@
    "ganho",
    "cashout",
    "perdido",
+   "ganho",
    "ganho"
   ],
   "historico": [
@@ -189,13 +189,13 @@
     "jogo": "Shafa Baku x Neftchi Baku",
     "mercado": "⛳ Over 1.5 corners · 1st half",
     "categoria": "Over Cantos HT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.84,
+    "pl_pct": 0.63,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261207T152546806299Z:780b3b3e",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
