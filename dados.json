@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1357,
+  "apostas": 1358,
   "ganhos": 756,
-  "perdidos": 601,
+  "perdidos": 602,
   "wr": 55.7,
   "meses": [
    {
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 1.72,
-    "apostas": 26,
-    "wr": 57.7
+    "cresc_pct": 1.61,
+    "apostas": 27,
+    "wr": 55.6
    }
   ],
   "por_mercado": [
@@ -115,9 +115,9 @@
    },
    {
     "mercado": "Cashout",
-    "n": 191,
-    "wr": 39.8,
-    "roi": -6.85,
+    "n": 192,
+    "wr": 39.6,
+    "roi": -6.96,
     "pl_eur": -74.77
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "ganho",
    "perdido",
    "ganho",
    "ganho",
@@ -164,7 +163,8 @@
    "ganho",
    "perdido",
    "perdido",
-   "perdido"
+   "perdido",
+   "cashout"
   ],
   "historico": [
    {
@@ -172,16 +172,17 @@
     "mes": "2026-12",
     "jogo": "Nea Salamis x Karmiotissa",
     "mercado": "⛳ Over 10.5 corners · FT",
-    "categoria": "Over Cantos FT",
+    "categoria": "Cashout",
     "odd": null,
-    "pl_pct": null,
+    "pl_pct": -0.112,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "cashout",
     "verified_id": "tip_proposal:20261208T181816221226Z:a61deae8",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "referencia_cashout_menos_15_pct",
     "odd_minima_recomendada": 1.8,
-    "confianca": 7
+    "confianca": 7,
+    "cashout_perda_referencia_pct_stake": 15.0
    },
    {
     "data": "2026-12-07",
