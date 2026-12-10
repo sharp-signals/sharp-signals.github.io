@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T18:17:50Z",
-  "event_chain_head": "ed70d89e2e177e578a6df01c5028c8d79c40cc176a6ea44f4bf5140dfad60201",
+  "generated_at": "2026-12-10T18:52:19Z",
+  "event_chain_head": "0c70f4046d787376e096b6dfd02d2f3af0de41c5cf5aea7282a098225b4d331f",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1159,
+    "events": 1160,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "ed70d89e2e177e578a6df01c5028c8d79c40cc176a6ea44f4bf5140dfad60201"
+    "head": "0c70f4046d787376e096b6dfd02d2f3af0de41c5cf5aea7282a098225b4d331f"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,8 +153,8 @@
   },
   "summary": {
     "total": 580,
-    "pending": 15,
-    "signals_settled": 179,
+    "pending": 14,
+    "signals_settled": 180,
     "official_entries_settled": 328,
     "cancelled": 97
   },
@@ -162,11 +162,39 @@
     {
       "id": "ce1:1636425:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-10T18:17:50Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "d0eb2d8a75eb45e0b045033ef384f49864b964618584f1677100fd64c3d06753",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-10T18:52:19Z",
+      "result": "VOID",
+      "outcome": {
+        "corners_reference": 4,
+        "corners_final": 5,
+        "corners_after": 1,
+        "target": 2,
+        "technical_result": "LOSS",
+        "entry_status": "confirmada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1636425:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.5,
+        "corners_at_alert": 4,
+        "league": "UEFA Europa Conference League",
+        "match": "FC Iberia 1999 vs FK Crvena Zvezda",
+        "minimum_price": 1.8,
+        "minute": 30,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 5.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261208T181816221226Z:a61deae8",
