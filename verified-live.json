@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:59:04Z",
-  "event_chain_head": "6a6d54efc90b95cfe05af15a0f32bb1cf49177319f96f38afb23cb3539790618",
+  "generated_at": "2026-12-10T22:59:31Z",
+  "event_chain_head": "8de1e43661b10f0af4f62995de63ee87e22aa894afb9374cab8c902f2b1eb3b9",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1163,
+    "events": 1164,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "6a6d54efc90b95cfe05af15a0f32bb1cf49177319f96f38afb23cb3539790618"
+    "head": "8de1e43661b10f0af4f62995de63ee87e22aa894afb9374cab8c902f2b1eb3b9"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,8 +153,8 @@
   },
   "summary": {
     "total": 582,
-    "pending": 15,
-    "signals_settled": 181,
+    "pending": 14,
+    "signals_settled": 182,
     "official_entries_settled": 328,
     "cancelled": 98
   },
@@ -162,11 +162,39 @@
     {
       "id": "ce1:1636422:final",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-10T21:38:03Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "a4d10e4ded00df6b123fbcf619e92f979cdfadb9aa833d8689e65554b686e95c",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-10T22:59:30Z",
+      "result": "LOSS",
+      "outcome": {
+        "corners_reference": 10,
+        "corners_final": 10,
+        "corners_after": 0,
+        "target": 2,
+        "technical_result": "LOSS",
+        "entry_status": "confirmada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1636422:final",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 9.0,
+        "corners_at_alert": 10,
+        "league": "UEFA Europa Conference League",
+        "match": "Heart Of Midlothian vs Borac Banja Luka",
+        "minimum_price": 1.8,
+        "minute": 81,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 11.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "FINAL PUSH"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1636322:final",
