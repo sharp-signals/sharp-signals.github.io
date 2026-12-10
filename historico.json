@@ -6278,5 +6278,29 @@
       "golos_apos_casa": 2,
       "golos_apos_fora": 0
     }
+  ],
+  "2026-12-10": [
+    {
+      "alerta_id": "ce1:1636425:ht",
+      "fixture_id": 1636425,
+      "timestamp": "2026-12-10T18:52:13.630624",
+      "jogo": "FC Iberia 1999 vs FK Crvena Zvezda",
+      "liga": "UEFA Europa Conference League",
+      "janela": "HT ATTACK",
+      "tempo_alerta": 30,
+      "estrelas": 7.5,
+      "cantos_no_ref": 4,
+      "cantos_final": 5,
+      "cantos_apos_alerta": 1,
+      "meta_cantos": 2,
+      "resultado": "VOID",
+      "resultado_tecnico": "LOSS",
+      "estado_entrada": "CONFIRMADA",
+      "resultado_mercado_potencial": "",
+      "condicao_preco": "",
+      "justificacao_void": "",
+      "golos_apos_casa": 0,
+      "golos_apos_fora": 0
+    }
   ]
 }
