@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T21:38:03Z",
-  "event_chain_head": "f970f68e8735a4b477c21bdec3db1c2ed8f31c8ec5e26fdef8a2154a39fcdd1d",
+  "generated_at": "2026-12-10T22:59:04Z",
+  "event_chain_head": "6a6d54efc90b95cfe05af15a0f32bb1cf49177319f96f38afb23cb3539790618",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1162,
+    "events": 1163,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "f970f68e8735a4b477c21bdec3db1c2ed8f31c8ec5e26fdef8a2154a39fcdd1d"
+    "head": "6a6d54efc90b95cfe05af15a0f32bb1cf49177319f96f38afb23cb3539790618"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 582,
-    "pending": 16,
-    "signals_settled": 180,
+    "pending": 15,
+    "signals_settled": 181,
     "official_entries_settled": 328,
-    "cancelled": 97
+    "cancelled": 98
   },
   "records": [
     {
@@ -171,11 +171,39 @@
     {
       "id": "ce1:1636322:final",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-10T21:36:12Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "60aab2546ee404da8524d6af6d8a24dae3a1c16cd76b569d7ab9cae2f9f7e239",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-10T22:59:03Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 10,
+        "corners_final": 13,
+        "corners_after": 3,
+        "target": 2,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1636322:final",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 8.5,
+        "corners_at_alert": 10,
+        "league": "UEFA Europa League",
+        "match": "Real Sociedad vs Torreense",
+        "minimum_price": 1.8,
+        "minute": 77,
+        "score_at_alert": "2-2",
+        "suggestion": "🎯 REFERÊNCIA\nOver 11.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "FINAL PUSH"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1636425:ht",
