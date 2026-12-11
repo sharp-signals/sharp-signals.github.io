@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:29:32Z",
-  "event_chain_head": "8ac100e49313a5a42a318df6caf5c3bb7837d579feaedbcd8c5c687e4158751e",
+  "generated_at": "2026-12-11T20:02:23Z",
+  "event_chain_head": "c7e9bc6725815d2412adb038dcaeef6c22780d492cf97049a4807db08e241fbe",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1169,
+    "events": 1170,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "8ac100e49313a5a42a318df6caf5c3bb7837d579feaedbcd8c5c687e4158751e"
+    "head": "c7e9bc6725815d2412adb038dcaeef6c22780d492cf97049a4807db08e241fbe"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 585,
-    "pending": 15,
-    "signals_settled": 184,
+    "pending": 14,
+    "signals_settled": 185,
     "official_entries_settled": 328,
-    "cancelled": 100
+    "cancelled": 101
   },
   "records": [
     {
       "id": "ce1:1551921:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-11T19:29:32Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "37eb111d85f50a5764cb89e3289c03c7d608accfcd831277212cdd6e7de88602",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-11T20:02:23Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 4,
+        "corners_final": 7,
+        "corners_after": 3,
+        "target": 2,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1551921:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 8.5,
+        "corners_at_alert": 1,
+        "league": "Eerste Divisie",
+        "match": "Jong Ajax vs MVV",
+        "minimum_price": 1.8,
+        "minute": 28,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 2.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1603103:ht",
