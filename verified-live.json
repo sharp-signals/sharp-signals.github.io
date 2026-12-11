@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T20:39:19Z",
-  "event_chain_head": "bae867fb13f3b4a3a5f7ef4d9f013a0c86d57fbab7d9a3e5e60b4a1a8c2b449e",
+  "generated_at": "2026-12-11T20:40:49Z",
+  "event_chain_head": "39dc13cfb2603c9856d35379c453dc004aa206bf4da11821e340a96e2fdf66d1",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1171,
+    "events": 1172,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "bae867fb13f3b4a3a5f7ef4d9f013a0c86d57fbab7d9a3e5e60b4a1a8c2b449e"
+    "head": "39dc13cfb2603c9856d35379c453dc004aa206bf4da11821e340a96e2fdf66d1"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 586,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 185,
     "official_entries_settled": 328,
-    "cancelled": 101
+    "cancelled": 102
   },
   "records": [
     {
       "id": "tip_proposal:20261211T203918952103Z:6e76e3c8",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-11T20:39:19Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "8147f71e0fa88f20cc614b7b291556aabd40064faf5e4cfaff965c6c794c087e",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-11T20:40:49Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261211T203918952103Z:6e76e3c8",
+        "market": "⛳ Over 11.5 corners · FT",
+        "match": "Lausanne-Ouchy x Aarau",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1551921:ht",
