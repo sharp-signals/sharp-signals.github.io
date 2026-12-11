@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T20:50:57Z",
-  "event_chain_head": "8ebe8d570e2a049a769b1d97a4230f6639b8a4e7658df19f56ac40ab8f788571",
+  "generated_at": "2026-12-11T21:26:42Z",
+  "event_chain_head": "de8ed870b605bbfdc012b7be58db05914f508bed3a9b64f3735eb2ec713a48ef",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1173,
+    "events": 1174,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "8ebe8d570e2a049a769b1d97a4230f6639b8a4e7658df19f56ac40ab8f788571"
+    "head": "de8ed870b605bbfdc012b7be58db05914f508bed3a9b64f3735eb2ec713a48ef"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 587,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 185,
-    "official_entries_settled": 328,
+    "official_entries_settled": 329,
     "cancelled": 102
   },
   "records": [
     {
       "id": "tip_proposal:20261211T205057093690Z:501a0148",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-11T20:50:57Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "51f3e3050ff2fac3a0c6a817618af8ac467f365d26757a5070c60cd21339a527",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-11T21:26:41Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.112,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261211T205057093690Z:501a0148",
+        "market": "⛳ Over 8.5 corners · FT",
+        "match": "Legia x Pogon",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261211T203918952103Z:6e76e3c8",
