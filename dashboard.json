@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-11T06:08:14",
+ "atualizado": "2026-12-11T06:19:05",
  "dia_trading": "2026-12-11",
  "geral": {
   "inicio": "2026-06-06",
@@ -4435,7 +4435,32 @@
    "dias_verde_pct": 40.3
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "05:00",
+   "liga": "J2 League",
+   "jogo": "Tosu vs Yokohama FC",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.95,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-11:2",
+   "ticket_slot": 2,
+   "fire": true,
+   "resultado": null
+  },
+  {
+   "hora": "05:00",
+   "liga": "J1 League",
+   "jogo": "Shimizu vs Kobe",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 2.25,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-11:2",
+   "ticket_slot": 2,
+   "fire": false,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4481,80 +4506,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 51,
+  "boletins": 52,
   "greens": 14,
   "reds": 37,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 13.99,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-12-10:1",
-    "ticket_slot": 1,
+    "ticket_id": "prelive:2026-12-11:2",
+    "ticket_slot": 2,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-12-10",
+    "data": "2026-12-11",
     "tipo": "dupla",
-    "odd": 4.04,
-    "resultado": "red",
+    "odd": 4.39,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-12-10T06:15:46+00:00",
+    "published_at": "2026-12-11T06:15:54+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1603098,
-      "casa": "Abha",
-      "fora": "Al Riyadh",
+      "fixture_id": 1606808,
+      "casa": "Tosu",
+      "fora": "Yokohama FC",
       "liga": null,
-      "hora": "12:30",
+      "hora": "05:00",
       "mercado": null,
-      "odd": 2.02,
-      "resultado": "perdido"
+      "odd": 1.95,
+      "resultado": null
      },
      {
-      "fixture_id": 1554233,
-      "casa": "Graficar Beograd",
-      "fora": "Naftagas",
+      "fixture_id": 1556188,
+      "casa": "Shimizu",
+      "fora": "Kobe",
       "liga": null,
-      "hora": "12:00",
+      "hora": "05:00",
       "mercado": null,
-      "odd": 2.0,
-      "resultado": "perdido"
+      "odd": 2.25,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-12-10:1",
-   "ticket_slot": 1,
+   "ticket_id": "prelive:2026-12-11:2",
+   "ticket_slot": 2,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "tipo": "dupla",
-   "odd": 4.04,
-   "resultado": "red",
+   "odd": 4.39,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-12-10T06:15:46+00:00",
+   "published_at": "2026-12-11T06:15:54+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1603098,
-     "casa": "Abha",
-     "fora": "Al Riyadh",
+     "fixture_id": 1606808,
+     "casa": "Tosu",
+     "fora": "Yokohama FC",
      "liga": null,
-     "hora": "12:30",
+     "hora": "05:00",
      "mercado": null,
-     "odd": 2.02,
-     "resultado": "perdido"
+     "odd": 1.95,
+     "resultado": null
     },
     {
-     "fixture_id": 1554233,
-     "casa": "Graficar Beograd",
-     "fora": "Naftagas",
+     "fixture_id": 1556188,
+     "casa": "Shimizu",
+     "fora": "Kobe",
      "liga": null,
-     "hora": "12:00",
+     "hora": "05:00",
      "mercado": null,
-     "odd": 2.0,
-     "resultado": "perdido"
+     "odd": 2.25,
+     "resultado": null
     }
    ]
   },
@@ -6491,6 +6516,41 @@
       "mercado": null,
       "odd": 2.0,
       "resultado": "perdido"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-11:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-11",
+    "tipo": "dupla",
+    "odd": 4.39,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-11T06:15:54+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1606808,
+      "casa": "Tosu",
+      "fora": "Yokohama FC",
+      "liga": null,
+      "hora": "05:00",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1556188,
+      "casa": "Shimizu",
+      "fora": "Kobe",
+      "liga": null,
+      "hora": "05:00",
+      "mercado": null,
+      "odd": 2.25,
+      "resultado": null
      }
     ]
    }
@@ -9554,12 +9614,67 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2026-12-11:1",
+    "ticket_slot": 1,
+    "data": "2026-12-11",
+    "tipo": "dupla",
+    "odd": 4.2,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-11T06:15:50+00:00",
+    "publication_confirmed": true,
+    "accounting_confirmed": true,
+    "publication_channel": "goal",
+    "free_publication_confirmed": false,
+    "leg_count": 2,
+    "legs_disclosed": false,
+    "pernas": []
+   },
+   {
+    "ticket_id": "prelive:2026-12-11:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-11",
+    "tipo": "dupla",
+    "odd": 4.39,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-11T06:15:54+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1606808,
+      "casa": "Tosu",
+      "fora": "Yokohama FC",
+      "liga": null,
+      "hora": "05:00",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1556188,
+      "casa": "Shimizu",
+      "fora": "Kobe",
+      "liga": null,
+      "hora": "05:00",
+      "mercado": null,
+      "odd": 2.25,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 76,
+  "boletins": 78,
   "greens": 19,
   "reds": 57,
-  "pendentes": 0,
+  "pendentes": 2,
   "lucro": 5.08,
   "excluidos_sem_recibo_valido": 0
  },
