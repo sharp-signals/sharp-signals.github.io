@@ -6391,6 +6391,28 @@
       "justificacao_void": "Não entrada — preço demasiado alto",
       "golos_apos_casa": 1,
       "golos_apos_fora": 0
+    },
+    {
+      "alerta_id": "ce1:1551921:ht",
+      "fixture_id": 1551921,
+      "timestamp": "2026-12-11T20:02:17.819452",
+      "jogo": "Jong Ajax vs MVV",
+      "liga": "Eerste Divisie",
+      "janela": "HT ATTACK",
+      "tempo_alerta": 28,
+      "estrelas": 8.5,
+      "cantos_no_ref": 4,
+      "cantos_final": 7,
+      "cantos_apos_alerta": 3,
+      "meta_cantos": 2,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "WIN",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 2,
+      "golos_apos_fora": 0
     }
   ]
 }
