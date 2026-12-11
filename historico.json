@@ -6369,6 +6369,28 @@
       "justificacao_void": "Não entrada — outro motivo",
       "golos_apos_casa": 1,
       "golos_apos_fora": 0
+    },
+    {
+      "alerta_id": "ce1:1603103:ht",
+      "fixture_id": 1603103,
+      "timestamp": "2026-12-11T16:07:44.896121",
+      "jogo": "Al Kholood vs Al-Hilal Saudi FC",
+      "liga": "Pro League",
+      "janela": "HT ATTACK",
+      "tempo_alerta": 28,
+      "estrelas": 8.5,
+      "cantos_no_ref": 7,
+      "cantos_final": 12,
+      "cantos_apos_alerta": 5,
+      "meta_cantos": 2,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "WIN",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 1,
+      "golos_apos_fora": 0
     }
   ]
 }
