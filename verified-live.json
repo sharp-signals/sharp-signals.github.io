@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T12:55:34Z",
-  "event_chain_head": "2ee50ed92651e05e7247129aabbc5d537aec7e98564b777f12c4636ed309ef5f",
+  "generated_at": "2026-12-11T14:06:31Z",
+  "event_chain_head": "613a9ce254dcde1331bc312ce424565adc464e226624b55866aa327c10c130d2",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1165,
+    "events": 1166,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "2ee50ed92651e05e7247129aabbc5d537aec7e98564b777f12c4636ed309ef5f"
+    "head": "613a9ce254dcde1331bc312ce424565adc464e226624b55866aa327c10c130d2"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 583,
-    "pending": 15,
-    "signals_settled": 182,
+    "pending": 14,
+    "signals_settled": 183,
     "official_entries_settled": 328,
-    "cancelled": 98
+    "cancelled": 99
   },
   "records": [
     {
       "id": "ce1:1603105:shark",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-11T12:55:34Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "7453aef63df1db2c0d1e683304f8069ae6810b955c444ca336b7e8edffb21e1f",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-11T14:06:31Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 3,
+        "corners_final": 9,
+        "corners_after": 6,
+        "target": 4,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "Não entrada — outro motivo",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1603105:shark",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.0,
+        "corners_at_alert": 3,
+        "league": "Pro League",
+        "match": "Al-Qadisiyah FC vs Al-Fateh",
+        "minimum_price": 1.8,
+        "minute": 56,
+        "score_at_alert": "1-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 6.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "SHARK ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1636422:final",
