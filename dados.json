@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1361,
-  "ganhos": 758,
+  "apostas": 1362,
+  "ganhos": 759,
   "perdidos": 603,
   "wr": 55.7,
   "meses": [
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 2.74,
-    "apostas": 30,
-    "wr": 56.7
+    "cresc_pct": 3.41,
+    "apostas": 31,
+    "wr": 58.1
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 748,
+    "n": 749,
     "wr": 58.7,
-    "roi": 47.97,
+    "roi": 48.64,
     "pl_eur": 1369.94
    },
    {
@@ -152,7 +152,6 @@
   "forma": [
    "ganho",
    "ganho",
-   "ganho",
    "cashout",
    "perdido",
    "ganho",
@@ -163,6 +162,7 @@
    "perdido",
    "cashout",
    "cashout",
+   "ganho",
    "ganho",
    "ganho"
   ],
@@ -173,13 +173,13 @@
     "jogo": "Benfica u19 x Mafra u19",
     "mercado": "⛳ Over 7.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.89,
+    "pl_pct": 0.667,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261212T121832553187Z:8e14738e",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
