@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T13:13:28Z",
-  "event_chain_head": "aca50938f21d4c5aab0f51734373157c966cccd28d3b7f0af8acf8fdabb0f9da",
+  "generated_at": "2026-12-12T13:32:05Z",
+  "event_chain_head": "5ea8c3cb207fb5281dc12e2ecb117ad8593850bbed6b4177e6a22e89d5d6d471",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1184,
+    "events": 1185,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "aca50938f21d4c5aab0f51734373157c966cccd28d3b7f0af8acf8fdabb0f9da"
+    "head": "5ea8c3cb207fb5281dc12e2ecb117ad8593850bbed6b4177e6a22e89d5d6d471"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 592,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 185,
-    "official_entries_settled": 332,
+    "official_entries_settled": 333,
     "cancelled": 102
   },
   "records": [
     {
       "id": "tip_proposal:20261212T131327880099Z:6d758d15",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T13:13:28Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "08c19203c9b51fb5cea1e40069253951c81d5b5efd3f50b597f2496043e66052",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-12T13:32:04Z",
+      "result": "VOID",
+      "outcome": {
+        "odds": 1.84,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.0,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261212T131327880099Z:6d758d15",
+        "market": "⛳ Over 1 corners · FT",
+        "match": "Sukhothai x Chiangrai Utd.",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261212T130530238611Z:ba2f9969",
