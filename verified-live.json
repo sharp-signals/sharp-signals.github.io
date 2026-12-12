@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:24:07Z",
-  "event_chain_head": "3c551859fd8eef7c3b405ca77d52f152d419a413e0e91eceea083b20f79e01c2",
+  "generated_at": "2026-12-12T16:41:53Z",
+  "event_chain_head": "55145d43f51f4fe4db03b286c553f4f985b0e0e577191bf9e0829e3cb8e4bcd0",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1192,
+    "events": 1193,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "3c551859fd8eef7c3b405ca77d52f152d419a413e0e91eceea083b20f79e01c2"
+    "head": "55145d43f51f4fe4db03b286c553f4f985b0e0e577191bf9e0829e3cb8e4bcd0"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 596,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 185,
-    "official_entries_settled": 336,
+    "official_entries_settled": 337,
     "cancelled": 102
   },
   "records": [
     {
       "id": "tip_proposal:20261212T162406887364Z:d64a7fce",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T16:24:07Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "b35be1ca064afe9470467eb1d1e09371dcfbc8eb70915292066ffa19721a9e02",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-12T16:41:53Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261212T162406887364Z:d64a7fce",
+        "market": "⛳ Over 5.5 corners · FT",
+        "match": "Raith x Morton",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261212T160055770638Z:e424d2c8",
