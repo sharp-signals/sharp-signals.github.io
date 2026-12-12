@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1360,
-  "ganhos": 757,
+  "apostas": 1361,
+  "ganhos": 758,
   "perdidos": 603,
   "wr": 55.7,
   "meses": [
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 2.13,
-    "apostas": 29,
-    "wr": 55.2
+    "cresc_pct": 2.74,
+    "apostas": 30,
+    "wr": 56.7
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 747,
-    "wr": 58.6,
-    "roi": 47.36,
+    "n": 748,
+    "wr": 58.7,
+    "roi": 47.97,
     "pl_eur": 1369.94
    },
    {
@@ -153,7 +153,6 @@
    "ganho",
    "ganho",
    "ganho",
-   "ganho",
    "cashout",
    "perdido",
    "ganho",
@@ -164,6 +163,7 @@
    "perdido",
    "cashout",
    "cashout",
+   "ganho",
    "ganho"
   ],
   "historico": [
@@ -189,13 +189,13 @@
     "jogo": "Dyn. Kiev x Levyy Kyiv",
     "mercado": "⛳ Over 8.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": 0.608,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261212T115748598309Z:00deb235",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
