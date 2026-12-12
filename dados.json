@@ -8,10 +8,10 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1365,
-  "ganhos": 762,
+  "apostas": 1366,
+  "ganhos": 763,
   "perdidos": 603,
-  "wr": 55.8,
+  "wr": 55.9,
   "meses": [
    {
     "mes": "2025-08",
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 5.53,
-    "apostas": 34,
-    "wr": 61.8
+    "cresc_pct": 6.14,
+    "apostas": 35,
+    "wr": 62.9
    }
   ],
   "por_mercado": [
@@ -108,9 +108,9 @@
    },
    {
     "mercado": "Over Cantos HT",
-    "n": 227,
-    "wr": 57.3,
-    "roi": 10.98,
+    "n": 228,
+    "wr": 57.5,
+    "roi": 11.59,
     "pl_eur": 417.66
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "perdido",
    "ganho",
    "ganho",
    "ganho",
@@ -159,6 +158,7 @@
    "perdido",
    "cashout",
    "cashout",
+   "ganho",
    "ganho",
    "ganho",
    "ganho",
@@ -173,13 +173,13 @@
     "jogo": "H. Ramat Gan x M. Haifa",
     "mercado": "⛳ Over 2.5 corners · 1st half",
     "categoria": "Over Cantos HT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": 0.608,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261212T160055770638Z:e424d2c8",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
