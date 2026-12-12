@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T11:17:46Z",
-  "event_chain_head": "c4c5161eedaa2a41005f8c08c4ea80629df84ecbaf8b4431fbdff796bede31ec",
+  "generated_at": "2026-12-12T11:22:29Z",
+  "event_chain_head": "0b8fb02c597dd4e72b051a5480a0f5ec01e04861aded28d04a0ac46573675b74",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1176,
+    "events": 1177,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "c4c5161eedaa2a41005f8c08c4ea80629df84ecbaf8b4431fbdff796bede31ec"
+    "head": "0b8fb02c597dd4e72b051a5480a0f5ec01e04861aded28d04a0ac46573675b74"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 588,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 185,
-    "official_entries_settled": 328,
+    "official_entries_settled": 329,
     "cancelled": 102
   },
   "records": [
     {
       "id": "tip_proposal:20261212T111745403154Z:68e237a1",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T11:17:45Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "41714ebcf8b2b91d92f3910afb9a05f5dfdffabe8cd42c8085af1d40cd929173",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-12T11:22:29Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.84,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.63,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261212T111745403154Z:68e237a1",
+        "market": "⛳ Over 3 corners · 1st half",
+        "match": "Dyn. Kiev x Levyy Kyiv",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261211T205057093690Z:501a0148",
