@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T12:18:33Z",
-  "event_chain_head": "ce094b0abbc3456d06ee34cdbc9f2af620b87f4fb8e49bde598bb0363d00045a",
+  "generated_at": "2026-12-12T12:21:31Z",
+  "event_chain_head": "77a9299a22e1d1c129196ab3ae4798abbf48777b206075c6ae488e206d05989b",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1179,
+    "events": 1180,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "ce094b0abbc3456d06ee34cdbc9f2af620b87f4fb8e49bde598bb0363d00045a"
+    "head": "77a9299a22e1d1c129196ab3ae4798abbf48777b206075c6ae488e206d05989b"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 590,
-    "pending": 16,
+    "pending": 15,
     "signals_settled": 185,
-    "official_entries_settled": 329,
+    "official_entries_settled": 330,
     "cancelled": 102
   },
   "records": [
@@ -171,11 +171,34 @@
     {
       "id": "tip_proposal:20261212T115748598309Z:00deb235",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T11:57:49Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "b15c7ac373cd5c37a88ee567fef5c7cfdc8896e9d965bc0fa107b77d09a0874c",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-12T12:21:31Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261212T115748598309Z:00deb235",
+        "market": "⛳ Over 8.5 corners · FT",
+        "match": "Dyn. Kiev x Levyy Kyiv",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261212T111745403154Z:68e237a1",
