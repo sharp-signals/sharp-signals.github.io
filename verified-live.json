@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T14:00:10Z",
-  "event_chain_head": "de980bda770bd6ea94e04432035e82dc2a88a1a99ef94c239e6eac8079c69d17",
+  "generated_at": "2026-12-12T14:12:54Z",
+  "event_chain_head": "816e933167826d294b87ea2188aa00a03e3d077450e471ac463ca447f18d5cf1",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1186,
+    "events": 1187,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "de980bda770bd6ea94e04432035e82dc2a88a1a99ef94c239e6eac8079c69d17"
+    "head": "816e933167826d294b87ea2188aa00a03e3d077450e471ac463ca447f18d5cf1"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 593,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 185,
-    "official_entries_settled": 333,
+    "official_entries_settled": 334,
     "cancelled": 102
   },
   "records": [
     {
       "id": "tip_proposal:20261212T140010415514Z:fc483787",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T14:00:10Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "1296c417d4f30edb4c11d79b8865bc18d661c1ba404997b9db61687a449295bc",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-12T14:12:53Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261212T140010415514Z:fc483787",
+        "market": "⛳ Over 7 corners · FT",
+        "match": "Miercurea Ciuc x Farul Constanta",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261212T131327880099Z:6d758d15",
