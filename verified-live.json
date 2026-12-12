@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T21:21:12Z",
-  "event_chain_head": "fb50037aac73f9d881bcdc2c7f3b4c561dd91c7538e85b41b2953f0790bf662c",
+  "generated_at": "2026-12-12T22:37:11Z",
+  "event_chain_head": "11e66a53368056eca2c09d688ab0aef02d72e8966b2723698644622ff25c72ab",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1201,
+    "events": 1202,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "fb50037aac73f9d881bcdc2c7f3b4c561dd91c7538e85b41b2953f0790bf662c"
+    "head": "11e66a53368056eca2c09d688ab0aef02d72e8966b2723698644622ff25c72ab"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 601,
-    "pending": 16,
-    "signals_settled": 185,
+    "pending": 15,
+    "signals_settled": 186,
     "official_entries_settled": 340,
-    "cancelled": 102
+    "cancelled": 103
   },
   "records": [
     {
       "id": "ce1:1552846:mid",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T21:13:00Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "3dc126575a9a9eb8ae3a90697ef2c3d52296cbdb294d2328c948f25fa285126a",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-12T22:37:11Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 9,
+        "corners_final": 14,
+        "corners_after": 5,
+        "target": 3,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1552846:mid",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.0,
+        "corners_at_alert": 9,
+        "league": "Ligue 1",
+        "match": "Angers vs Strasbourg",
+        "minimum_price": 1.8,
+        "minute": 66,
+        "score_at_alert": "1-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 11.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "MID PRESSURE"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261212T205752933236Z:7e27e8d7",
