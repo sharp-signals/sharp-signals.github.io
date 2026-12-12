@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T17:58:30Z",
-  "event_chain_head": "3ca55109b4c9917b2a7d04fd53674569bf2f3de3f545518a863c6b1b5b5b14ec",
+  "generated_at": "2026-12-12T18:13:31Z",
+  "event_chain_head": "d5ad88cce870c27c5d0d137b6de5d1bf8942ecaacebf9cbb512b003d31fb9e6b",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1196,
+    "events": 1197,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "3ca55109b4c9917b2a7d04fd53674569bf2f3de3f545518a863c6b1b5b5b14ec"
+    "head": "d5ad88cce870c27c5d0d137b6de5d1bf8942ecaacebf9cbb512b003d31fb9e6b"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 598,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 185,
-    "official_entries_settled": 338,
+    "official_entries_settled": 339,
     "cancelled": 102
   },
   "records": [
     {
       "id": "tip_proposal:20261212T175829342584Z:f537855a",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T17:58:30Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "11b319c41857e5f9572a2c196cd8f1327d7eb34719dab84ec0a8afe369d8143c",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-12T18:13:31Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.89,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.667,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261212T175829342584Z:f537855a",
+        "market": "⛳ Over 5.5 corners · FT",
+        "match": "Ostia Mare x Campobasso",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261212T170813972407Z:c6aa48d3",
