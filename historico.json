@@ -6414,5 +6414,29 @@
       "golos_apos_casa": 2,
       "golos_apos_fora": 0
     }
+  ],
+  "2026-12-12": [
+    {
+      "alerta_id": "ce1:1552846:mid",
+      "fixture_id": 1552846,
+      "timestamp": "2026-12-12T22:37:06.193081",
+      "jogo": "Angers vs Strasbourg",
+      "liga": "Ligue 1",
+      "janela": "MID PRESSURE",
+      "tempo_alerta": 66,
+      "estrelas": 7.0,
+      "cantos_no_ref": 9,
+      "cantos_final": 14,
+      "cantos_apos_alerta": 5,
+      "meta_cantos": 3,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "WIN",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 0,
+      "golos_apos_fora": 0
+    }
   ]
 }
