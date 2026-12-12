@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T15:19:29Z",
-  "event_chain_head": "cb1caca97e7d184e30592715a74568ef7e2da74bb1f310cc159cec556bd38b0b",
+  "generated_at": "2026-12-12T15:37:35Z",
+  "event_chain_head": "2bc6becb7f8b87e5baa3c81e5edf81503002fd1d660d6d8499f2bf544a49eaaa",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1188,
+    "events": 1189,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "cb1caca97e7d184e30592715a74568ef7e2da74bb1f310cc159cec556bd38b0b"
+    "head": "2bc6becb7f8b87e5baa3c81e5edf81503002fd1d660d6d8499f2bf544a49eaaa"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 594,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 185,
-    "official_entries_settled": 334,
+    "official_entries_settled": 335,
     "cancelled": 102
   },
   "records": [
     {
       "id": "tip_proposal:20261212T151928762533Z:9a4c5f7c",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T15:19:29Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "cdf7d5d41d0de859e5d8ee653af8da7122205a948f96f83f89af019873eeb18e",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-12T15:37:35Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.91,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.682,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261212T151928762533Z:9a4c5f7c",
+        "market": "🏁 Race to 9 corners · Istra",
+        "match": "Gorica x Istra",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261212T140010415514Z:fc483787",
