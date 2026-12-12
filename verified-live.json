@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T21:13:00Z",
-  "event_chain_head": "4f53c4f5983fdb5e0cebb89197b3a6a0a0cb8156e4781ca3039071a7fe0f77b1",
+  "generated_at": "2026-12-12T21:21:12Z",
+  "event_chain_head": "fb50037aac73f9d881bcdc2c7f3b4c561dd91c7538e85b41b2953f0790bf662c",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1200,
+    "events": 1201,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "4f53c4f5983fdb5e0cebb89197b3a6a0a0cb8156e4781ca3039071a7fe0f77b1"
+    "head": "fb50037aac73f9d881bcdc2c7f3b4c561dd91c7538e85b41b2953f0790bf662c"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 601,
-    "pending": 17,
+    "pending": 16,
     "signals_settled": 185,
-    "official_entries_settled": 339,
+    "official_entries_settled": 340,
     "cancelled": 102
   },
   "records": [
@@ -171,11 +171,34 @@
     {
       "id": "tip_proposal:20261212T205752933236Z:7e27e8d7",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T20:57:53Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "71bc369aa94c0097553cff04196b6afb0abb3ebb21f92df248c51a89d53c51c0",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-12T21:21:12Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.83,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261212T205752933236Z:7e27e8d7",
+        "market": "⛳ Over 4 corners · 1st half",
+        "match": "Gil Vicente x Sporting",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1601661:final",
