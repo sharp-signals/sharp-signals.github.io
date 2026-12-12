@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T13:05:30Z",
-  "event_chain_head": "bfe197bdffb1cc118b1b19e2e17ae231b792b6fbe0e4a894aa1c1f3a8dbb7d81",
+  "generated_at": "2026-12-12T13:13:23Z",
+  "event_chain_head": "2d7a40c0443fdc088b936b4e23d2526a07b6214762939c6912cb876092692aab",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1182,
+    "events": 1183,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "bfe197bdffb1cc118b1b19e2e17ae231b792b6fbe0e4a894aa1c1f3a8dbb7d81"
+    "head": "2d7a40c0443fdc088b936b4e23d2526a07b6214762939c6912cb876092692aab"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 591,
-    "pending": 15,
+    "pending": 14,
     "signals_settled": 185,
-    "official_entries_settled": 331,
+    "official_entries_settled": 332,
     "cancelled": 102
   },
   "records": [
     {
       "id": "tip_proposal:20261212T130530238611Z:ba2f9969",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-12T13:05:30Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "c888ea042676792b6cab01711ec31db6c7207e077b87a65f031a1c8c8a1eccb1",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-12T13:13:23Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 2.11,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.832,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261212T130530238611Z:ba2f9969",
+        "market": "⛳ Over 2 corners · 1st half",
+        "match": "Leuven F x Liege F",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261212T121832553187Z:8e14738e",
