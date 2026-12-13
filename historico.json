@@ -6438,5 +6438,29 @@
       "golos_apos_casa": 0,
       "golos_apos_fora": 0
     }
+  ],
+  "2026-12-13": [
+    {
+      "alerta_id": "ce1:1560101:ht",
+      "fixture_id": 1560101,
+      "timestamp": "2026-12-13T13:00:31.040101",
+      "jogo": "Sigma Olomouc vs Slovácko",
+      "liga": "Czech Liga",
+      "janela": "HT ATTACK",
+      "tempo_alerta": 27,
+      "estrelas": 9.5,
+      "cantos_no_ref": 3,
+      "cantos_final": 4,
+      "cantos_apos_alerta": 1,
+      "meta_cantos": 2,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "LOSS",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "LOSS",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 0,
+      "golos_apos_fora": 1
+    }
   ]
 }
