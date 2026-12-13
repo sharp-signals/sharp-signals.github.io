@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T20:35:25Z",
-  "event_chain_head": "571d4d3cb8653a0b0b56ad23662c016adbae37dc8380becc136d5bfb4b12e168",
+  "generated_at": "2026-12-13T21:10:13Z",
+  "event_chain_head": "984dd0ccdad69b4b4a294702e41aabfaaf34071e071988678303d168282f0930",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1227,
+    "events": 1228,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "571d4d3cb8653a0b0b56ad23662c016adbae37dc8380becc136d5bfb4b12e168"
+    "head": "984dd0ccdad69b4b4a294702e41aabfaaf34071e071988678303d168282f0930"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 613,
-    "pending": 17,
-    "signals_settled": 188,
+    "pending": 16,
+    "signals_settled": 189,
     "official_entries_settled": 344,
-    "cancelled": 106
+    "cancelled": 107
   },
   "records": [
     {
       "id": "ce1:1557510:final",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-13T20:35:25Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "27f04bf66ee6a59b64eb1c4e11027c45bdd68908662016a1aefd74e0725818e4",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-13T21:10:13Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 7,
+        "corners_final": 10,
+        "corners_after": 3,
+        "target": 2,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1557510:final",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.5,
+        "corners_at_alert": 7,
+        "league": "Premier League",
+        "match": "Crystal Palace vs Manchester United",
+        "minimum_price": 1.8,
+        "minute": 77,
+        "score_at_alert": "2-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 8.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "FINAL PUSH"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1550235:final",
