@@ -6461,6 +6461,28 @@
       "justificacao_void": "Não entrada — preço demasiado alto",
       "golos_apos_casa": 0,
       "golos_apos_fora": 1
+    },
+    {
+      "alerta_id": "ce1:1550235:final",
+      "fixture_id": 1550235,
+      "timestamp": "2026-12-13T19:20:33.027602",
+      "jogo": "Parma vs Fiorentina",
+      "liga": "Serie A",
+      "janela": "FINAL PUSH",
+      "tempo_alerta": 80,
+      "estrelas": 8.5,
+      "cantos_no_ref": 6,
+      "cantos_final": 7,
+      "cantos_apos_alerta": 1,
+      "meta_cantos": 2,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "LOSS",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "LOSS",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 0,
+      "golos_apos_fora": 0
     }
   ]
 }
