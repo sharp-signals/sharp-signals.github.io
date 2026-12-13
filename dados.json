@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1372,
+  "apostas": 1373,
   "ganhos": 767,
-  "perdidos": 605,
+  "perdidos": 606,
   "wr": 55.9,
   "meses": [
    {
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 7.78,
-    "apostas": 41,
-    "wr": 63.4
+    "cresc_pct": 7.67,
+    "apostas": 42,
+    "wr": 61.9
    }
   ],
   "por_mercado": [
@@ -115,9 +115,9 @@
    },
    {
     "mercado": "Cashout",
-    "n": 194,
-    "wr": 39.2,
-    "roi": -7.18,
+    "n": 195,
+    "wr": 39.0,
+    "roi": -7.29,
     "pl_eur": -74.77
    },
    {
@@ -151,7 +151,6 @@
   ],
   "forma": [
    "cashout",
-   "cashout",
    "ganho",
    "ganho",
    "ganho",
@@ -164,7 +163,8 @@
    "ganho",
    "perdido",
    "cashout",
-   "ganho"
+   "ganho",
+   "cashout"
   ],
   "historico": [
    {
@@ -172,16 +172,17 @@
     "mes": "2026-12",
     "jogo": "Novara x Brescia",
     "mercado": "⛳ Over 3.5 corners · FT",
-    "categoria": "Over Cantos FT",
+    "categoria": "Cashout",
     "odd": null,
-    "pl_pct": null,
+    "pl_pct": -0.112,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "cashout",
     "verified_id": "tip_proposal:20261213T143956464649Z:5edf2b13",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "referencia_cashout_menos_15_pct",
     "odd_minima_recomendada": 1.8,
-    "confianca": 7
+    "confianca": 7,
+    "cashout_perda_referencia_pct_stake": 15.0
    },
    {
     "data": "2026-12-13",
