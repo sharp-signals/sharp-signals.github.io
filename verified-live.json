@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T17:45:08Z",
-  "event_chain_head": "62591aab8ee702376177494c7c868e92bc781251f9c2036c96c981bf255be721",
+  "generated_at": "2026-12-13T18:02:03Z",
+  "event_chain_head": "9e1300dbbb3395331f17d12588fdb7ed2f5ece9f0e5c1dfbc56cf35689ad969b",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1222,
+    "events": 1223,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "62591aab8ee702376177494c7c868e92bc781251f9c2036c96c981bf255be721"
+    "head": "9e1300dbbb3395331f17d12588fdb7ed2f5ece9f0e5c1dfbc56cf35689ad969b"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 611,
-    "pending": 18,
+    "pending": 17,
     "signals_settled": 187,
-    "official_entries_settled": 342,
+    "official_entries_settled": 343,
     "cancelled": 105
   },
   "records": [
@@ -171,11 +171,34 @@
     {
       "id": "tip_proposal:20261213T172218364612Z:5c5b1171",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-13T17:22:18Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "79a616831f3bbd24afeff7f741aba1e1338230813601808b468bb11d9df3ab40",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-13T18:02:03Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.89,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261213T172218364612Z:5c5b1171",
+        "market": "⛳ Over 7.5 corners · FT",
+        "match": "East Riffa x Al Khalidiya",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261213T161101625970Z:28a423c7",
