@@ -8,10 +8,10 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1374,
-  "ganhos": 767,
+  "apostas": 1375,
+  "ganhos": 768,
   "perdidos": 607,
-  "wr": 55.8,
+  "wr": 55.9,
   "meses": [
    {
     "mes": "2025-08",
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 7.48,
-    "apostas": 43,
-    "wr": 60.5
+    "cresc_pct": 8.09,
+    "apostas": 44,
+    "wr": 61.4
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 754,
-    "wr": 59.0,
-    "roi": 51.75,
+    "n": 755,
+    "wr": 59.1,
+    "roi": 52.36,
     "pl_eur": 1369.94
    },
    {
@@ -159,12 +159,12 @@
    "ganho",
    "ganho",
    "ganho",
-   "ganho",
    "perdido",
    "cashout",
    "ganho",
    "cashout",
-   "cashout"
+   "cashout",
+   "ganho"
   ],
   "historico": [
    {
@@ -189,13 +189,13 @@
     "jogo": "Sabah Baku x Shafa Baku",
     "mercado": "⛳ Over 9.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": 0.608,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261213T155459194763Z:014bd4cb",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
