@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T15:24:51Z",
-  "event_chain_head": "2dfdeea7ba2c099183909b45a06241f1720f32e6240e9518b21f62651acb0a33",
+  "generated_at": "2026-12-13T15:28:10Z",
+  "event_chain_head": "eb1c651f38aed219e8f09eedf96baf252cf05c14ad3302e88a15bec996eb7ae1",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1214,
+    "events": 1215,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "2dfdeea7ba2c099183909b45a06241f1720f32e6240e9518b21f62651acb0a33"
+    "head": "eb1c651f38aed219e8f09eedf96baf252cf05c14ad3302e88a15bec996eb7ae1"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 607,
-    "pending": 17,
+    "pending": 16,
     "signals_settled": 187,
-    "official_entries_settled": 341,
+    "official_entries_settled": 342,
     "cancelled": 104
   },
   "records": [
     {
       "id": "tip_proposal:20261213T152451029750Z:bcfe7a3d",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-13T15:24:51Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "1d0b0a2aa7a374eb4daf7e58737994565b4cf183ef30ca9d518dbc77fe56dab6",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-13T15:28:10Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.188,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 8,
+        "entry_id": "tip_proposal:20261213T152451029750Z:bcfe7a3d",
+        "market": "⛳ Over 8 corners · FT",
+        "match": "Anorthosis x AEL",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 1.25
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261213T143956464649Z:5edf2b13",
