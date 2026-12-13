@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T12:00:08Z",
-  "event_chain_head": "02d1137d7d609dfddca429e77a6d8c424462fe7039e48bcceff877377d7efa54",
+  "generated_at": "2026-12-13T12:24:03Z",
+  "event_chain_head": "eb2d218236d84d073cb1ea5345b2c898fd53c54f340ed9205b58d8722dd2b9ca",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1203,
+    "events": 1204,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "02d1137d7d609dfddca429e77a6d8c424462fe7039e48bcceff877377d7efa54"
+    "head": "eb2d218236d84d073cb1ea5345b2c898fd53c54f340ed9205b58d8722dd2b9ca"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 602,
-    "pending": 16,
+    "pending": 15,
     "signals_settled": 186,
-    "official_entries_settled": 340,
+    "official_entries_settled": 341,
     "cancelled": 103
   },
   "records": [
     {
       "id": "tip_proposal:20261213T120008036730Z:c32f76f1",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-13T12:00:08Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "2ecbe55bb6e32a4212792c9f7a9c57f57b6aa4e756968d40e0a67bb139a1eb75",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-13T12:24:03Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.112,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261213T120008036730Z:c32f76f1",
+        "market": "⛳ Over 5.5 corners · FT",
+        "match": "Boluspor x Istanbulspor",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1552846:mid",
