@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T16:16:59Z",
-  "event_chain_head": "bfe6188d6abe823ee49f1b74d495e7e586496ded5f055ef619b07783ce2a12a5",
+  "generated_at": "2026-12-13T16:23:56Z",
+  "event_chain_head": "de1300cdbf3557f315559939c9ddf08dca18373309a159d83613b40567b5e106",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1219,
+    "events": 1220,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "bfe6188d6abe823ee49f1b74d495e7e586496ded5f055ef619b07783ce2a12a5"
+    "head": "de1300cdbf3557f315559939c9ddf08dca18373309a159d83613b40567b5e106"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 609,
-    "pending": 17,
+    "pending": 16,
     "signals_settled": 187,
-    "official_entries_settled": 341,
+    "official_entries_settled": 342,
     "cancelled": 105
   },
   "records": [
@@ -194,11 +194,34 @@
     {
       "id": "tip_proposal:20261213T155459194763Z:014bd4cb",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-13T15:54:59Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "2952f2de49ef0ec8afdecdef89d8dd84e0a18b6889d25143477ed001c183cf5e",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-13T16:23:56Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261213T155459194763Z:014bd4cb",
+        "market": "⛳ Over 9.5 corners · FT",
+        "match": "Sabah Baku x Shafa Baku",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261213T152451029750Z:bcfe7a3d",
