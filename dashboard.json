@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-13T06:10:20",
+ "atualizado": "2026-12-13T07:01:17",
  "dia_trading": "2026-12-13",
  "geral": {
   "inicio": "2026-06-06",
@@ -4537,7 +4537,32 @@
    "dias_verde_pct": 40.3
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "18:30",
+   "liga": "Serie B",
+   "jogo": "Modena vs Catanzaro",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.91,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-13:2",
+   "ticket_slot": 2,
+   "fire": false,
+   "resultado": null
+  },
+  {
+   "hora": "10:30",
+   "liga": "1. Lig",
+   "jogo": "Bandirmaspor vs Kayserispor",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.95,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-13:2",
+   "ticket_slot": 2,
+   "fire": false,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4583,80 +4608,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 52,
+  "boletins": 53,
   "greens": 15,
   "reds": 37,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 17.38,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-12-11:2",
+    "ticket_id": "prelive:2026-12-13:2",
     "ticket_slot": 2,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-12-11",
+    "data": "2026-12-13",
     "tipo": "dupla",
-    "odd": 4.39,
-    "resultado": "green",
+    "odd": 3.72,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-12-11T06:15:54+00:00",
+    "published_at": "2026-12-13T06:54:31+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1606808,
-      "casa": "Tosu",
-      "fora": "Yokohama FC",
+      "fixture_id": 1601659,
+      "casa": "Modena",
+      "fora": "Catanzaro",
       "liga": null,
-      "hora": "05:00",
+      "hora": "18:30",
       "mercado": null,
-      "odd": 1.95,
-      "resultado": "ganho"
+      "odd": 1.91,
+      "resultado": null
      },
      {
-      "fixture_id": 1556188,
-      "casa": "Shimizu",
-      "fora": "Kobe",
+      "fixture_id": 1585860,
+      "casa": "Bandirmaspor",
+      "fora": "Kayserispor",
       "liga": null,
-      "hora": "05:00",
+      "hora": "10:30",
       "mercado": null,
-      "odd": 2.25,
-      "resultado": "ganho"
+      "odd": 1.95,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-12-11:2",
+   "ticket_id": "prelive:2026-12-13:2",
    "ticket_slot": 2,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-12-11",
+   "data": "2026-12-13",
    "tipo": "dupla",
-   "odd": 4.39,
-   "resultado": "green",
+   "odd": 3.72,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-12-11T06:15:54+00:00",
+   "published_at": "2026-12-13T06:54:31+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1606808,
-     "casa": "Tosu",
-     "fora": "Yokohama FC",
+     "fixture_id": 1601659,
+     "casa": "Modena",
+     "fora": "Catanzaro",
      "liga": null,
-     "hora": "05:00",
+     "hora": "18:30",
      "mercado": null,
-     "odd": 1.95,
-     "resultado": "ganho"
+     "odd": 1.91,
+     "resultado": null
     },
     {
-     "fixture_id": 1556188,
-     "casa": "Shimizu",
-     "fora": "Kobe",
+     "fixture_id": 1585860,
+     "casa": "Bandirmaspor",
+     "fora": "Kayserispor",
      "liga": null,
-     "hora": "05:00",
+     "hora": "10:30",
      "mercado": null,
-     "odd": 2.25,
-     "resultado": "ganho"
+     "odd": 1.95,
+     "resultado": null
     }
    ]
   },
@@ -6628,6 +6653,41 @@
       "mercado": null,
       "odd": 2.25,
       "resultado": "ganho"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-13:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-13",
+    "tipo": "dupla",
+    "odd": 3.72,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-13T06:54:31+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1601659,
+      "casa": "Modena",
+      "fora": "Catanzaro",
+      "liga": null,
+      "hora": "18:30",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1585860,
+      "casa": "Bandirmaspor",
+      "fora": "Kayserispor",
+      "liga": null,
+      "hora": "10:30",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
      }
     ]
    }
@@ -9767,12 +9827,67 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2026-12-13:1",
+    "ticket_slot": 1,
+    "data": "2026-12-13",
+    "tipo": "dupla",
+    "odd": 4.0,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-13T06:54:28+00:00",
+    "publication_confirmed": true,
+    "accounting_confirmed": true,
+    "publication_channel": "goal",
+    "free_publication_confirmed": false,
+    "leg_count": 2,
+    "legs_disclosed": false,
+    "pernas": []
+   },
+   {
+    "ticket_id": "prelive:2026-12-13:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-13",
+    "tipo": "dupla",
+    "odd": 3.72,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-13T06:54:31+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1601659,
+      "casa": "Modena",
+      "fora": "Catanzaro",
+      "liga": null,
+      "hora": "18:30",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1585860,
+      "casa": "Bandirmaspor",
+      "fora": "Kayserispor",
+      "liga": null,
+      "hora": "10:30",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 78,
+  "boletins": 80,
   "greens": 21,
   "reds": 57,
-  "pendentes": 0,
+  "pendentes": 2,
   "lucro": 11.67,
   "excluidos_sem_recibo_valido": 0
  },
