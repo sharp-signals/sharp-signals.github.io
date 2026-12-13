@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T12:27:19Z",
-  "event_chain_head": "c9648813164a62329b2381972731034bdf93cfeaef8ca5739002bb150677324d",
+  "generated_at": "2026-12-13T13:00:36Z",
+  "event_chain_head": "cc2dc2920dbe2becd79a3e502b4d21010cd0a7cf9ce05da09212212809926e06",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1206,
+    "events": 1207,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "c9648813164a62329b2381972731034bdf93cfeaef8ca5739002bb150677324d"
+    "head": "cc2dc2920dbe2becd79a3e502b4d21010cd0a7cf9ce05da09212212809926e06"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 603,
-    "pending": 16,
-    "signals_settled": 186,
+    "pending": 15,
+    "signals_settled": 187,
     "official_entries_settled": 340,
-    "cancelled": 103
+    "cancelled": 104
   },
   "records": [
     {
       "id": "ce1:1560101:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-13T12:27:18Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "e9469513be4857add8c6f57231d32782397eda47a8dc85cff7615e0c6f74ff10",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-13T13:00:36Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 3,
+        "corners_final": 4,
+        "corners_after": 1,
+        "target": 2,
+        "technical_result": "LOSS",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "LOSS",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1560101:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 9.5,
+        "corners_at_alert": 3,
+        "league": "Czech Liga",
+        "match": "Sigma Olomouc vs Slovácko",
+        "minimum_price": 1.8,
+        "minute": 27,
+        "score_at_alert": "1-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 4.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261213T120008036730Z:c32f76f1",
