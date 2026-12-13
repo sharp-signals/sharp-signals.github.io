@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1377,
+  "apostas": 1378,
   "ganhos": 769,
-  "perdidos": 608,
+  "perdidos": 609,
   "wr": 55.8,
   "meses": [
    {
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 8.01,
-    "apostas": 46,
-    "wr": 60.9
+    "cresc_pct": 7.26,
+    "apostas": 47,
+    "wr": 59.6
    }
   ],
   "por_mercado": [
@@ -129,9 +129,9 @@
    },
    {
     "mercado": "Race to X corners",
-    "n": 61,
-    "wr": 67.2,
-    "roi": 12.12,
+    "n": 62,
+    "wr": 66.1,
+    "roi": 11.37,
     "pl_eur": 324.76
    },
    {
@@ -156,7 +156,6 @@
    "ganho",
    "ganho",
    "ganho",
-   "ganho",
    "perdido",
    "cashout",
    "ganho",
@@ -164,7 +163,8 @@
    "cashout",
    "ganho",
    "perdido",
-   "ganho"
+   "ganho",
+   "perdido"
   ],
   "historico": [
    {
@@ -173,13 +173,13 @@
     "jogo": "Porto x Estrela Amadora",
     "mercado": "🏁 Race to 9 corners · Porto",
     "categoria": "Race to X corners",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.8,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261213T221012312630Z:57885e47",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 8
    },
