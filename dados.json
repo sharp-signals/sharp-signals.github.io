@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1376,
-  "ganhos": 768,
+  "apostas": 1377,
+  "ganhos": 769,
   "perdidos": 608,
   "wr": 55.8,
   "meses": [
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 7.34,
-    "apostas": 45,
-    "wr": 60.0
+    "cresc_pct": 8.01,
+    "apostas": 46,
+    "wr": 60.9
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 756,
+    "n": 757,
     "wr": 59.0,
-    "roi": 51.61,
+    "roi": 52.28,
     "pl_eur": 1369.94
    },
    {
@@ -157,14 +157,14 @@
    "ganho",
    "ganho",
    "ganho",
-   "ganho",
    "perdido",
    "cashout",
    "ganho",
    "cashout",
    "cashout",
    "ganho",
-   "perdido"
+   "perdido",
+   "ganho"
   ],
   "historico": [
    {
@@ -173,13 +173,13 @@
     "jogo": "East Riffa x Al Khalidiya",
     "mercado": "⛳ Over 6.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.89,
+    "pl_pct": 0.667,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261213T174508154409Z:a7336668",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
