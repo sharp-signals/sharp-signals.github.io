@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T13:36:27Z",
-  "event_chain_head": "0a8bae59f4e7628dba3420942e210d39a3345247d0920887e8d24df7e99c764d",
+  "generated_at": "2026-12-13T13:46:07Z",
+  "event_chain_head": "84f3e98ba4ec901476d914be4c08ce07a3902ca5c90acdf6d71fcadca6ac4d14",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1208,
+    "events": 1209,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "0a8bae59f4e7628dba3420942e210d39a3345247d0920887e8d24df7e99c764d"
+    "head": "84f3e98ba4ec901476d914be4c08ce07a3902ca5c90acdf6d71fcadca6ac4d14"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 604,
-    "pending": 16,
+    "pending": 15,
     "signals_settled": 187,
-    "official_entries_settled": 340,
+    "official_entries_settled": 341,
     "cancelled": 104
   },
   "records": [
     {
       "id": "tip_proposal:20261213T133626848097Z:e25e81fc",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-13T13:36:27Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "005d6045929898496fd6f4c7a5b4616f02660bba0a2104cf79949d89aab5527a",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-13T13:46:07Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261213T133626848097Z:e25e81fc",
+        "market": "⛳ Over 7.5 corners · FT",
+        "match": "Olomouc x Slovacko",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1560101:ht",
