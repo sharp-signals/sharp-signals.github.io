@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1370,
+  "apostas": 1371,
   "ganhos": 766,
-  "perdidos": 604,
+  "perdidos": 605,
   "wr": 55.9,
   "meses": [
    {
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 7.28,
-    "apostas": 39,
-    "wr": 64.1
+    "cresc_pct": 7.17,
+    "apostas": 40,
+    "wr": 62.5
    }
   ],
   "por_mercado": [
@@ -115,9 +115,9 @@
    },
    {
     "mercado": "Cashout",
-    "n": 193,
-    "wr": 39.4,
-    "roi": -7.07,
+    "n": 194,
+    "wr": 39.2,
+    "roi": -7.18,
     "pl_eur": -74.77
    },
    {
@@ -151,20 +151,20 @@
   ],
   "forma": [
    "perdido",
+   "cashout",
+   "cashout",
+   "ganho",
+   "ganho",
+   "ganho",
+   "ganho",
+   "ganho",
+   "ganho",
+   "ganho",
+   "ganho",
+   "ganho",
+   "ganho",
    "perdido",
-   "cashout",
-   "cashout",
-   "ganho",
-   "ganho",
-   "ganho",
-   "ganho",
-   "ganho",
-   "ganho",
-   "ganho",
-   "ganho",
-   "ganho",
-   "ganho",
-   "perdido"
+   "cashout"
   ],
   "historico": [
    {
@@ -172,16 +172,17 @@
     "mes": "2026-12",
     "jogo": "Boluspor x Istanbulspor",
     "mercado": "⛳ Over 5.5 corners · FT",
-    "categoria": "Over Cantos FT",
+    "categoria": "Cashout",
     "odd": null,
-    "pl_pct": null,
+    "pl_pct": -0.112,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "cashout",
     "verified_id": "tip_proposal:20261213T120008036730Z:c32f76f1",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "referencia_cashout_menos_15_pct",
     "odd_minima_recomendada": 1.8,
-    "confianca": 7
+    "confianca": 7,
+    "cashout_perda_referencia_pct_stake": 15.0
    },
    {
     "data": "2026-12-12",
