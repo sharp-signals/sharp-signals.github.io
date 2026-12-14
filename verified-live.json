@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T18:43:02Z",
-  "event_chain_head": "c7216646abfe23a2bdc34a194e023063279c7fb80e2abbd356b642df7f97cad5",
+  "generated_at": "2026-12-14T18:56:06Z",
+  "event_chain_head": "9756f7438191cc1da380d9c15b718e08558bea9d76383ecf2a570d3cbfa5f8e3",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1232,
+    "events": 1233,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "c7216646abfe23a2bdc34a194e023063279c7fb80e2abbd356b642df7f97cad5"
+    "head": "9756f7438191cc1da380d9c15b718e08558bea9d76383ecf2a570d3cbfa5f8e3"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 616,
-    "pending": 18,
+    "pending": 17,
     "signals_settled": 189,
-    "official_entries_settled": 345,
+    "official_entries_settled": 346,
     "cancelled": 107
   },
   "records": [
     {
       "id": "tip_proposal:20261214T184302268738Z:f0864e7d",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-14T18:43:02Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "2695faaa1f6875ce700a4e408fcadb93baeade73bc9c4554e895ce595a587cff",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-14T18:56:06Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.84,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261214T184302268738Z:f0864e7d",
+        "market": "⛳ Over 9 corners · FT",
+        "match": "Leverkusen F x Koln F",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1560103:ht",
