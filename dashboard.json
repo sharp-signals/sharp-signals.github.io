@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-14T06:06:48",
+ "atualizado": "2026-12-14T06:17:08",
  "dia_trading": "2026-12-14",
  "geral": {
   "inicio": "2026-06-06",
@@ -4425,7 +4425,32 @@
    "dias_verde_pct": 41.2
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "18:00",
+   "liga": "Ligat Ha'al",
+   "jogo": "Hapoel Haifa vs Be`er Sheva",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.91,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-14:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  },
+  {
+   "hora": "20:45",
+   "liga": "Segunda Liga",
+   "jogo": "Chaves vs Porto B",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 2.01,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-14:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4471,80 +4496,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 53,
+  "boletins": 54,
   "greens": 15,
   "reds": 38,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 16.38,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-12-13:2",
-    "ticket_slot": 2,
+    "ticket_id": "prelive:2026-12-14:1",
+    "ticket_slot": 1,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-12-13",
+    "data": "2026-12-14",
     "tipo": "dupla",
-    "odd": 3.72,
-    "resultado": "red",
+    "odd": 3.84,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-12-13T06:54:31+00:00",
+    "published_at": "2026-12-14T06:15:58+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1601659,
-      "casa": "Modena",
-      "fora": "Catanzaro",
+      "fixture_id": 1555571,
+      "casa": "Hapoel Haifa",
+      "fora": "Be`er Sheva",
       "liga": null,
-      "hora": "18:30",
+      "hora": "18:00",
       "mercado": null,
       "odd": 1.91,
-      "resultado": "perdido"
+      "resultado": null
      },
      {
-      "fixture_id": 1585860,
-      "casa": "Bandirmaspor",
-      "fora": "Kayserispor",
+      "fixture_id": 1576559,
+      "casa": "Chaves",
+      "fora": "Porto B",
       "liga": null,
-      "hora": "10:30",
+      "hora": "20:45",
       "mercado": null,
-      "odd": 1.95,
-      "resultado": "ganho"
+      "odd": 2.01,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-12-13:2",
-   "ticket_slot": 2,
+   "ticket_id": "prelive:2026-12-14:1",
+   "ticket_slot": 1,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-12-13",
+   "data": "2026-12-14",
    "tipo": "dupla",
-   "odd": 3.72,
-   "resultado": "red",
+   "odd": 3.84,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-12-13T06:54:31+00:00",
+   "published_at": "2026-12-14T06:15:58+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1601659,
-     "casa": "Modena",
-     "fora": "Catanzaro",
+     "fixture_id": 1555571,
+     "casa": "Hapoel Haifa",
+     "fora": "Be`er Sheva",
      "liga": null,
-     "hora": "18:30",
+     "hora": "18:00",
      "mercado": null,
      "odd": 1.91,
-     "resultado": "perdido"
+     "resultado": null
     },
     {
-     "fixture_id": 1585860,
-     "casa": "Bandirmaspor",
-     "fora": "Kayserispor",
+     "fixture_id": 1576559,
+     "casa": "Chaves",
+     "fora": "Porto B",
      "liga": null,
-     "hora": "10:30",
+     "hora": "20:45",
      "mercado": null,
-     "odd": 1.95,
-     "resultado": "ganho"
+     "odd": 2.01,
+     "resultado": null
     }
    ]
   },
@@ -6551,6 +6576,41 @@
       "mercado": null,
       "odd": 1.95,
       "resultado": "ganho"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-14:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-14",
+    "tipo": "dupla",
+    "odd": 3.84,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-14T06:15:58+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1555571,
+      "casa": "Hapoel Haifa",
+      "fora": "Be`er Sheva",
+      "liga": null,
+      "hora": "18:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1576559,
+      "casa": "Chaves",
+      "fora": "Porto B",
+      "liga": null,
+      "hora": "20:45",
+      "mercado": null,
+      "odd": 2.01,
+      "resultado": null
      }
     ]
    }
@@ -9766,12 +9826,50 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2026-12-14:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-14",
+    "tipo": "dupla",
+    "odd": 3.84,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-14T06:15:58+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1555571,
+      "casa": "Hapoel Haifa",
+      "fora": "Be`er Sheva",
+      "liga": null,
+      "hora": "18:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1576559,
+      "casa": "Chaves",
+      "fora": "Porto B",
+      "liga": null,
+      "hora": "20:45",
+      "mercado": null,
+      "odd": 2.01,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 80,
+  "boletins": 81,
   "greens": 21,
   "reds": 59,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 9.67,
   "excluidos_sem_recibo_valido": 0
  },
