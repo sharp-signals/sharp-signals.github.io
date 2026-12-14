@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T19:14:02Z",
-  "event_chain_head": "6f03987bdc5cfd351283f09363159804ac4eb433b428fe91ba6ea289e5f8066b",
+  "generated_at": "2026-12-14T21:45:05Z",
+  "event_chain_head": "bb1f8aa8c8b7ed59bafe45aba725387032b0fd48fdab7db92dbc993d45eec1b0",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1234,
+    "events": 1235,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "6f03987bdc5cfd351283f09363159804ac4eb433b428fe91ba6ea289e5f8066b"
+    "head": "bb1f8aa8c8b7ed59bafe45aba725387032b0fd48fdab7db92dbc993d45eec1b0"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -152,13 +152,22 @@
     "pending_privacy": "Antes da liquidação são públicos apenas a hora, o tipo e o compromisso SHA-256."
   },
   "summary": {
-    "total": 616,
-    "pending": 16,
+    "total": 617,
+    "pending": 17,
     "signals_settled": 190,
     "official_entries_settled": 346,
     "cancelled": 108
   },
   "records": [
+    {
+      "id": "tip_proposal:20261214T214504402577Z:87ef0a36",
+      "kind": "tip_proposal",
+      "status": "pending",
+      "published_at": "2026-12-14T21:45:04Z",
+      "commitment_algorithm": "SHA-256",
+      "commitment": "f8155f6780a24794f30730089efa05f13209e65bc382b8a63c6722ddf69ae4e7",
+      "telegram_message_count": 2
+    },
     {
       "id": "tip_proposal:20261214T184302268738Z:f0864e7d",
       "kind": "tip_proposal",
