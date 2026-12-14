@@ -305,6 +305,9 @@ function resumoTips(raw){
   const entradasComOdd=historico.filter(x=>['ganho','perdido','perda','void','cashout'].includes(x.resultado)
     &&Number.isFinite(Number(x.odd))&&Number(x.odd)>1&&Number(x.odd)<=10);
   const odd_media=entradasComOdd.length?entradasComOdd.reduce((s,x)=>s+Number(x.odd),0)/entradasComOdd.length:null;
+  const entradasComStake=historico.filter(x=>['ganho','perdido','perda','void','cashout'].includes(x.resultado)
+    &&Number.isFinite(Number(x.stake_pct))&&Number(x.stake_pct)>0);
+  const stake_media=entradasComStake.length?entradasComStake.reduce((s,x)=>s+Number(x.stake_pct),0)/entradasComStake.length:null;
   const mesesMap={};
   historico.forEach(x=>{
     const mes=mesDaEntrada(x); if(!mes) return;
@@ -317,8 +320,10 @@ function resumoTips(raw){
   const nomes=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
   const meses=Object.values(mesesMap).sort((a,b)=>a.mes.localeCompare(b.mes)).map(m=>{
     const [ano,mm]=m.mes.split('-'); const decididas=m.ganhos+m.perdidos;
+    const cresc_pct=Math.round(m.cresc_pct*1000)/1000;
     return {...m,label:`${nomes[Number(mm)-1]} ${ano.slice(2)}`,apostas:decididas,
-      wr:decididas?Math.round(1000*m.ganhos/decididas)/10:0,cresc_pct:Math.round(m.cresc_pct*1000)/1000};
+      wr:decididas?Math.round(1000*m.ganhos/decididas)/10:0,cresc_pct,
+      stakes_equiv:stake_media?Math.round(cresc_pct/stake_media*10)/10:null};
   });
   const mercados={};
   historico.forEach(x=>{
@@ -334,10 +339,11 @@ function resumoTips(raw){
   const forma=historico.slice().reverse().filter(x=>['ganho','perdido','perda'].includes(x.resultado))
     .map(x=>x.resultado==='ganho'?'ganho':'perdido').slice(-15);
   const decididas=ganhos+perdidos;
+  const cresc_pct=Math.round(historico.reduce((s,x)=>s+(Number(x.pl_pct)||0),0)*1000)/1000;
   return {...raw,historico,ganhos,perdidos,cashouts,voids,canceladas:0,pendentes,
     apostas:decididas,simuladas:decididas+cashouts,wr:decididas?Math.round(1000*ganhos/decididas)/10:0,
-    odd_media,odds_registadas:entradasComOdd.length,
-    cresc_pct:Math.round(historico.reduce((s,x)=>s+(Number(x.pl_pct)||0),0)*1000)/1000,
+    odd_media,odds_registadas:entradasComOdd.length,stake_media,stakes_registadas:entradasComStake.length,
+    cresc_pct,stakes_equiv:stake_media?Math.round(cresc_pct/stake_media*10)/10:null,
     meses,por_mercado,forma};
 }
 
@@ -447,7 +453,7 @@ function vistaTips(d){
   <div class="grid kpis4">
     <div class="card kpi"><div class="lbl">Crescimento da banca</div>
       <div class="val ${cls(d.cresc_pct)}">${f1(d.cresc_pct)}%</div>
-      <div class="sub">${d.meses.length?d.meses[0].label+" → "+d.meses[d.meses.length-1].label:"—"} · ${d.meses.length} ${d.meses.length===1?"mês":"meses"}</div></div>
+      <div class="sub">${d.meses.length?d.meses[0].label+" → "+d.meses[d.meses.length-1].label:"—"} · ${d.meses.length} ${d.meses.length===1?"mês":"meses"}<br><b class="${cls(d.stakes_equiv||0)}">${d.stakes_equiv!=null?f1(d.stakes_equiv)+' stakes médias':'—'}</b>${d.stake_media!=null?' · stake média '+d.stake_media.toFixed(2)+'%':''}</div></div>
     <div class="card kpi"><div class="lbl">Taxa de acerto</div>
       <div class="val gold">${d.wr}%</div>
       <div class="sub">✅ ${d.ganhos} · ❌ ${d.perdidos} · cashouts excluídos</div></div>
@@ -508,7 +514,7 @@ function vistaTips(d){
   const cards=d.meses.map(m=>`<div class="card mes">
       <div class="ml">${m.label}</div>
       <div class="mv ${cls(m.cresc_pct)}">${f1(m.cresc_pct)}%</div>
-      <div class="ms">${m.apostas} apostas · WR ${m.wr}%</div></div>`).join('');
+      <div class="ms">${m.apostas} apostas · WR ${m.wr}%<br><span class="${cls(m.stakes_equiv||0)}">${m.stakes_equiv!=null?f1(m.stakes_equiv)+' stakes médias':'—'}</span></div></div>`).join('');
   h+=`<div class="sec-t" id="detalhe">Evolução mensal</div>
     <div class="card"><div class="bars">${bars}</div></div>
     <div class="grid meses" style="margin-top:14px">${cards}</div>`;
