@@ -68,8 +68,9 @@ header.top{text-align:center;padding:34px 0 8px}
 .grid{display:grid;gap:14px}
 .kpis3{grid-template-columns:repeat(3,1fr)}
 .kpis4{grid-template-columns:repeat(4,1fr)}
-@media(max-width:860px){.kpis3,.kpis4{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.kpis3,.kpis4{grid-template-columns:1fr}}
+.kpis6{grid-template-columns:repeat(3,1fr)}
+@media(max-width:860px){.kpis3,.kpis4,.kpis6{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.kpis3,.kpis4,.kpis6{grid-template-columns:1fr}}
 .card{background:linear-gradient(160deg,var(--panel),var(--panel2));border:1px solid var(--line);
   border-radius:14px;padding:20px}
 .kpi{text-align:center}
@@ -304,6 +305,9 @@ function resumoTips(raw){
   const odd_media=entradasComOdd.length?entradasComOdd.reduce((s,x)=>s+Number(x.odd),0)/entradasComOdd.length:null;
   const entradasComStake=historico.filter(x=>['ganho','perdido','perda','void','cashout'].includes(x.resultado)&&Number.isFinite(Number(x.stake_pct))&&Number(x.stake_pct)>0);
   const stake_media=entradasComStake.length?entradasComStake.reduce((s,x)=>s+Number(x.stake_pct),0)/entradasComStake.length:null;
+  const stake_total=entradasComStake.reduce((s,x)=>s+Number(x.stake_pct),0);
+  const pl_com_stake=entradasComStake.reduce((s,x)=>s+(Number(x.pl_pct)||0),0);
+  const roi=stake_total?Math.round(pl_com_stake/stake_total*1000)/10:null;
   const mesesMap={};
   historico.forEach(x=>{const mes=mesDaEntrada(x);if(!mes)return;const b=mesesMap[mes]||(mesesMap[mes]={mes,ganhos:0,perdidos:0,cashouts:0,cresc_pct:0});if(x.resultado==='ganho')b.ganhos++;else if(x.resultado==='perdido'||x.resultado==='perda')b.perdidos++;else if(x.resultado==='cashout')b.cashouts++;b.cresc_pct+=Number(x.pl_pct)||0;});
   const nomes=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -316,7 +320,7 @@ function resumoTips(raw){
   const forma=historico.slice().reverse().filter(x=>['ganho','perdido','perda'].includes(x.resultado)).map(x=>x.resultado==='ganho'?'ganho':'perdido').slice(-15);
   const decididas=ganhos+perdidos;
   const cresc_pct=Math.round(historico.reduce((s,x)=>s+(Number(x.pl_pct)||0),0)*1000)/1000;
-  return {...raw,historico,ganhos,perdidos,cashouts,voids,canceladas:0,pendentes,apostas:decididas,simuladas:decididas+cashouts,wr:decididas?Math.round(1000*ganhos/decididas)/10:0,odd_media,odds_registadas:entradasComOdd.length,stake_media,stakes_registadas:entradasComStake.length,cresc_pct,stakes_equiv:stake_media?Math.round(cresc_pct/stake_media*10)/10:null,meses,por_mercado,forma};
+  return {...raw,historico,ganhos,perdidos,cashouts,voids,canceladas:0,pendentes,apostas:decididas,simuladas:decididas+cashouts,wr:decididas?Math.round(1000*ganhos/decididas)/10:0,odd_media,odds_registadas:entradasComOdd.length,stake_media,stake_total,roi,stakes_registadas:entradasComStake.length,cresc_pct,stakes_equiv:stake_media?Math.round(cresc_pct/stake_media*10)/10:null,meses,por_mercado,forma};
 }
 
 const EQUITY_ON=new Set(['global','tips','bot']);
@@ -371,10 +375,16 @@ function vistaTips(d){
   const emoji=s.tipo==='ganho'?'🔥':'❄️';
   const txt=s.tipo==='ganho'?'greens in a row':'reds in a row';
   let h=`<div class="sec-t" id="kpis">Performance — Personal Tips</div>
-  <div class="grid kpis4">
+  <div class="grid kpis6">
     <div class="card kpi"><div class="lbl">Bankroll growth</div>
       <div class="val ${cls(d.cresc_pct)}">${f1(d.cresc_pct)}%</div>
-      <div class="sub">${d.meses.length?d.meses[0].label+" → "+d.meses[d.meses.length-1].label:"—"} · ${d.meses.length} ${d.meses.length===1?"month":"months"}<br><b class="${cls(d.stakes_equiv||0)}">${d.stakes_equiv!=null?f1(d.stakes_equiv)+' average stakes':'—'}</b>${d.stake_media!=null?' · average stake '+d.stake_media.toFixed(2)+'%':''}</div></div>
+      <div class="sub">${d.meses.length?d.meses[0].label+" → "+d.meses[d.meses.length-1].label:"—"} · ${d.meses.length} ${d.meses.length===1?"month":"months"}</div></div>
+    <div class="card kpi"><div class="lbl">Profit in stakes</div>
+      <div class="val ${cls(d.stakes_equiv||0)}">${d.stakes_equiv!=null?f1(d.stakes_equiv):'—'}</div>
+      <div class="sub">average stake ${d.stake_media!=null?d.stake_media.toFixed(2)+'%':'—'} · ${d.stakes_registadas} entries</div></div>
+    <div class="card kpi"><div class="lbl">ROI</div>
+      <div class="val ${cls(d.roi||0)}">${d.roi!=null?f1(d.roi)+'%':'—'}</div>
+      <div class="sub">return on ${d.stake_total!=null?f1(d.stake_total)+'%':'—'} staked</div></div>
     <div class="card kpi"><div class="lbl">Win rate</div>
       <div class="val gold">${d.wr}%</div>
       <div class="sub">✅ ${d.ganhos} · ❌ ${d.perdidos} · cashouts excluded</div></div>
