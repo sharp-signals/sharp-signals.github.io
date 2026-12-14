@@ -382,9 +382,9 @@ function vistaTips(d){
     <div class="card kpi"><div class="lbl">Profit in stakes</div>
       <div class="val ${cls(d.stakes_equiv||0)}">${d.stakes_equiv!=null?f1(d.stakes_equiv):'—'}</div>
       <div class="sub">average stake ${d.stake_media!=null?d.stake_media.toFixed(2)+'%':'—'} · ${d.stakes_registadas} entries</div></div>
-    <div class="card kpi"><div class="lbl">ROI</div>
-      <div class="val ${cls(d.roi||0)}">${d.roi!=null?f1(d.roi)+'%':'—'}</div>
-      <div class="sub">return on ${d.stake_total!=null?f1(d.stake_total)+'%':'—'} staked</div></div>
+    <div class="card kpi"><div class="lbl">Return on €10,000</div>
+      <div class="val ${cls(d.cresc_pct)}">${d.cresc_pct>=0?'+':''}€${Math.round(100*d.cresc_pct).toLocaleString('en-GB')}</div>
+      <div class="sub">final bankroll €${(10000+Math.round(100*d.cresc_pct)).toLocaleString('en-GB')} · proportional example</div></div>
     <div class="card kpi"><div class="lbl">Win rate</div>
       <div class="val gold">${d.wr}%</div>
       <div class="sub">✅ ${d.ganhos} · ❌ ${d.perdidos} · cashouts excluded</div></div>
