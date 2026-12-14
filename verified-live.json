@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T18:56:06Z",
-  "event_chain_head": "9756f7438191cc1da380d9c15b718e08558bea9d76383ecf2a570d3cbfa5f8e3",
+  "generated_at": "2026-12-14T19:14:02Z",
+  "event_chain_head": "6f03987bdc5cfd351283f09363159804ac4eb433b428fe91ba6ea289e5f8066b",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1233,
+    "events": 1234,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "9756f7438191cc1da380d9c15b718e08558bea9d76383ecf2a570d3cbfa5f8e3"
+    "head": "6f03987bdc5cfd351283f09363159804ac4eb433b428fe91ba6ea289e5f8066b"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 616,
-    "pending": 17,
-    "signals_settled": 189,
+    "pending": 16,
+    "signals_settled": 190,
     "official_entries_settled": 346,
-    "cancelled": 107
+    "cancelled": 108
   },
   "records": [
     {
@@ -194,11 +194,39 @@
     {
       "id": "ce1:1560103:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-14T18:25:29Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "a63b53f1a0ac60c6dbf2a85a691fef1ec87c2845a99f890f90cf4ea29fc63301",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-14T19:14:02Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 2,
+        "corners_final": 8,
+        "corners_after": 6,
+        "target": 2,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1560103:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.5,
+        "corners_at_alert": 2,
+        "league": "Czech Liga",
+        "match": "Teplice vs Sparta Praha",
+        "minimum_price": 1.8,
+        "minute": 26,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 3.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261213T221012312630Z:57885e47",
