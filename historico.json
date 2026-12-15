@@ -6530,5 +6530,29 @@
       "golos_apos_casa": 1,
       "golos_apos_fora": 0
     }
+  ],
+  "2026-12-15": [
+    {
+      "alerta_id": "ce1:1563782:mid",
+      "fixture_id": 1563782,
+      "timestamp": "2026-12-15T22:19:20.342144",
+      "jogo": "Colchester vs Port Vale",
+      "liga": "League Two",
+      "janela": "MID PRESSURE",
+      "tempo_alerta": 66,
+      "estrelas": 9.0,
+      "cantos_no_ref": 10,
+      "cantos_final": 10,
+      "cantos_apos_alerta": 0,
+      "meta_cantos": 3,
+      "resultado": "LOSS",
+      "resultado_tecnico": "LOSS",
+      "estado_entrada": "CONFIRMADA",
+      "resultado_mercado_potencial": "",
+      "condicao_preco": "",
+      "justificacao_void": "",
+      "golos_apos_casa": 0,
+      "golos_apos_fora": 1
+    }
   ]
 }
