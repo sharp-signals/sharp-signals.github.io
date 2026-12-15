@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T21:10:25Z",
-  "event_chain_head": "647c3d46302aacae3e895d85b32465d7101effef4f1ef0b37fd91e5a78794d7f",
+  "generated_at": "2026-12-15T22:19:25Z",
+  "event_chain_head": "c57ac19cfa8bd00d248e6ee564963c4d45406f791c36855603794145eaf7d06f",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1237,
+    "events": 1238,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "647c3d46302aacae3e895d85b32465d7101effef4f1ef0b37fd91e5a78794d7f"
+    "head": "c57ac19cfa8bd00d248e6ee564963c4d45406f791c36855603794145eaf7d06f"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,8 +153,8 @@
   },
   "summary": {
     "total": 618,
-    "pending": 17,
-    "signals_settled": 190,
+    "pending": 16,
+    "signals_settled": 191,
     "official_entries_settled": 347,
     "cancelled": 108
   },
@@ -162,11 +162,39 @@
     {
       "id": "ce1:1563782:mid",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-15T21:10:25Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "48d7161ca62a9d05ded9358664d8e72ea312bae0fc9070974dc72d35a78dc5cf",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-15T22:19:25Z",
+      "result": "LOSS",
+      "outcome": {
+        "corners_reference": 10,
+        "corners_final": 10,
+        "corners_after": 0,
+        "target": 3,
+        "technical_result": "LOSS",
+        "entry_status": "confirmada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1563782:mid",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 9.0,
+        "corners_at_alert": 10,
+        "league": "League Two",
+        "match": "Colchester vs Port Vale",
+        "minimum_price": 1.8,
+        "minute": 66,
+        "score_at_alert": "2-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 12.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "MID PRESSURE"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261214T214504402577Z:87ef0a36",
