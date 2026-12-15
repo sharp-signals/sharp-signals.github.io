@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-15T06:06:25",
+ "atualizado": "2026-12-15T17:09:45",
  "dia_trading": "2026-12-15",
  "geral": {
   "inicio": "2026-06-06",
@@ -4545,9 +4545,9 @@
   "publication_scope": "free_confirmed_only",
   "boletins": 54,
   "greens": 15,
-  "reds": 38,
-  "pendentes": 1,
-  "lucro": 16.38,
+  "reds": 39,
+  "pendentes": 0,
+  "lucro": 15.38,
   "ultimos": [
    {
     "ticket_id": "prelive:2026-12-14:1",
@@ -4557,7 +4557,7 @@
     "data": "2026-12-14",
     "tipo": "dupla",
     "odd": 3.84,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-14T06:15:58+00:00",
     "publication_confirmed": true,
@@ -4580,7 +4580,7 @@
       "hora": "20:45",
       "mercado": null,
       "odd": 2.01,
-      "resultado": null
+      "resultado": "perdido"
      }
     ]
    }
@@ -4593,7 +4593,7 @@
    "data": "2026-12-14",
    "tipo": "dupla",
    "odd": 3.84,
-   "resultado": null,
+   "resultado": "red",
    "u": 1.0,
    "published_at": "2026-12-14T06:15:58+00:00",
    "publication_confirmed": true,
@@ -4616,7 +4616,7 @@
      "hora": "20:45",
      "mercado": null,
      "odd": 2.01,
-     "resultado": null
+     "resultado": "perdido"
     }
    ]
   },
@@ -6634,7 +6634,7 @@
     "data": "2026-12-14",
     "tipo": "dupla",
     "odd": 3.84,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-14T06:15:58+00:00",
     "publication_confirmed": true,
@@ -6657,7 +6657,7 @@
       "hora": "20:45",
       "mercado": null,
       "odd": 2.01,
-      "resultado": null
+      "resultado": "perdido"
      }
     ]
    }
@@ -9882,7 +9882,7 @@
     "data": "2026-12-14",
     "tipo": "dupla",
     "odd": 3.84,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-14T06:15:58+00:00",
     "publication_confirmed": true,
@@ -9905,7 +9905,7 @@
       "hora": "20:45",
       "mercado": null,
       "odd": 2.01,
-      "resultado": null
+      "resultado": "perdido"
      }
     ],
     "accounting_confirmed": true,
@@ -9915,9 +9915,9 @@
   ],
   "boletins": 81,
   "greens": 21,
-  "reds": 59,
-  "pendentes": 1,
-  "lucro": 9.67,
+  "reds": 60,
+  "pendentes": 0,
+  "lucro": 8.67,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
