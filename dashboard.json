@@ -17,8 +17,8 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-15T21:40:59",
- "dia_trading": "2026-12-15",
+ "atualizado": "2026-12-16T06:06:27",
+ "dia_trading": "2026-12-16",
  "geral": {
   "inicio": "2026-06-06",
   "fim": "2026-12-15",
@@ -113,12 +113,12 @@
   "desde": "2026-06-21"
  },
  "diario": {
-  "inicio": "2026-12-15",
-  "fim": "2026-12-15",
-  "sinais": 2,
-  "sinais_financeiros": 2,
+  "inicio": "2026-12-16",
+  "fim": "2026-12-16",
+  "sinais": 0,
+  "sinais_financeiros": 0,
   "ganhos": 0,
-  "perdidos": 2,
+  "perdidos": 0,
   "push": 0,
   "pendentes": 0,
   "condicionais": 0,
@@ -127,27 +127,13 @@
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
   "wr": 0.0,
-  "lucro_u": -2.0,
-  "roi": -100.0,
-  "por_estrategia": {
-   "Sharp Pick": {
-    "n": 2,
-    "g": 0,
-    "p": 2,
-    "lucro": -2.0,
-    "condicionais": 0,
-    "condicionais_g": 0,
-    "condicionais_p": 0,
-    "condicionais_push": 0,
-    "condicionais_pendentes": 0,
-    "n_financeiros": 2,
-    "wr": 0.0
-   }
-  }
+  "lucro_u": 0.0,
+  "roi": 0.0,
+  "por_estrategia": {}
  },
  "semanal": {
   "inicio": "2026-12-14",
-  "fim": "2026-12-15",
+  "fim": "2026-12-16",
   "sinais": 3,
   "sinais_financeiros": 3,
   "ganhos": 1,
@@ -193,7 +179,7 @@
  },
  "mensal": {
   "inicio": "2026-12-01",
-  "fim": "2026-12-15",
+  "fim": "2026-12-16",
   "sinais": 41,
   "sinais_financeiros": 41,
   "ganhos": 15,
@@ -2507,12 +2493,12 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-15",
-    "fim": "2026-12-15",
-    "sinais": 2,
-    "sinais_financeiros": 2,
+    "inicio": "2026-12-16",
+    "fim": "2026-12-16",
+    "sinais": 0,
+    "sinais_financeiros": 0,
     "ganhos": 0,
-    "perdidos": 2,
+    "perdidos": 0,
     "push": 0,
     "pendentes": 0,
     "condicionais": 0,
@@ -2521,27 +2507,13 @@
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
     "wr": 0.0,
-    "lucro_u": -2.0,
-    "roi": -100.0,
-    "por_estrategia": {
-     "Sharp Pick": {
-      "n": 2,
-      "g": 0,
-      "p": 2,
-      "lucro": -2.0,
-      "condicionais": 0,
-      "condicionais_g": 0,
-      "condicionais_p": 0,
-      "condicionais_push": 0,
-      "condicionais_pendentes": 0,
-      "n_financeiros": 2,
-      "wr": 0.0
-     }
-    }
+    "lucro_u": 0.0,
+    "roi": 0.0,
+    "por_estrategia": {}
    },
    "semanal": {
     "inicio": "2026-12-14",
-    "fim": "2026-12-15",
+    "fim": "2026-12-16",
     "sinais": 3,
     "sinais_financeiros": 3,
     "ganhos": 1,
@@ -2587,7 +2559,7 @@
    },
    "mensal": {
     "inicio": "2026-12-01",
-    "fim": "2026-12-15",
+    "fim": "2026-12-16",
     "sinais": 41,
     "sinais_financeiros": 41,
     "ganhos": 15,
@@ -3358,8 +3330,8 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-15",
-    "fim": "2026-12-15",
+    "inicio": "2026-12-16",
+    "fim": "2026-12-16",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3378,7 +3350,7 @@
    },
    "semanal": {
     "inicio": "2026-12-14",
-    "fim": "2026-12-15",
+    "fim": "2026-12-16",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3397,7 +3369,7 @@
    },
    "mensal": {
     "inicio": "2026-12-01",
-    "fim": "2026-12-15",
+    "fim": "2026-12-16",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3493,8 +3465,8 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-15",
-    "fim": "2026-12-15",
+    "inicio": "2026-12-16",
+    "fim": "2026-12-16",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3513,7 +3485,7 @@
    },
    "semanal": {
     "inicio": "2026-12-14",
-    "fim": "2026-12-15",
+    "fim": "2026-12-16",
     "sinais": 1,
     "sinais_financeiros": 1,
     "ganhos": 1,
@@ -3546,7 +3518,7 @@
    },
    "mensal": {
     "inicio": "2026-12-01",
-    "fim": "2026-12-15",
+    "fim": "2026-12-16",
     "sinais": 14,
     "sinais_financeiros": 14,
     "ganhos": 6,
@@ -4070,12 +4042,12 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-15",
-    "fim": "2026-12-15",
-    "sinais": 2,
-    "sinais_financeiros": 2,
+    "inicio": "2026-12-16",
+    "fim": "2026-12-16",
+    "sinais": 0,
+    "sinais_financeiros": 0,
     "ganhos": 0,
-    "perdidos": 2,
+    "perdidos": 0,
     "push": 0,
     "pendentes": 0,
     "condicionais": 0,
@@ -4084,27 +4056,13 @@
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
     "wr": 0.0,
-    "lucro_u": -2.0,
-    "roi": -100.0,
-    "por_estrategia": {
-     "Sharp Pick": {
-      "n": 2,
-      "g": 0,
-      "p": 2,
-      "lucro": -2.0,
-      "condicionais": 0,
-      "condicionais_g": 0,
-      "condicionais_p": 0,
-      "condicionais_push": 0,
-      "condicionais_pendentes": 0,
-      "n_financeiros": 2,
-      "wr": 0.0
-     }
-    }
+    "lucro_u": 0.0,
+    "roi": 0.0,
+    "por_estrategia": {}
    },
    "semanal": {
     "inicio": "2026-12-14",
-    "fim": "2026-12-15",
+    "fim": "2026-12-16",
     "sinais": 2,
     "sinais_financeiros": 2,
     "ganhos": 0,
@@ -4137,7 +4095,7 @@
    },
    "mensal": {
     "inicio": "2026-12-01",
-    "fim": "2026-12-15",
+    "fim": "2026-12-16",
     "sinais": 27,
     "sinais_financeiros": 27,
     "ganhos": 9,
