@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T20:37:40Z",
-  "event_chain_head": "5f1118cccc5b5d17959edf9f77c9c3e0fcc412298aea79422791f6676dc26fbb",
+  "generated_at": "2026-12-16T20:44:37Z",
+  "event_chain_head": "c1577ea4b9fc23457a53afa6b38198e2e80e19df1ad6fd398cea39c710b846f9",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1239,
+    "events": 1240,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "5f1118cccc5b5d17959edf9f77c9c3e0fcc412298aea79422791f6676dc26fbb"
+    "head": "c1577ea4b9fc23457a53afa6b38198e2e80e19df1ad6fd398cea39c710b846f9"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 619,
-    "pending": 17,
+    "pending": 16,
     "signals_settled": 191,
-    "official_entries_settled": 347,
+    "official_entries_settled": 348,
     "cancelled": 108
   },
   "records": [
     {
       "id": "tip_proposal:20261216T203740280956Z:d36c2beb",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-16T20:37:40Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "65f900f43b27b604e68f71ce79acebd664a6868b42d7d0d971ae98db5a05ff41",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-16T20:44:36Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.84,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.63,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261216T203740280956Z:d36c2beb",
+        "market": "⛳ Over 5.5 corners · FT",
+        "match": "Hoekse x AZ Alkmaar",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1563782:mid",
