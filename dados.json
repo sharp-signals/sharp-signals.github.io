@@ -8,10 +8,10 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1382,
+  "apostas": 1383,
   "ganhos": 772,
-  "perdidos": 610,
-  "wr": 55.9,
+  "perdidos": 611,
+  "wr": 55.8,
   "meses": [
    {
     "mes": "2025-08",
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 8.38,
-    "apostas": 51,
-    "wr": 60.8
+    "cresc_pct": 7.63,
+    "apostas": 52,
+    "wr": 59.6
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 760,
-    "wr": 59.1,
-    "roi": 52.78,
+    "n": 761,
+    "wr": 59.0,
+    "roi": 52.03,
     "pl_eur": 1369.94
    },
    {
@@ -151,7 +151,6 @@
   ],
   "forma": [
    "ganho",
-   "ganho",
    "perdido",
    "cashout",
    "ganho",
@@ -164,7 +163,8 @@
    "perdido",
    "ganho",
    "ganho",
-   "ganho"
+   "ganho",
+   "perdido"
   ],
   "historico": [
    {
@@ -189,13 +189,13 @@
     "jogo": "Queen's Park x Raith",
     "mercado": "⛳ Over 3.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 2.03,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261218T210821697891Z:18f31e96",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
