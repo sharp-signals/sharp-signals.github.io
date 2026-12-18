@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-18T20:59:45",
+ "atualizado": "2026-12-18T22:10:08",
  "dia_trading": "2026-12-18",
  "geral": {
   "inicio": "2026-06-06",
@@ -4732,7 +4732,7 @@
    "ticket_id": "prelive:2026-12-18:1",
    "ticket_slot": 1,
    "fire": true,
-   "resultado": null
+   "resultado": "perdido"
   },
   {
    "hora": "19:45",
@@ -4744,7 +4744,7 @@
    "ticket_id": "prelive:2026-12-18:1",
    "ticket_slot": 1,
    "fire": true,
-   "resultado": null
+   "resultado": "perdido"
   }
  ],
  "por_estrategia": {
@@ -4794,9 +4794,9 @@
   "publication_scope": "free_confirmed_only",
   "boletins": 55,
   "greens": 15,
-  "reds": 39,
-  "pendentes": 1,
-  "lucro": 15.38,
+  "reds": 40,
+  "pendentes": 0,
+  "lucro": 14.38,
   "ultimos": [
    {
     "ticket_id": "prelive:2026-12-18:1",
@@ -4806,7 +4806,7 @@
     "data": "2026-12-18",
     "tipo": "dupla",
     "odd": 3.65,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-18T06:16:02+00:00",
     "publication_confirmed": true,
@@ -4819,7 +4819,7 @@
       "hora": "19:00",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      },
      {
       "fixture_id": 1558707,
@@ -4829,7 +4829,7 @@
       "hora": "19:45",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      }
     ]
    }
@@ -4842,7 +4842,7 @@
    "data": "2026-12-18",
    "tipo": "dupla",
    "odd": 3.65,
-   "resultado": null,
+   "resultado": "red",
    "u": 1.0,
    "published_at": "2026-12-18T06:16:02+00:00",
    "publication_confirmed": true,
@@ -4855,7 +4855,7 @@
      "hora": "19:00",
      "mercado": null,
      "odd": 1.91,
-     "resultado": null
+     "resultado": "perdido"
     },
     {
      "fixture_id": 1558707,
@@ -4865,7 +4865,7 @@
      "hora": "19:45",
      "mercado": null,
      "odd": 1.91,
-     "resultado": null
+     "resultado": "perdido"
     }
    ]
   },
@@ -6918,7 +6918,7 @@
     "data": "2026-12-18",
     "tipo": "dupla",
     "odd": 3.65,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-18T06:16:02+00:00",
     "publication_confirmed": true,
@@ -6931,7 +6931,7 @@
       "hora": "19:00",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      },
      {
       "fixture_id": 1558707,
@@ -6941,7 +6941,7 @@
       "hora": "19:45",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      }
     ]
    }
@@ -10204,7 +10204,7 @@
     "data": "2026-12-18",
     "tipo": "dupla",
     "odd": 3.65,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-18T06:16:02+00:00",
     "publication_confirmed": true,
@@ -10217,7 +10217,7 @@
       "hora": "19:00",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      },
      {
       "fixture_id": 1558707,
@@ -10227,7 +10227,7 @@
       "hora": "19:45",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      }
     ],
     "accounting_confirmed": true,
@@ -10254,9 +10254,9 @@
   ],
   "boletins": 83,
   "greens": 21,
-  "reds": 61,
-  "pendentes": 1,
-  "lucro": 7.67,
+  "reds": 62,
+  "pendentes": 0,
+  "lucro": 6.67,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
