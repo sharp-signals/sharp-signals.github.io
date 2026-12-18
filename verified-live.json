@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T16:34:51Z",
-  "event_chain_head": "32107490deff7018213c9ee558a222964483e52607c7e1620dc888aa569a49dc",
+  "generated_at": "2026-12-18T17:01:12Z",
+  "event_chain_head": "aec7f32b1f31c5169f063992dd3319bd74c4fc19d33954248d5c4a3484c955db",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1245,
+    "events": 1246,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "32107490deff7018213c9ee558a222964483e52607c7e1620dc888aa569a49dc"
+    "head": "aec7f32b1f31c5169f063992dd3319bd74c4fc19d33954248d5c4a3484c955db"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 622,
-    "pending": 17,
+    "pending": 16,
     "signals_settled": 193,
-    "official_entries_settled": 348,
+    "official_entries_settled": 349,
     "cancelled": 108
   },
   "records": [
     {
       "id": "tip_proposal:20261218T163450905074Z:4b77ea2f",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-18T16:34:51Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "d0f9fda5a40e399ba2d0d9da91f5c752d046784f9cdbf4514d48cea4d4b08e93",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-18T17:01:11Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.83,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.623,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261218T163450905074Z:4b77ea2f",
+        "market": "⛳ Over 5 corners · FT",
+        "match": "Sittra Club x Bahrein SC",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1555577:mid",
