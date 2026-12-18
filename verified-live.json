@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:25:29Z",
-  "event_chain_head": "ce80ffce738e5d78b179c0f80bb43641ce158bbee0f094905c33dd657364f709",
+  "generated_at": "2026-12-18T21:33:54Z",
+  "event_chain_head": "2398664a816c4f41c1e5875dbd82dc13819e564a9b247d7e8933af3e1800518f",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1250,
+    "events": 1251,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "ce80ffce738e5d78b179c0f80bb43641ce158bbee0f094905c33dd657364f709"
+    "head": "2398664a816c4f41c1e5875dbd82dc13819e564a9b247d7e8933af3e1800518f"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 625,
-    "pending": 18,
+    "pending": 17,
     "signals_settled": 193,
-    "official_entries_settled": 350,
+    "official_entries_settled": 351,
     "cancelled": 108
   },
   "records": [
     {
       "id": "tip_proposal:20261218T211222310261Z:dc7f7fec",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-18T21:12:22Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "78ddf3ce75fb40bfa9b5aead80bc4274e6633455c00ceb3a8b24cb92514254c5",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-18T21:33:54Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.83,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261218T211222310261Z:dc7f7fec",
+        "market": "⛳ Over 4 corners · FT",
+        "match": "Queen's Park x Raith",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261218T210821697891Z:18f31e96",
