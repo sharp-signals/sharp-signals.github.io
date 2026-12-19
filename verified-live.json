@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:41:14Z",
-  "event_chain_head": "f6f91bd6ab2f6548c7a73f042dd6726a896343ead3f1514b0fd7e0fe38f5810c",
+  "generated_at": "2026-12-19T18:46:24Z",
+  "event_chain_head": "2f2455fe59b56a14e1fb86d54e79da69e8fb71b56dd8857ea8be29633aaf03e0",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1281,
+    "events": 1282,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "f6f91bd6ab2f6548c7a73f042dd6726a896343ead3f1514b0fd7e0fe38f5810c"
+    "head": "2f2455fe59b56a14e1fb86d54e79da69e8fb71b56dd8857ea8be29633aaf03e0"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 640,
-    "pending": 19,
+    "pending": 18,
     "signals_settled": 193,
-    "official_entries_settled": 358,
+    "official_entries_settled": 359,
     "cancelled": 112
   },
   "records": [
@@ -194,11 +194,34 @@
     {
       "id": "tip_proposal:20261219T182307010812Z:86fd0ff6",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-19T18:23:07Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "fe1ab833249a8875574dffd28dceba63ce292d1d317c9169cdded9b81110be80",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-19T18:46:24Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261219T182307010812Z:86fd0ff6",
+        "market": "⛳ Over 8.5 corners · FT",
+        "match": "Auxerre x Union Cosnoise",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261219T173344293561Z:9c45a752",
