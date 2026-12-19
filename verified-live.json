@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:37:44Z",
-  "event_chain_head": "59612ff2691122185c25d05d14a3e6768679ce3e1c38f17da468a4cd6c375314",
+  "generated_at": "2026-12-19T13:49:20Z",
+  "event_chain_head": "d22f4b5130711c35620088fa80649926898249c058f099f83984e65d5b5e51b1",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1256,
+    "events": 1257,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "59612ff2691122185c25d05d14a3e6768679ce3e1c38f17da468a4cd6c375314"
+    "head": "d22f4b5130711c35620088fa80649926898249c058f099f83984e65d5b5e51b1"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 628,
-    "pending": 18,
+    "pending": 17,
     "signals_settled": 193,
-    "official_entries_settled": 351,
+    "official_entries_settled": 352,
     "cancelled": 110
   },
   "records": [
     {
       "id": "tip_proposal:20261219T133743945229Z:6d8613a7",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-19T13:37:44Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "8443733aacfb6b061b7a589f5cda86881fc2627b1b338a8051781928c47e0f49",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-19T13:49:19Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.91,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.682,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261219T133743945229Z:6d8613a7",
+        "market": "⛳ Over 4 corners · 1st half",
+        "match": "Nuremberg F x Bremen F",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261219T132254584825Z:d21c9ac8",
