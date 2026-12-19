@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-19T06:10:23",
+ "atualizado": "2026-12-19T06:21:20",
  "dia_trading": "2026-12-19",
  "geral": {
   "inicio": "2026-06-06",
@@ -4639,7 +4639,32 @@
    "dias_verde_pct": 40.0
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "15:00",
+   "liga": "Pro League",
+   "jogo": "Beveren vs Mechelen",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.86,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-19:2",
+   "ticket_slot": 2,
+   "fire": true,
+   "resultado": null
+  },
+  {
+   "hora": "17:15",
+   "liga": "Pro League",
+   "jogo": "Cercle Brugge vs Zulte",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.95,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-19:2",
+   "ticket_slot": 2,
+   "fire": true,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4685,80 +4710,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 55,
+  "boletins": 56,
   "greens": 15,
   "reds": 40,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 14.38,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-12-18:1",
-    "ticket_slot": 1,
+    "ticket_id": "prelive:2026-12-19:2",
+    "ticket_slot": 2,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-12-18",
+    "data": "2026-12-19",
     "tipo": "dupla",
-    "odd": 3.65,
-    "resultado": "red",
+    "odd": 3.63,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-12-18T06:16:02+00:00",
+    "published_at": "2026-12-19T06:15:52+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1559231,
-      "casa": "Patro Eisden",
-      "fora": "Virton",
+      "fixture_id": 1558708,
+      "casa": "Beveren",
+      "fora": "Mechelen",
       "liga": null,
-      "hora": "19:00",
+      "hora": "15:00",
       "mercado": null,
-      "odd": 1.91,
-      "resultado": "perdido"
+      "odd": 1.86,
+      "resultado": null
      },
      {
-      "fixture_id": 1558707,
-      "casa": "Antwerp",
-      "fora": "Oud-Heverlee",
+      "fixture_id": 1558709,
+      "casa": "Cercle Brugge",
+      "fora": "Zulte",
       "liga": null,
-      "hora": "19:45",
+      "hora": "17:15",
       "mercado": null,
-      "odd": 1.91,
-      "resultado": "perdido"
+      "odd": 1.95,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-12-18:1",
-   "ticket_slot": 1,
+   "ticket_id": "prelive:2026-12-19:2",
+   "ticket_slot": 2,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-12-18",
+   "data": "2026-12-19",
    "tipo": "dupla",
-   "odd": 3.65,
-   "resultado": "red",
+   "odd": 3.63,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-12-18T06:16:02+00:00",
+   "published_at": "2026-12-19T06:15:52+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1559231,
-     "casa": "Patro Eisden",
-     "fora": "Virton",
+     "fixture_id": 1558708,
+     "casa": "Beveren",
+     "fora": "Mechelen",
      "liga": null,
-     "hora": "19:00",
+     "hora": "15:00",
      "mercado": null,
-     "odd": 1.91,
-     "resultado": "perdido"
+     "odd": 1.86,
+     "resultado": null
     },
     {
-     "fixture_id": 1558707,
-     "casa": "Antwerp",
-     "fora": "Oud-Heverlee",
+     "fixture_id": 1558709,
+     "casa": "Cercle Brugge",
+     "fora": "Zulte",
      "liga": null,
-     "hora": "19:45",
+     "hora": "17:15",
      "mercado": null,
-     "odd": 1.91,
-     "resultado": "perdido"
+     "odd": 1.95,
+     "resultado": null
     }
    ]
   },
@@ -6835,6 +6860,41 @@
       "mercado": null,
       "odd": 1.91,
       "resultado": "perdido"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-19:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-19",
+    "tipo": "dupla",
+    "odd": 3.63,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-19T06:15:52+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1558708,
+      "casa": "Beveren",
+      "fora": "Mechelen",
+      "liga": null,
+      "hora": "15:00",
+      "mercado": null,
+      "odd": 1.86,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1558709,
+      "casa": "Cercle Brugge",
+      "fora": "Zulte",
+      "liga": null,
+      "hora": "17:15",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
      }
     ]
    }
@@ -10143,12 +10203,67 @@
     "leg_count": 2,
     "legs_disclosed": false,
     "pernas": []
+   },
+   {
+    "ticket_id": "prelive:2026-12-19:1",
+    "ticket_slot": 1,
+    "data": "2026-12-19",
+    "tipo": "dupla",
+    "odd": 3.65,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-19T06:15:48+00:00",
+    "publication_confirmed": true,
+    "accounting_confirmed": true,
+    "publication_channel": "goal",
+    "free_publication_confirmed": false,
+    "leg_count": 2,
+    "legs_disclosed": false,
+    "pernas": []
+   },
+   {
+    "ticket_id": "prelive:2026-12-19:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-19",
+    "tipo": "dupla",
+    "odd": 3.63,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-19T06:15:52+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1558708,
+      "casa": "Beveren",
+      "fora": "Mechelen",
+      "liga": null,
+      "hora": "15:00",
+      "mercado": null,
+      "odd": 1.86,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1558709,
+      "casa": "Cercle Brugge",
+      "fora": "Zulte",
+      "liga": null,
+      "hora": "17:15",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 83,
+  "boletins": 85,
   "greens": 21,
   "reds": 62,
-  "pendentes": 0,
+  "pendentes": 2,
   "lucro": 6.67,
   "excluidos_sem_recibo_valido": 0
  },
