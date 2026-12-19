@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:40:28Z",
-  "event_chain_head": "5da4a4f05e2f827c5be82c83e9ba1f5917786f3c8b01bf7343da51e51d689c1c",
+  "generated_at": "2026-12-19T18:41:14Z",
+  "event_chain_head": "f6f91bd6ab2f6548c7a73f042dd6726a896343ead3f1514b0fd7e0fe38f5810c",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1280,
+    "events": 1281,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "5da4a4f05e2f827c5be82c83e9ba1f5917786f3c8b01bf7343da51e51d689c1c"
+    "head": "f6f91bd6ab2f6548c7a73f042dd6726a896343ead3f1514b0fd7e0fe38f5810c"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 640,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 193,
     "official_entries_settled": 358,
-    "cancelled": 111
+    "cancelled": 112
   },
   "records": [
     {
       "id": "tip_proposal:20261219T184028310037Z:604d08fd",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-19T18:40:28Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "86b955d709759e8140b09508805d806d093dc0be596621a44aa8362ebb11b287",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-19T18:41:13Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261219T184028310037Z:604d08fd",
+        "market": "⛳ Over 11 corners · FT",
+        "match": "La Louviere F x Anderlecht F",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261219T182307010812Z:86fd0ff6",
