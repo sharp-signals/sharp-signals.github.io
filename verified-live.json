@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T12:55:55Z",
-  "event_chain_head": "d5bccbcb9b6f4f63fd4a8fc8fe3b6ce6e17cd3c19e2dc120ff8add174a9ccb8a",
+  "generated_at": "2026-12-19T12:57:21Z",
+  "event_chain_head": "292aa54bff39479c113065e0300d3d57436c2683104574c46046f769a5632809",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1252,
+    "events": 1253,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "d5bccbcb9b6f4f63fd4a8fc8fe3b6ce6e17cd3c19e2dc120ff8add174a9ccb8a"
+    "head": "292aa54bff39479c113065e0300d3d57436c2683104574c46046f769a5632809"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 626,
-    "pending": 18,
+    "pending": 17,
     "signals_settled": 193,
     "official_entries_settled": 351,
-    "cancelled": 108
+    "cancelled": 109
   },
   "records": [
     {
       "id": "tip_proposal:20261219T125555367699Z:aec46df5",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-19T12:55:55Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "124bc5a8fe95e740455c9c1ca8c2d9b339c2bf8b761e463f592e3f4d8e27e6cc",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-19T12:57:21Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261219T125555367699Z:aec46df5",
+        "market": "⛳ Over 7.5 corners · FT",
+        "match": "Chiangrai x Salai Utd.",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261218T211222310261Z:dc7f7fec",
