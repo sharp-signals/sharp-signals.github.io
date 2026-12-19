@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:17:41Z",
-  "event_chain_head": "e7119df3c716b4267dd16b0e76cb21d0be91b2dfc698aa90907471a8da187b3e",
+  "generated_at": "2026-12-19T17:18:35Z",
+  "event_chain_head": "b2266ef147bb5108f24273c06c552599f859c6adf8861fb987fddb8d5f66ae0f",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1272,
+    "events": 1273,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "e7119df3c716b4267dd16b0e76cb21d0be91b2dfc698aa90907471a8da187b3e"
+    "head": "b2266ef147bb5108f24273c06c552599f859c6adf8861fb987fddb8d5f66ae0f"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 637,
-    "pending": 21,
+    "pending": 20,
     "signals_settled": 193,
-    "official_entries_settled": 355,
+    "official_entries_settled": 356,
     "cancelled": 111
   },
   "records": [
@@ -515,11 +515,34 @@
     {
       "id": "tip_proposal:20261218T195201565038Z:2c0f9f79",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-18T19:52:01Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "73d0e3ff4772b606c825a5dd88adaec04e4c60ecec2b0b33db829a9cf2babd31",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-19T17:18:35Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.112,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261218T195201565038Z:2c0f9f79",
+        "market": "⛳ Over 3.5 corners · 1st half",
+        "match": "Colwyn Bay x TNS",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261218T163450905074Z:4b77ea2f",
