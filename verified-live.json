@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T16:42:36Z",
-  "event_chain_head": "26b6dfb4ecd2d6ac08166685133193ee62d8fbea3ff6336b498dda7024ff0ec0",
+  "generated_at": "2026-12-19T16:46:05Z",
+  "event_chain_head": "bc7b874e4f89b110b31c948aa6862179cb9edeb1b92cc009cd5f69579d193afe",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1268,
+    "events": 1269,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "26b6dfb4ecd2d6ac08166685133193ee62d8fbea3ff6336b498dda7024ff0ec0"
+    "head": "bc7b874e4f89b110b31c948aa6862179cb9edeb1b92cc009cd5f69579d193afe"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 635,
-    "pending": 21,
+    "pending": 20,
     "signals_settled": 193,
-    "official_entries_settled": 354,
+    "official_entries_settled": 355,
     "cancelled": 110
   },
   "records": [
     {
       "id": "tip_proposal:20261219T163459848393Z:c3aa625d",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-19T16:35:00Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "d00c907234c9246d0cb74efe429d115ed27173ac67288315bf69cff3c98d9388",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-19T16:46:05Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261219T163459848393Z:c3aa625d",
+        "market": "⛳ Over 8.5 corners · FT",
+        "match": "Stenhousemir x Inverness",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261219T163311987121Z:804a6bda",
