@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:19:25Z",
-  "event_chain_head": "1c49c6531d731c92f0d8686fa75f388d0475943bd4a5b1bfaa608a47c0d2c5b0",
+  "generated_at": "2026-12-19T17:20:16Z",
+  "event_chain_head": "b049cc61485101f7492d6085fdac6f4299679488e0bec7ca2dd7e15145275f69",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1274,
+    "events": 1275,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "1c49c6531d731c92f0d8686fa75f388d0475943bd4a5b1bfaa608a47c0d2c5b0"
+    "head": "b049cc61485101f7492d6085fdac6f4299679488e0bec7ca2dd7e15145275f69"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 637,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 193,
-    "official_entries_settled": 355,
+    "official_entries_settled": 356,
     "cancelled": 111
   },
   "records": [
@@ -1112,11 +1112,34 @@
     {
       "id": "tip_proposal:20261213T142525118979Z:e64a928a",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-13T14:25:25Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "cc6efdac5f101dbe612f193f1a07244ae4b9ae45349f79dd2b6e7d16e12f6768",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-19T17:20:16Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.608,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261213T142525118979Z:e64a928a",
+        "market": "⛳ Over 7.5 corners · FT",
+        "match": "Union Berlin F x Mainz F",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261213T133626848097Z:e25e81fc",
