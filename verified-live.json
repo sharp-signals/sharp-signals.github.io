@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T16:35:00Z",
-  "event_chain_head": "73d9d8fad29e93a7881b8bef92bbac9e9c271335269e800a4d84b52beccd471d",
+  "generated_at": "2026-12-19T16:37:56Z",
+  "event_chain_head": "ae25facf50554f997a572fa48fc76b1971217d54f90afab2e8a2a526fa7b38ae",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1264,
+    "events": 1265,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "73d9d8fad29e93a7881b8bef92bbac9e9c271335269e800a4d84b52beccd471d"
+    "head": "ae25facf50554f997a572fa48fc76b1971217d54f90afab2e8a2a526fa7b38ae"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 635,
-    "pending": 24,
+    "pending": 23,
     "signals_settled": 193,
-    "official_entries_settled": 352,
+    "official_entries_settled": 353,
     "cancelled": 110
   },
   "records": [
@@ -216,11 +216,34 @@
     {
       "id": "tip_proposal:20261219T135017935126Z:97f34cba",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-19T13:50:18Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "3aec2c4e58d6d81cb6e7b30ca17ecb5035a22d6d9671554cc530a41f9e483e7a",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-19T16:37:56Z",
+      "result": "VOID",
+      "outcome": {
+        "odds": 1.83,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.0,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261219T135017935126Z:97f34cba",
+        "market": "⛳ Over 2 corners · 1st half",
+        "match": "Marumo Gallants x Kaizer Chiefs",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261219T133743945229Z:6d8613a7",
