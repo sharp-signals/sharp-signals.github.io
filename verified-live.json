@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T16:38:15Z",
-  "event_chain_head": "8e7925dd5adb3617d4ae9982c7d771ace8e4499f20705eed050fd4dd9819475a",
+  "generated_at": "2026-12-19T16:42:13Z",
+  "event_chain_head": "f1764218cc06501bc0c38622d6882a66c70c70003895652d49e7090bdf32341c",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1266,
+    "events": 1267,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "8e7925dd5adb3617d4ae9982c7d771ace8e4499f20705eed050fd4dd9819475a"
+    "head": "f1764218cc06501bc0c38622d6882a66c70c70003895652d49e7090bdf32341c"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 635,
-    "pending": 22,
+    "pending": 21,
     "signals_settled": 193,
-    "official_entries_settled": 354,
+    "official_entries_settled": 355,
     "cancelled": 110
   },
   "records": [
@@ -171,11 +171,34 @@
     {
       "id": "tip_proposal:20261219T163311987121Z:804a6bda",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-19T16:33:12Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "ce1f99f0a4eba1e02e621dcb230ceae9fc7aed8de45033a3f4bf7df7cf8aeed3",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-19T16:42:13Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.112,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261219T163311987121Z:804a6bda",
+        "market": "⛳ Over 6.5 corners · FT",
+        "match": "Leeds x Fulham",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1563342:ht",
