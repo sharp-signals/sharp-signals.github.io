@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1387,
+  "apostas": 1388,
   "ganhos": 774,
-  "perdidos": 613,
+  "perdidos": 614,
   "wr": 55.8,
   "meses": [
    {
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 8.06,
-    "apostas": 56,
-    "wr": 58.9
+    "cresc_pct": 7.95,
+    "apostas": 57,
+    "wr": 57.9
    }
   ],
   "por_mercado": [
@@ -115,9 +115,9 @@
    },
    {
     "mercado": "Cashout",
-    "n": 197,
-    "wr": 38.6,
-    "roi": -7.59,
+    "n": 198,
+    "wr": 38.4,
+    "roi": -7.7,
     "pl_eur": -74.77
    },
    {
@@ -151,7 +151,6 @@
   ],
   "forma": [
    "cashout",
-   "cashout",
    "ganho",
    "perdido",
    "ganho",
@@ -164,7 +163,8 @@
    "perdido",
    "ganho",
    "cashout",
-   "ganho"
+   "ganho",
+   "cashout"
   ],
   "historico": [
    {
@@ -350,16 +350,17 @@
     "mes": "2026-12",
     "jogo": "Colwyn Bay x TNS",
     "mercado": "⛳ Over 3.5 corners · 1st half",
-    "categoria": "Over Cantos HT",
+    "categoria": "Cashout",
     "odd": null,
-    "pl_pct": null,
+    "pl_pct": -0.112,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "cashout",
     "verified_id": "tip_proposal:20261218T195201565038Z:2c0f9f79",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "referencia_cashout_menos_15_pct",
     "odd_minima_recomendada": 1.8,
-    "confianca": 7
+    "confianca": 7,
+    "cashout_perda_referencia_pct_stake": 15.0
    },
    {
     "data": "2026-12-18",
