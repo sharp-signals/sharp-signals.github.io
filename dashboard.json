@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-19T16:54:31",
+ "atualizado": "2026-12-19T17:54:39",
  "dia_trading": "2026-12-19",
  "geral": {
   "inicio": "2026-06-06",
@@ -4722,7 +4722,7 @@
    "ticket_id": "prelive:2026-12-19:2",
    "ticket_slot": 2,
    "fire": true,
-   "resultado": null
+   "resultado": "perdido"
   },
   {
    "hora": "17:15",
@@ -4784,9 +4784,9 @@
   "publication_scope": "free_confirmed_only",
   "boletins": 56,
   "greens": 15,
-  "reds": 40,
-  "pendentes": 1,
-  "lucro": 14.38,
+  "reds": 41,
+  "pendentes": 0,
+  "lucro": 13.38,
   "ultimos": [
    {
     "ticket_id": "prelive:2026-12-19:2",
@@ -4796,7 +4796,7 @@
     "data": "2026-12-19",
     "tipo": "dupla",
     "odd": 3.63,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-19T06:15:52+00:00",
     "publication_confirmed": true,
@@ -4809,7 +4809,7 @@
       "hora": "15:00",
       "mercado": null,
       "odd": 1.86,
-      "resultado": null
+      "resultado": "perdido"
      },
      {
       "fixture_id": 1558709,
@@ -4832,7 +4832,7 @@
    "data": "2026-12-19",
    "tipo": "dupla",
    "odd": 3.63,
-   "resultado": null,
+   "resultado": "red",
    "u": 1.0,
    "published_at": "2026-12-19T06:15:52+00:00",
    "publication_confirmed": true,
@@ -4845,7 +4845,7 @@
      "hora": "15:00",
      "mercado": null,
      "odd": 1.86,
-     "resultado": null
+     "resultado": "perdido"
     },
     {
      "fixture_id": 1558709,
@@ -6943,7 +6943,7 @@
     "data": "2026-12-19",
     "tipo": "dupla",
     "odd": 3.63,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-19T06:15:52+00:00",
     "publication_confirmed": true,
@@ -6956,7 +6956,7 @@
       "hora": "15:00",
       "mercado": null,
       "odd": 1.86,
-      "resultado": null
+      "resultado": "perdido"
      },
      {
       "fixture_id": 1558709,
@@ -10303,7 +10303,7 @@
     "data": "2026-12-19",
     "tipo": "dupla",
     "odd": 3.65,
-    "resultado": null,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-12-19T06:15:48+00:00",
     "publication_confirmed": true,
@@ -10311,8 +10311,29 @@
     "publication_channel": "goal",
     "free_publication_confirmed": false,
     "leg_count": 2,
-    "legs_disclosed": false,
-    "pernas": []
+    "legs_disclosed": true,
+    "pernas": [
+     {
+      "fixture_id": 1560306,
+      "casa": "Nyiregyhaza",
+      "fora": "Vasas Budapest",
+      "liga": null,
+      "hora": "12:30",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": "ganho"
+     },
+     {
+      "fixture_id": 1556738,
+      "casa": "Hibs",
+      "fora": "Johnstone",
+      "liga": null,
+      "hora": "15:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": "ganho"
+     }
+    ]
    },
    {
     "ticket_id": "prelive:2026-12-19:2",
@@ -10322,7 +10343,7 @@
     "data": "2026-12-19",
     "tipo": "dupla",
     "odd": 3.63,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-19T06:15:52+00:00",
     "publication_confirmed": true,
@@ -10335,7 +10356,7 @@
       "hora": "15:00",
       "mercado": null,
       "odd": 1.86,
-      "resultado": null
+      "resultado": "perdido"
      },
      {
       "fixture_id": 1558709,
@@ -10354,10 +10375,10 @@
    }
   ],
   "boletins": 85,
-  "greens": 21,
-  "reds": 62,
-  "pendentes": 2,
-  "lucro": 6.67,
+  "greens": 22,
+  "reds": 63,
+  "pendentes": 0,
+  "lucro": 8.32,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
