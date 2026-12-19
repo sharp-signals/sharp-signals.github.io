@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:09:33Z",
-  "event_chain_head": "5341d15a46876ac0c1c92c0105d9d77fa19287bd108323bf64b461a9078499f6",
+  "generated_at": "2026-12-19T17:17:37Z",
+  "event_chain_head": "7b66103b2fe5c1f491cbb78539034f83734b65dbd9b2b7195d7bce351aba9a8c",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1270,
+    "events": 1271,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "5341d15a46876ac0c1c92c0105d9d77fa19287bd108323bf64b461a9078499f6"
+    "head": "7b66103b2fe5c1f491cbb78539034f83734b65dbd9b2b7195d7bce351aba9a8c"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 636,
-    "pending": 21,
+    "pending": 20,
     "signals_settled": 193,
     "official_entries_settled": 355,
-    "cancelled": 110
+    "cancelled": 111
   },
   "records": [
     {
       "id": "tip_proposal:20261219T170933202634Z:ccf4f29f",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-19T17:09:33Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "e1dd084c8da0e68cf4f9892a3b50a54f083f03e0b08629268556f2aec32dbba1",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-19T17:17:37Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261219T170933202634Z:ccf4f29f",
+        "market": "⛳ Over 3 corners · 1st half",
+        "match": "Rijeka x Slaven Belupo",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261219T163459848393Z:c3aa625d",
