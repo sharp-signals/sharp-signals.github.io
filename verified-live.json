@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:22:55Z",
-  "event_chain_head": "e3e4dfd5774676acf10864a097c8d896336551172c3e350678eec6fa871996c4",
+  "generated_at": "2026-12-19T13:23:48Z",
+  "event_chain_head": "ffba7f7110d5b84b6019f4391b59f1a8c6e8454c99dc457d0c51998ac79c1288",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1254,
+    "events": 1255,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "e3e4dfd5774676acf10864a097c8d896336551172c3e350678eec6fa871996c4"
+    "head": "ffba7f7110d5b84b6019f4391b59f1a8c6e8454c99dc457d0c51998ac79c1288"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 627,
-    "pending": 18,
+    "pending": 17,
     "signals_settled": 193,
     "official_entries_settled": 351,
-    "cancelled": 109
+    "cancelled": 110
   },
   "records": [
     {
       "id": "tip_proposal:20261219T132254584825Z:d21c9ac8",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-19T13:22:54Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "e07fb9ac2ab100cdce9e037a6fa0b344023dfadee4623eb16fa91459df8caf4d",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-19T13:23:47Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261219T132254584825Z:d21c9ac8",
+        "market": "⛳ Over 3 corners · 1st half",
+        "match": "Hapoel Tel Aviv x Hapoel Haifa",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261219T125555367699Z:aec46df5",
