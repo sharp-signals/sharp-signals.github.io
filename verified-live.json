@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T14:19:15Z",
-  "event_chain_head": "1ea58db523234f0d3d19904eff1eda9692acbd355c15735be04e8d3373cb5323",
+  "generated_at": "2026-12-20T14:39:17Z",
+  "event_chain_head": "58fd8572e71d95862968839ed5d269140a1b6d60f97090a22c4f1056853f450c",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1295,
+    "events": 1296,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "1ea58db523234f0d3d19904eff1eda9692acbd355c15735be04e8d3373cb5323"
+    "head": "58fd8572e71d95862968839ed5d269140a1b6d60f97090a22c4f1056853f450c"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 647,
-    "pending": 19,
+    "pending": 18,
     "signals_settled": 195,
-    "official_entries_settled": 361,
+    "official_entries_settled": 362,
     "cancelled": 115
   },
   "records": [
     {
       "id": "tip_proposal:20261220T141914637361Z:6ed6a00d",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-20T14:19:14Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "6e1d1d80e91be98a9e3e637fc94be4a20b0991d01a7b4914686cd1771fa45a2b",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-20T14:39:17Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.86,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.645,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261220T141914637361Z:6ed6a00d",
+        "market": "⛳ Over 3 corners · 1st half",
+        "match": "Lyon x Nancy",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261220T140539399678Z:c47f0e93",
