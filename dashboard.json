@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-20T14:00:48",
+ "atualizado": "2026-12-20T16:01:23",
  "dia_trading": "2026-12-20",
  "geral": {
   "inicio": "2026-06-06",
@@ -4752,7 +4752,7 @@
    "ticket_id": "prelive:2026-12-20:1",
    "ticket_slot": 1,
    "fire": false,
-   "resultado": null
+   "resultado": "perdido"
   },
   {
    "hora": "18:15",
@@ -4814,9 +4814,9 @@
   "publication_scope": "free_confirmed_only",
   "boletins": 57,
   "greens": 15,
-  "reds": 41,
-  "pendentes": 1,
-  "lucro": 13.38,
+  "reds": 42,
+  "pendentes": 0,
+  "lucro": 12.38,
   "ultimos": [
    {
     "ticket_id": "prelive:2026-12-20:1",
@@ -4826,7 +4826,7 @@
     "data": "2026-12-20",
     "tipo": "dupla",
     "odd": 3.63,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-20T06:15:57+00:00",
     "publication_confirmed": true,
@@ -4839,7 +4839,7 @@
       "hora": "13:00",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      },
      {
       "fixture_id": 1558715,
@@ -4862,7 +4862,7 @@
    "data": "2026-12-20",
    "tipo": "dupla",
    "odd": 3.63,
-   "resultado": null,
+   "resultado": "red",
    "u": 1.0,
    "published_at": "2026-12-20T06:15:57+00:00",
    "publication_confirmed": true,
@@ -4875,7 +4875,7 @@
      "hora": "13:00",
      "mercado": null,
      "odd": 1.91,
-     "resultado": null
+     "resultado": "perdido"
     },
     {
      "fixture_id": 1558715,
@@ -7008,7 +7008,7 @@
     "data": "2026-12-20",
     "tipo": "dupla",
     "odd": 3.63,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-20T06:15:57+00:00",
     "publication_confirmed": true,
@@ -7021,7 +7021,7 @@
       "hora": "13:00",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      },
      {
       "fixture_id": 1558715,
@@ -10446,7 +10446,7 @@
     "data": "2026-12-20",
     "tipo": "dupla",
     "odd": 3.63,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-20T06:15:57+00:00",
     "publication_confirmed": true,
@@ -10459,7 +10459,7 @@
       "hora": "13:00",
       "mercado": null,
       "odd": 1.91,
-      "resultado": null
+      "resultado": "perdido"
      },
      {
       "fixture_id": 1558715,
@@ -10482,7 +10482,7 @@
     "data": "2026-12-20",
     "tipo": "dupla",
     "odd": 4.16,
-    "resultado": null,
+    "resultado": "red",
     "u": 1.0,
     "published_at": "2026-12-20T06:15:55+00:00",
     "publication_confirmed": true,
@@ -10490,15 +10490,36 @@
     "publication_channel": "goal",
     "free_publication_confirmed": false,
     "leg_count": 2,
-    "legs_disclosed": false,
-    "pernas": []
+    "legs_disclosed": true,
+    "pernas": [
+     {
+      "fixture_id": 1585872,
+      "casa": "Igdir FK",
+      "fora": "Vanspor FK",
+      "liga": null,
+      "hora": "13:00",
+      "mercado": null,
+      "odd": 2.03,
+      "resultado": "perdido"
+     },
+     {
+      "fixture_id": 1550246,
+      "casa": "Venezia",
+      "fora": "Monza",
+      "liga": null,
+      "hora": "14:00",
+      "mercado": null,
+      "odd": 2.05,
+      "resultado": "perdido"
+     }
+    ]
    }
   ],
   "boletins": 87,
   "greens": 22,
-  "reds": 63,
-  "pendentes": 2,
-  "lucro": 8.32,
+  "reds": 65,
+  "pendentes": 0,
+  "lucro": 6.32,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
