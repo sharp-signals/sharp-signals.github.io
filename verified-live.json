@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T14:05:39Z",
-  "event_chain_head": "8538e9138efa255e1d2f464c2b05f2adc1df6e3eba902e89d6bf0d17a6894b95",
+  "generated_at": "2026-12-20T14:08:09Z",
+  "event_chain_head": "289b4a15149fb084567f8ef0c4b41bf97e1922365944853124537b6617ec8e90",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1293,
+    "events": 1294,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "8538e9138efa255e1d2f464c2b05f2adc1df6e3eba902e89d6bf0d17a6894b95"
+    "head": "289b4a15149fb084567f8ef0c4b41bf97e1922365944853124537b6617ec8e90"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 646,
-    "pending": 19,
+    "pending": 18,
     "signals_settled": 195,
     "official_entries_settled": 361,
-    "cancelled": 114
+    "cancelled": 115
   },
   "records": [
     {
       "id": "tip_proposal:20261220T140539399678Z:c47f0e93",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-20T14:05:39Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "37c4f6ede67353305798468ec2ff1a3f4f42ea9faab45d0d33047b1239054d00",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-20T14:08:09Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261220T140539399678Z:c47f0e93",
+        "market": "⛳ Over 2.5 corners · Marseille · 1st half",
+        "match": "Castanet x Marseille",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261220T133052980887Z:01d4fd72",
