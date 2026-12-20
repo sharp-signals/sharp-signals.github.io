@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T15:13:13Z",
-  "event_chain_head": "47aaad5ff2b0752fb2ee86738790660c2e9485b5aa22978396b6766ce0c04273",
+  "generated_at": "2026-12-20T15:30:01Z",
+  "event_chain_head": "c5c44f333542649ad9fb200508b1fae1891f89dad5e64d3b676a082907a341c3",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1298,
+    "events": 1299,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "47aaad5ff2b0752fb2ee86738790660c2e9485b5aa22978396b6766ce0c04273"
+    "head": "c5c44f333542649ad9fb200508b1fae1891f89dad5e64d3b676a082907a341c3"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 649,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 195,
-    "official_entries_settled": 362,
+    "official_entries_settled": 363,
     "cancelled": 115
   },
   "records": [
     {
       "id": "tip_proposal:20261220T151312755184Z:cb6de616",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-20T15:13:12Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "feec070ff45c2a47a41b0b4a231082c6c4eda077f7c116f95f82495b9ce8b2dd",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-20T15:30:01Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.89,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.667,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261220T151312755184Z:cb6de616",
+        "market": "⛳ Over 6.5 corners · FT",
+        "match": "Paris FC x Sochaux",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1555454:final",
