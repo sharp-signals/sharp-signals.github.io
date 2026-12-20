@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T19:40:49Z",
-  "event_chain_head": "5efbd030acfe9046fbfc42f159756f7ab5a0f16f480a109ac914116899c9d30c",
+  "generated_at": "2026-12-20T20:14:14Z",
+  "event_chain_head": "531a12cb215f6eff2a13a9505897c8a6193956f4022cef06548996a87ee8c25e",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1304,
+    "events": 1305,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "5efbd030acfe9046fbfc42f159756f7ab5a0f16f480a109ac914116899c9d30c"
+    "head": "531a12cb215f6eff2a13a9505897c8a6193956f4022cef06548996a87ee8c25e"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 652,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 195,
-    "official_entries_settled": 364,
+    "official_entries_settled": 365,
     "cancelled": 116
   },
   "records": [
     {
       "id": "tip_proposal:20261220T194049265842Z:693388be",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-20T19:40:49Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "3934d3b77c4c0dc235b49270684cd12027a70dec1b91d4c628ebba911b8e13bb",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-20T20:14:14Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.83,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.623,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261220T194049265842Z:693388be",
+        "market": "🏁 Race to 7 corners · Be'er Sheva",
+        "match": "Be'er Sheva x H. Ramat Gan",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261220T185709973266Z:24aa8402",
