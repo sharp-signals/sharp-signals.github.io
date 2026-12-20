@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T15:45:48Z",
-  "event_chain_head": "b9c91a324337af0fb3a110aa2b02bb02f2b03559c0d2262af94492fd4f402c1b",
+  "generated_at": "2026-12-20T15:46:44Z",
+  "event_chain_head": "057304dea33cc3eef1a2da1bd1f6d5602b29c3b5a5d5183b918c86f455db5192",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1300,
+    "events": 1301,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "b9c91a324337af0fb3a110aa2b02bb02f2b03559c0d2262af94492fd4f402c1b"
+    "head": "057304dea33cc3eef1a2da1bd1f6d5602b29c3b5a5d5183b918c86f455db5192"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 650,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 195,
     "official_entries_settled": 363,
-    "cancelled": 115
+    "cancelled": 116
   },
   "records": [
     {
       "id": "tip_proposal:20261220T154548027845Z:5c3c7b71",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-20T15:45:48Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "ab7dbc48891808a0a552a82f86d4e69c83ebebc02d2192b2560cd9a95e7c691c",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-20T15:46:44Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261220T154548027845Z:5c3c7b71",
+        "market": "⛳ Over 7 corners · FT",
+        "match": "Din. Zagreb x Hajduk Split",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261220T151312755184Z:cb6de616",
