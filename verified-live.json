@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T14:00:51Z",
-  "event_chain_head": "953bb1fc0ad56dccb042dccfa2aa6d08b0c797fa77c021b7d505674218427dd8",
+  "generated_at": "2026-12-20T14:01:10Z",
+  "event_chain_head": "74a10cdd635823bc690bc7bb500edb297494d96f304b8c24ace4b8ac4ff24ff8",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1291,
+    "events": 1292,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "953bb1fc0ad56dccb042dccfa2aa6d08b0c797fa77c021b7d505674218427dd8"
+    "head": "74a10cdd635823bc690bc7bb500edb297494d96f304b8c24ace4b8ac4ff24ff8"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 645,
-    "pending": 19,
+    "pending": 18,
     "signals_settled": 195,
-    "official_entries_settled": 360,
+    "official_entries_settled": 361,
     "cancelled": 114
   },
   "records": [
     {
       "id": "tip_proposal:20261220T133052980887Z:01d4fd72",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-20T13:30:53Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "2ec589182779bc26e50b3dfd5a558f565a0d4fd22ff264ac4dcaa4314e42cc0e",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-20T14:01:10Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261220T133052980887Z:01d4fd72",
+        "market": "⛳ Over 7 corners · FT",
+        "match": "Velez Mostar x Borac Banja",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261220T132703159286Z:3925a973",
