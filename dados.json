@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1395,
-  "ganhos": 777,
+  "apostas": 1396,
+  "ganhos": 778,
   "perdidos": 618,
   "wr": 55.7,
   "meses": [
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 6.81,
-    "apostas": 64,
-    "wr": 56.2
+    "cresc_pct": 7.48,
+    "apostas": 65,
+    "wr": 56.9
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 766,
-    "wr": 59.0,
-    "roi": 52.36,
+    "n": 767,
+    "wr": 59.1,
+    "roi": 53.03,
     "pl_eur": 1369.94
    },
    {
@@ -151,7 +151,6 @@
   ],
   "forma": [
    "ganho",
-   "ganho",
    "perdido",
    "perdido",
    "ganho",
@@ -164,6 +163,7 @@
    "ganho",
    "perdido",
    "perdido",
+   "ganho",
    "ganho"
   ],
   "historico": [
@@ -173,13 +173,13 @@
     "jogo": "Paris FC x Sochaux",
     "mercado": "⛳ Over 6.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.89,
+    "pl_pct": 0.667,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261220T151312755184Z:cb6de616",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
