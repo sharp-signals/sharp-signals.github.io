@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:22:15Z",
-  "event_chain_head": "4ff4fb7615815e33205b195a1555d5e78bdf81addf79af6d1170f4ab41e2800d",
+  "generated_at": "2026-12-20T13:23:09Z",
+  "event_chain_head": "b79a37b01820f431cce45137c1e56dee08d13dbbea076a0c106de63bc0db52e4",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1287,
+    "events": 1288,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "4ff4fb7615815e33205b195a1555d5e78bdf81addf79af6d1170f4ab41e2800d"
+    "head": "b79a37b01820f431cce45137c1e56dee08d13dbbea076a0c106de63bc0db52e4"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 643,
-    "pending": 19,
+    "pending": 18,
     "signals_settled": 195,
     "official_entries_settled": 359,
-    "cancelled": 113
+    "cancelled": 114
   },
   "records": [
     {
       "id": "tip_proposal:20261220T132215223138Z:188fb0f7",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-20T13:22:15Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "7e21f1caf91da2f82dfd528cba0cf4e84a746bacae776a9a24cc760f325c44b3",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-20T13:23:09Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261220T132215223138Z:188fb0f7",
+        "market": "⛳ Over 3 corners · 1st half",
+        "match": "Igdir x Vanspor",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1598112:ht",
