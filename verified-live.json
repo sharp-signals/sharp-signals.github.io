@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T11:30:20Z",
-  "event_chain_head": "75f11440cd4dd4101d5a87892c58b86f9f37a67dfbe026a8e3a09c666bb9cbba",
+  "generated_at": "2026-12-20T12:01:51Z",
+  "event_chain_head": "5cd90d95dca849c35f909ecf74460d3f02c9ce0e0fdd7e6c29d3bd4ccfd73a8b",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1285,
+    "events": 1286,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "75f11440cd4dd4101d5a87892c58b86f9f37a67dfbe026a8e3a09c666bb9cbba"
+    "head": "5cd90d95dca849c35f909ecf74460d3f02c9ce0e0fdd7e6c29d3bd4ccfd73a8b"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 642,
-    "pending": 19,
-    "signals_settled": 194,
+    "pending": 18,
+    "signals_settled": 195,
     "official_entries_settled": 359,
-    "cancelled": 112
+    "cancelled": 113
   },
   "records": [
     {
       "id": "ce1:1598112:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-20T11:30:20Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "52980107b42e84b3a5cb884d837140c98e11280fb08a2610e434b4f13fb8805d",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-20T12:01:51Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 4,
+        "corners_final": 7,
+        "corners_after": 3,
+        "target": 2,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1598112:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.5,
+        "corners_at_alert": 4,
+        "league": "Thai League 1",
+        "match": "Buriram United vs Lamphun Warrior",
+        "minimum_price": 1.8,
+        "minute": 30,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 5.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1570070:final",
