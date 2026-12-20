@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1393,
+  "apostas": 1394,
   "ganhos": 776,
-  "perdidos": 617,
+  "perdidos": 618,
   "wr": 55.7,
   "meses": [
    {
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 6.92,
-    "apostas": 62,
-    "wr": 56.5
+    "cresc_pct": 6.17,
+    "apostas": 63,
+    "wr": 55.6
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 765,
-    "wr": 59.1,
-    "roi": 53.11,
+    "n": 766,
+    "wr": 59.0,
+    "roi": 52.36,
     "pl_eur": 1369.94
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "perdido",
    "ganho",
    "ganho",
    "ganho",
@@ -164,6 +163,7 @@
    "perdido",
    "perdido",
    "ganho",
+   "perdido",
    "perdido"
   ],
   "historico": [
@@ -173,13 +173,13 @@
     "jogo": "Velez Mostar x Borac Banja",
     "mercado": "⛳ Over 7 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261220T133052980887Z:01d4fd72",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
