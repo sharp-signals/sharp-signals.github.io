@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T18:57:10Z",
-  "event_chain_head": "7ddcea5f444befe0cadc33fd648151a0aee9a4b7702b9baf34936ef682e99155",
+  "generated_at": "2026-12-20T19:05:07Z",
+  "event_chain_head": "198b7e70e8ba6a01803fb6736a7777c0b6cf8d0cff871e43e9d54728f627a5be",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1302,
+    "events": 1303,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "7ddcea5f444befe0cadc33fd648151a0aee9a4b7702b9baf34936ef682e99155"
+    "head": "198b7e70e8ba6a01803fb6736a7777c0b6cf8d0cff871e43e9d54728f627a5be"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 651,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 195,
-    "official_entries_settled": 363,
+    "official_entries_settled": 364,
     "cancelled": 116
   },
   "records": [
     {
       "id": "tip_proposal:20261220T185709973266Z:24aa8402",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-20T18:57:10Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "06c976ed330cdf7a91fa4141f7f41ab875ac73fa01d1358ef87d3eb4d07d11e2",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-20T19:05:07Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.89,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.667,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261220T185709973266Z:24aa8402",
+        "market": "⛳ Over 10.5 corners · FT",
+        "match": "Mainz F x Leverkusen F",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261220T154548027845Z:5c3c7b71",
