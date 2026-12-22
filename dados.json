@@ -8,10 +8,10 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1399,
-  "ganhos": 781,
+  "apostas": 1400,
+  "ganhos": 782,
   "perdidos": 618,
-  "wr": 55.8,
+  "wr": 55.9,
   "meses": [
    {
     "mes": "2025-08",
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 9.5,
-    "apostas": 68,
-    "wr": 58.8
+    "cresc_pct": 10.12,
+    "apostas": 69,
+    "wr": 59.4
    }
   ],
   "por_mercado": [
@@ -122,9 +122,9 @@
    },
    {
     "mercado": "Over cantos Individual",
-    "n": 83,
-    "wr": 47.0,
-    "roi": -7.81,
+    "n": 84,
+    "wr": 47.6,
+    "roi": -7.19,
     "pl_eur": -339.22
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "ganho",
    "cashout",
    "ganho",
    "cashout",
@@ -160,6 +159,7 @@
    "ganho",
    "perdido",
    "perdido",
+   "ganho",
    "ganho",
    "ganho",
    "ganho",
@@ -173,13 +173,13 @@
     "jogo": "Sporting x Estoril",
     "mercado": "⛳ Over 2.5 corners · Sporting · 1st half",
     "categoria": "Over cantos Individual",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.83,
+    "pl_pct": 0.623,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261222T210828431398Z:70444f72",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
