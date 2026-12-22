@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T21:08:30Z",
-  "event_chain_head": "80e1fd259c8453b55c0527f3d774dba0a0c434ec052a1934e5306f32158dc1be",
+  "generated_at": "2026-12-22T21:32:45Z",
+  "event_chain_head": "7fe5f40de755bdbab5940a4d09f2e5e2b218285c7da8f7729c4c2ac0481634b0",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1308,
+    "events": 1309,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "80e1fd259c8453b55c0527f3d774dba0a0c434ec052a1934e5306f32158dc1be"
+    "head": "7fe5f40de755bdbab5940a4d09f2e5e2b218285c7da8f7729c4c2ac0481634b0"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 654,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 195,
-    "official_entries_settled": 366,
+    "official_entries_settled": 367,
     "cancelled": 116
   },
   "records": [
     {
       "id": "tip_proposal:20261222T210828431398Z:70444f72",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-22T21:08:30Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "3b54fc54f72df39f34ed4b4ff3e354f425c7fc84c0ca25710b127aea7a83faad",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-22T21:32:45Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.83,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.623,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261222T210828431398Z:70444f72",
+        "market": "⛳ Over 2.5 corners · Sporting · 1st half",
+        "match": "Sporting x Estoril",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261222T100503547027Z:9853c85f",
