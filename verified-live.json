@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T10:05:04Z",
-  "event_chain_head": "837eb29234969d2d5a0428b505ca4e8d8297c5682170a09bc8fba313f59a28d8",
+  "generated_at": "2026-12-22T11:35:18Z",
+  "event_chain_head": "9f25ebc8879cbcfb410308e8554bf752329c6caa047e4b501c46d764c57ee278",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1306,
+    "events": 1307,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "837eb29234969d2d5a0428b505ca4e8d8297c5682170a09bc8fba313f59a28d8"
+    "head": "9f25ebc8879cbcfb410308e8554bf752329c6caa047e4b501c46d764c57ee278"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 653,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 195,
-    "official_entries_settled": 365,
+    "official_entries_settled": 366,
     "cancelled": 116
   },
   "records": [
     {
       "id": "tip_proposal:20261222T100503547027Z:9853c85f",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-22T10:05:03Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "3ac4b982fbc19028f9aa8d922ce8a21ca7407be3dd546ba4e460347f7b552b37",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-22T11:35:18Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.97,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.728,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261222T100503547027Z:9853c85f",
+        "market": "⛳ Over 3.5 corners · FT",
+        "match": "Java Utd. X PSS Sleman",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261220T194049265842Z:693388be",
