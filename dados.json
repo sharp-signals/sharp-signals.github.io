@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1398,
-  "ganhos": 780,
+  "apostas": 1399,
+  "ganhos": 781,
   "perdidos": 618,
   "wr": 55.8,
   "meses": [
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 8.77,
-    "apostas": 67,
-    "wr": 58.2
+    "cresc_pct": 9.5,
+    "apostas": 68,
+    "wr": 58.8
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 768,
-    "wr": 59.1,
-    "roi": 53.7,
+    "n": 769,
+    "wr": 59.2,
+    "roi": 54.43,
     "pl_eur": 1369.94
    },
    {
@@ -150,7 +150,6 @@
    }
   ],
   "forma": [
-   "perdido",
    "ganho",
    "cashout",
    "ganho",
@@ -161,6 +160,7 @@
    "ganho",
    "perdido",
    "perdido",
+   "ganho",
    "ganho",
    "ganho",
    "ganho",
@@ -173,13 +173,13 @@
     "jogo": "Java Utd. X PSS Sleman",
     "mercado": "⛳ Over 3.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.97,
+    "pl_pct": 0.728,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261222T100503547027Z:9853c85f",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
