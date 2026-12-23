@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T13:15:38Z",
-  "event_chain_head": "9f07954f976e444770e769fe87823dfb93c2f7ccde4814b81b3dc7c140fb86d2",
+  "generated_at": "2026-12-23T14:18:48Z",
+  "event_chain_head": "114c274e505820788d20f07a51575ac9741f5f1155a8d2870047626839f6282f",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1316,
+    "events": 1317,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "9f07954f976e444770e769fe87823dfb93c2f7ccde4814b81b3dc7c140fb86d2"
+    "head": "114c274e505820788d20f07a51575ac9741f5f1155a8d2870047626839f6282f"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 658,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 196,
-    "official_entries_settled": 368,
+    "official_entries_settled": 369,
     "cancelled": 118
   },
   "records": [
     {
       "id": "tip_proposal:20261223T131537595800Z:9838a114",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-23T13:15:37Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "950c378f2e0391bc6a4cbb6a7027a7ddf85e7bec84cf35cfc206c524ddb8f5b4",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-23T14:18:48Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.86,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.645,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261223T131537595800Z:9838a114",
+        "market": "⛳ Over 7.5 corners · FT",
+        "match": "Uthai Thani x Buriram",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261223T123531566722Z:fdb8c2bd",
