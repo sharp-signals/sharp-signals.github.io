@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1404,
+  "apostas": 1405,
   "ganhos": 784,
-  "perdidos": 620,
+  "perdidos": 621,
   "wr": 55.8,
   "meses": [
    {
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 10.53,
-    "apostas": 73,
-    "wr": 58.9
+    "cresc_pct": 9.78,
+    "apostas": 74,
+    "wr": 58.1
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 770,
-    "wr": 59.2,
-    "roi": 55.08,
+    "n": 771,
+    "wr": 59.1,
+    "roi": 54.33,
     "pl_eur": 1369.94
    },
    {
@@ -151,7 +151,6 @@
   ],
   "forma": [
    "perdido",
-   "perdido",
    "ganho",
    "perdido",
    "perdido",
@@ -164,7 +163,8 @@
    "ganho",
    "ganho",
    "perdido",
-   "cashout"
+   "cashout",
+   "perdido"
   ],
   "historico": [
    {
@@ -173,13 +173,13 @@
     "jogo": "Ajman Club x Al Wasl",
     "mercado": "⛳ Over 10 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.85,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261223T171018753248Z:626fc9eb",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
