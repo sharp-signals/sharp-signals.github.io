@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:33:03Z",
-  "event_chain_head": "d2a87102e75fd11c9b73b4355ee6a865c58c73d695be8a45ea49afd63fd182e0",
+  "generated_at": "2026-12-23T20:00:15Z",
+  "event_chain_head": "8f471fc1715b0f8942fc01840615052180f5e3c2fc6f89adcb61e97d190781a3",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1327,
+    "events": 1328,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "d2a87102e75fd11c9b73b4355ee6a865c58c73d695be8a45ea49afd63fd182e0"
+    "head": "8f471fc1715b0f8942fc01840615052180f5e3c2fc6f89adcb61e97d190781a3"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 663,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 196,
-    "official_entries_settled": 372,
+    "official_entries_settled": 373,
     "cancelled": 118
   },
   "records": [
     {
       "id": "tip_proposal:20261223T193258085241Z:e6f570f4",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-23T19:33:03Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "3d97502b866a626a25c228c6a225ca462620e515b7f2531a5f4c0497ac424a0b",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-23T20:00:15Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.83,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261223T193258085241Z:e6f570f4",
+        "market": "🏁 Race to 9 corners · Pyramids",
+        "match": "Smouha x Pyramids",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261223T183659652518Z:88d703e1",
