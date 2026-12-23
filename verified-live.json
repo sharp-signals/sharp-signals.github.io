@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T21:38:30Z",
-  "event_chain_head": "70df6e8af1d9adae841312417de0a4180478742d7aa1bbe3b0d0d6f771fc9131",
+  "generated_at": "2026-12-23T21:48:27Z",
+  "event_chain_head": "050b6e743a9f819ae74db010fe24d50c9e03591f210fef3d521abb7971f2362d",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1331,
+    "events": 1332,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "70df6e8af1d9adae841312417de0a4180478742d7aa1bbe3b0d0d6f771fc9131"
+    "head": "050b6e743a9f819ae74db010fe24d50c9e03591f210fef3d521abb7971f2362d"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -155,7 +155,7 @@
     "total": 665,
     "pending": 20,
     "signals_settled": 196,
-    "official_entries_settled": 374,
+    "official_entries_settled": 373,
     "cancelled": 118
   },
   "records": [
@@ -170,14 +170,11 @@
       "settled_at": "2026-12-23T21:38:29Z",
       "result": "CASHOUT",
       "outcome": {
-        "odds": null,
-        "odds_source": "cashout_loss_reference",
-        "reference_odds": null,
-        "cashout_loss_fraction_reference": 0.15,
-        "entry_status": "confirmed",
-        "profit_loss_percent": -0.112,
-        "settled_manually": true
+        "profit_loss_percent": 0.1,
+        "profit_loss_source": "actual_cashout_reported",
+        "cashout_loss_fraction_reference": null
       },
+      "corrected_at": "2026-12-23T21:48:27Z",
       "sealed_payload": {
         "classification": "published_tip_awaiting_activation",
         "confidence": 7,
