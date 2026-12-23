@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T16:22:27Z",
-  "event_chain_head": "0dc0e45c18f9045694f1ddc3f52c9a9835861ba045940f18558eb0941a499464",
+  "generated_at": "2026-12-23T16:47:38Z",
+  "event_chain_head": "a0cd92811c1c910f75ec1983fd0651c6fab9b860040d798caaf59c5fd815b7a5",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1318,
+    "events": 1319,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "0dc0e45c18f9045694f1ddc3f52c9a9835861ba045940f18558eb0941a499464"
+    "head": "a0cd92811c1c910f75ec1983fd0651c6fab9b860040d798caaf59c5fd815b7a5"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 659,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 196,
-    "official_entries_settled": 369,
+    "official_entries_settled": 370,
     "cancelled": 118
   },
   "records": [
     {
       "id": "tip_proposal:20261223T162227047032Z:5a87b44c",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-23T16:22:27Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "5c1b2dfcbe159783f4322cbd236e32402e1767ee96389efe00d14c15bf17a630",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-23T16:47:38Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.96,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261223T162227047032Z:5a87b44c",
+        "market": "⛳ Over 2 corners · 1st half",
+        "match": "Alanyaspor x Trabzon",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261223T131537595800Z:9838a114",
