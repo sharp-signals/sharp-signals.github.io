@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T17:04:53Z",
-  "event_chain_head": "2a87d2ba95b4e8dd24017bf72790cd4f1bd0bce6e444e5d03a61155a1e569824",
+  "generated_at": "2026-12-23T17:06:50Z",
+  "event_chain_head": "fa6f2df69d81367a5dc1e429f80e452be5947e7f6200d5383a3b37c39bdd2d23",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1320,
+    "events": 1321,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "2a87d2ba95b4e8dd24017bf72790cd4f1bd0bce6e444e5d03a61155a1e569824"
+    "head": "fa6f2df69d81367a5dc1e429f80e452be5947e7f6200d5383a3b37c39bdd2d23"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 660,
-    "pending": 20,
+    "pending": 19,
     "signals_settled": 196,
-    "official_entries_settled": 370,
+    "official_entries_settled": 371,
     "cancelled": 118
   },
   "records": [
     {
       "id": "tip_proposal:20261223T170452779134Z:4d5dd30d",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-23T17:04:53Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "c3c6cdd363fc1355f48f6154de0058904e8a23f76f18c9416ed4f3dd63def351",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-23T17:06:49Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.112,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261223T170452779134Z:4d5dd30d",
+        "market": "⛳ Over 10.5 corners · FT",
+        "match": "Ajman Club x Al Wasl",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261223T162227047032Z:5a87b44c",
