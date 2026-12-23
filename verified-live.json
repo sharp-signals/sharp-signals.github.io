@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T20:00:15Z",
-  "event_chain_head": "8f471fc1715b0f8942fc01840615052180f5e3c2fc6f89adcb61e97d190781a3",
+  "generated_at": "2026-12-23T21:38:30Z",
+  "event_chain_head": "70df6e8af1d9adae841312417de0a4180478742d7aa1bbe3b0d0d6f771fc9131",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1328,
+    "events": 1331,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "8f471fc1715b0f8942fc01840615052180f5e3c2fc6f89adcb61e97d190781a3"
+    "head": "70df6e8af1d9adae841312417de0a4180478742d7aa1bbe3b0d0d6f771fc9131"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -152,13 +152,54 @@
     "pending_privacy": "Antes da liquidação são públicos apenas a hora, o tipo e o compromisso SHA-256."
   },
   "summary": {
-    "total": 663,
-    "pending": 19,
+    "total": 665,
+    "pending": 20,
     "signals_settled": 196,
-    "official_entries_settled": 373,
+    "official_entries_settled": 374,
     "cancelled": 118
   },
   "records": [
+    {
+      "id": "tip_proposal:20261223T212434795377Z:a1c932d9",
+      "kind": "tip_proposal",
+      "status": "settled",
+      "published_at": "2026-12-23T21:24:38Z",
+      "commitment_algorithm": "SHA-256",
+      "commitment": "5dd348df1c10f10c203275784a3297163ddbfe9454db52e0f0d0432719ae2483",
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-23T21:38:29Z",
+      "result": "CASHOUT",
+      "outcome": {
+        "odds": null,
+        "odds_source": "cashout_loss_reference",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": 0.15,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.112,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261223T212434795377Z:a1c932d9",
+        "market": "⛳ Over 12.5 corners · FT",
+        "match": "Ayr x Morton",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
+    },
+    {
+      "id": "tip_proposal:20261223T211403455788Z:4fa27886",
+      "kind": "tip_proposal",
+      "status": "pending",
+      "published_at": "2026-12-23T21:14:03Z",
+      "commitment_algorithm": "SHA-256",
+      "commitment": "10230086581f9543359b7490c18e49ecc5d300e0ea82587f6bb8c7abe1ad1850",
+      "telegram_message_count": 1
+    },
     {
       "id": "tip_proposal:20261223T193258085241Z:e6f570f4",
       "kind": "tip_proposal",
