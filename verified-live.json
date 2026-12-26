@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T13:58:15Z",
-  "event_chain_head": "b9c3daf500052a3d97ee2d44635c747a25907b739314d696b33e9ced43e0c5a1",
+  "generated_at": "2026-12-26T13:58:36Z",
+  "event_chain_head": "6cf6b64ceace6b52479502ffe1c9f65e1b363c4a9e83761745c6f76882d4e507",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1338,
+    "events": 1339,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "b9c3daf500052a3d97ee2d44635c747a25907b739314d696b33e9ced43e0c5a1"
+    "head": "6cf6b64ceace6b52479502ffe1c9f65e1b363c4a9e83761745c6f76882d4e507"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 668,
-    "pending": 21,
+    "pending": 20,
     "signals_settled": 196,
-    "official_entries_settled": 374,
+    "official_entries_settled": 375,
     "cancelled": 118
   },
   "records": [
     {
       "id": "tip_proposal:20261226T134117023293Z:a9b753ad",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-26T13:41:17Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "a53459d7cd4d7f9473fad36b4e69b058068bd64160a6b2c39e50396f36477db3",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-26T13:58:36Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.87,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261226T134117023293Z:a9b753ad",
+        "market": "⛳ Over 9 corners · FT",
+        "match": "PSS Sleman x Persija Jakarda",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261226T133728962270Z:a309486b",
