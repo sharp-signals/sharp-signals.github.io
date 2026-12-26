@@ -6670,5 +6670,29 @@
       "golos_apos_casa": 1,
       "golos_apos_fora": 0
     }
+  ],
+  "2026-12-26": [
+    {
+      "alerta_id": "ce1:1564478:shark",
+      "fixture_id": 1564478,
+      "timestamp": "2026-12-26T17:54:37.075984",
+      "jogo": "Huddersfield vs Blackpool",
+      "liga": "League One",
+      "janela": "SHARK ATTACK",
+      "tempo_alerta": 57,
+      "estrelas": 8.5,
+      "cantos_no_ref": 11,
+      "cantos_final": 18,
+      "cantos_apos_alerta": 7,
+      "meta_cantos": 4,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "WIN",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "WIN",
+      "condicao_preco": "Precisava de mais um canto do que o alvo para WIN",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 1,
+      "golos_apos_fora": 0
+    }
   ]
 }
