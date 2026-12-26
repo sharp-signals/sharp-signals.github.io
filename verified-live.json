@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T17:54:42Z",
-  "event_chain_head": "b2557736544cdab2c9f7ffbbabd25ff9cb21c4e10c68f00eed93228e15610f96",
+  "generated_at": "2026-12-26T18:08:21Z",
+  "event_chain_head": "c10a479ccb864f61ac795887e5fa46e48d2fd87d69be68cd7f40f84634b0a628",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1348,
+    "events": 1349,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "b2557736544cdab2c9f7ffbbabd25ff9cb21c4e10c68f00eed93228e15610f96"
+    "head": "c10a479ccb864f61ac795887e5fa46e48d2fd87d69be68cd7f40f84634b0a628"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 673,
-    "pending": 21,
-    "signals_settled": 197,
+    "pending": 20,
+    "signals_settled": 198,
     "official_entries_settled": 377,
-    "cancelled": 120
+    "cancelled": 121
   },
   "records": [
     {
@@ -258,11 +258,39 @@
     {
       "id": "ce1:1564484:shark",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-26T16:19:01Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "df917a1d6bae9612df4944cddbe1eefd23b888ea9bc3b292d1906dd1bb81ec27",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-26T18:08:21Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 15,
+        "corners_final": 16,
+        "corners_after": 1,
+        "target": 4,
+        "technical_result": "LOSS",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "LOSS",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1564484:shark",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.0,
+        "corners_at_alert": 13,
+        "league": "League One",
+        "match": "Oxford United vs Plymouth",
+        "minimum_price": 1.8,
+        "minute": 58,
+        "score_at_alert": "0-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 16.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "SHARK ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1564478:shark",
