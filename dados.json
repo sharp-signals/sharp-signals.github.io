@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1409,
+  "apostas": 1410,
   "ganhos": 784,
-  "perdidos": 625,
+  "perdidos": 626,
   "wr": 55.6,
   "meses": [
    {
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 8.06,
-    "apostas": 78,
-    "wr": 55.1
+    "cresc_pct": 7.31,
+    "apostas": 79,
+    "wr": 54.4
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 772,
-    "wr": 59.1,
-    "roi": 53.58,
+    "n": 773,
+    "wr": 59.0,
+    "roi": 52.83,
     "pl_eur": 1369.94
    },
    {
@@ -157,13 +157,13 @@
    "ganho",
    "ganho",
    "ganho",
-   "ganho",
    "perdido",
    "cashout",
    "perdido",
    "perdido",
    "cashout",
    "cashout",
+   "perdido",
    "perdido"
   ],
   "historico": [
@@ -173,13 +173,13 @@
     "jogo": "PSS Sleman x Persija Jakarda",
     "mercado": "⛳ Over 9 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.87,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20261226T134117023293Z:a9b753ad",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
