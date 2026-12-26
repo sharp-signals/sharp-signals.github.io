@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-26T19:46:05",
+ "atualizado": "2026-12-26T22:06:38",
  "dia_trading": "2026-12-26",
  "geral": {
   "inicio": "2026-06-06",
@@ -10637,7 +10637,7 @@
     "data": "2026-12-26",
     "tipo": "dupla",
     "odd": 3.65,
-    "resultado": null,
+    "resultado": "green",
     "u": 1.0,
     "published_at": "2026-12-26T06:15:48+00:00",
     "publication_confirmed": true,
@@ -10645,8 +10645,29 @@
     "publication_channel": "goal",
     "free_publication_confirmed": false,
     "leg_count": 2,
-    "legs_disclosed": false,
-    "pernas": []
+    "legs_disclosed": true,
+    "pernas": [
+     {
+      "fixture_id": 1576046,
+      "casa": "Cambrian United",
+      "fora": "Cardiff Met",
+      "liga": null,
+      "hora": "14:30",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": "ganho"
+     },
+     {
+      "fixture_id": 1558724,
+      "casa": "Liege",
+      "fora": "St. Gilloise",
+      "liga": null,
+      "hora": "19:45",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": "ganho"
+     }
+    ]
    },
    {
     "ticket_id": "prelive:2026-12-26:2",
@@ -10688,10 +10709,10 @@
    }
   ],
   "boletins": 89,
-  "greens": 22,
+  "greens": 23,
   "reds": 66,
-  "pendentes": 1,
-  "lucro": 5.32,
+  "pendentes": 0,
+  "lucro": 7.97,
   "excluidos_sem_recibo_valido": 0
  },
  "historico_sinais": [
