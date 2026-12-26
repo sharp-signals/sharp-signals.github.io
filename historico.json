@@ -6693,6 +6693,28 @@
       "justificacao_void": "Não entrada — preço demasiado alto",
       "golos_apos_casa": 1,
       "golos_apos_fora": 0
+    },
+    {
+      "alerta_id": "ce1:1564484:shark",
+      "fixture_id": 1564484,
+      "timestamp": "2026-12-26T18:08:15.626988",
+      "jogo": "Oxford United vs Plymouth",
+      "liga": "League One",
+      "janela": "SHARK ATTACK",
+      "tempo_alerta": 58,
+      "estrelas": 7.0,
+      "cantos_no_ref": 15,
+      "cantos_final": 16,
+      "cantos_apos_alerta": 1,
+      "meta_cantos": 4,
+      "resultado": "CANCELADA",
+      "resultado_tecnico": "LOSS",
+      "estado_entrada": "SEM_ENTRADA",
+      "resultado_mercado_potencial": "LOSS",
+      "condicao_preco": "O alvo técnico era linha de VOID",
+      "justificacao_void": "Não entrada — preço demasiado alto",
+      "golos_apos_casa": 0,
+      "golos_apos_fora": 1
     }
   ]
 }
