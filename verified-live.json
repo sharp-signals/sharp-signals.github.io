@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:55:37Z",
-  "event_chain_head": "576c948fc1051d31b1f7e478b986fe43c8ee9ca4a0cd7f98312917a72aaefcbb",
+  "generated_at": "2026-12-26T17:54:42Z",
+  "event_chain_head": "b2557736544cdab2c9f7ffbbabd25ff9cb21c4e10c68f00eed93228e15610f96",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1347,
+    "events": 1348,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "576c948fc1051d31b1f7e478b986fe43c8ee9ca4a0cd7f98312917a72aaefcbb"
+    "head": "b2557736544cdab2c9f7ffbbabd25ff9cb21c4e10c68f00eed93228e15610f96"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 673,
-    "pending": 22,
-    "signals_settled": 196,
+    "pending": 21,
+    "signals_settled": 197,
     "official_entries_settled": 377,
-    "cancelled": 119
+    "cancelled": 120
   },
   "records": [
     {
@@ -267,11 +267,39 @@
     {
       "id": "ce1:1564478:shark",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-26T16:18:35Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "5e49f049112a0840a9d431dcaca2efc8c220d877d84e5ee2a7660145c308398f",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-26T17:54:42Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 11,
+        "corners_final": 18,
+        "corners_after": 7,
+        "target": 4,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "Precisava de mais um canto do que o alvo para WIN",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1564478:shark",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 8.5,
+        "corners_at_alert": 10,
+        "league": "League One",
+        "match": "Huddersfield vs Blackpool",
+        "minimum_price": 1.8,
+        "minute": 57,
+        "score_at_alert": "0-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 13.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "SHARK ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261226T134117023293Z:a9b753ad",
