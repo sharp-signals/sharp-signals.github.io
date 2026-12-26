@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:40:02Z",
-  "event_chain_head": "65364129e2a7818942fae6e249bd04e2e863c62d2511b9605544e464d9eb09c6",
+  "generated_at": "2026-12-26T16:41:26Z",
+  "event_chain_head": "759a5b8d698854ef0bab1e418cc88b4aad1b3b2fc93354486b49d1a410d08196",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1342,
+    "events": 1343,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "65364129e2a7818942fae6e249bd04e2e863c62d2511b9605544e464d9eb09c6"
+    "head": "759a5b8d698854ef0bab1e418cc88b4aad1b3b2fc93354486b49d1a410d08196"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 671,
-    "pending": 23,
+    "pending": 22,
     "signals_settled": 196,
     "official_entries_settled": 375,
-    "cancelled": 118
+    "cancelled": 119
   },
   "records": [
     {
       "id": "tip_proposal:20261226T164001837325Z:32a91e68",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-26T16:40:02Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "9a4ce49e09d737fe1b834e1742ec46b1b97955f5bcf535b691b1fde26acc0d7e",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-26T16:41:26Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "odds": null,
+        "odds_source": null,
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "cancelled",
+        "profit_loss_percent": null,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261226T164001837325Z:32a91e68",
+        "market": "ahc-3.5",
+        "match": "Celtic x Motherwell",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1564484:shark",
