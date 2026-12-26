@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1407,
+  "apostas": 1408,
   "ganhos": 784,
-  "perdidos": 623,
+  "perdidos": 624,
   "wr": 55.7,
   "meses": [
    {
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 8.92,
-    "apostas": 76,
-    "wr": 56.6
+    "cresc_pct": 8.81,
+    "apostas": 77,
+    "wr": 55.8
    }
   ],
   "por_mercado": [
@@ -115,9 +115,9 @@
    },
    {
     "mercado": "Cashout",
-    "n": 200,
-    "wr": 38.0,
-    "roi": -7.92,
+    "n": 201,
+    "wr": 37.8,
+    "roi": -8.03,
     "pl_eur": -74.77
    },
    {
@@ -151,7 +151,6 @@
   ],
   "forma": [
    "perdido",
-   "perdido",
    "ganho",
    "ganho",
    "ganho",
@@ -164,6 +163,7 @@
    "cashout",
    "perdido",
    "perdido",
+   "cashout",
    "cashout"
   ],
   "historico": [
@@ -188,16 +188,17 @@
     "mes": "2026-12",
     "jogo": "Barry Town x Penibont",
     "mercado": "⛳ Over 7.5 corners · FT",
-    "categoria": "Over Cantos FT",
+    "categoria": "Cashout",
     "odd": null,
-    "pl_pct": null,
+    "pl_pct": -0.112,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "cashout",
     "verified_id": "tip_proposal:20261226T131651519724Z:7c873fa9",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "referencia_cashout_menos_15_pct",
     "odd_minima_recomendada": 1.8,
-    "confianca": 7
+    "confianca": 7,
+    "cashout_perda_referencia_pct_stake": 15.0
    },
    {
     "data": "2026-12-23",
