@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:55:19Z",
-  "event_chain_head": "2cf55693d8955f59d8a0dfa80565522e3d484ce6ac9435c536ca6f2045b573b0",
+  "generated_at": "2026-12-26T16:55:37Z",
+  "event_chain_head": "576c948fc1051d31b1f7e478b986fe43c8ee9ca4a0cd7f98312917a72aaefcbb",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1346,
+    "events": 1347,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "2cf55693d8955f59d8a0dfa80565522e3d484ce6ac9435c536ca6f2045b573b0"
+    "head": "576c948fc1051d31b1f7e478b986fe43c8ee9ca4a0cd7f98312917a72aaefcbb"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 673,
-    "pending": 23,
+    "pending": 22,
     "signals_settled": 196,
-    "official_entries_settled": 376,
+    "official_entries_settled": 377,
     "cancelled": 119
   },
   "records": [
     {
       "id": "tip_proposal:20261226T164258158340Z:b0840c57",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-26T16:42:58Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "d4b10822d38676834bc459db1cf67037e3f93125bd3e538c0e2f86273a29d1e6",
-      "telegram_message_count": 1
+      "telegram_message_count": 1,
+      "settled_at": "2026-12-26T16:55:37Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.87,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.653,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261226T164258158340Z:b0840c57",
+        "market": "⛳ Over 8 corners · FT",
+        "match": "Al-Faisaly x Al-Baqa'a",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261226T164128185641Z:c8f5b01d",
