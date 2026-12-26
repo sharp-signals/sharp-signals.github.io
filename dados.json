@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1410,
-  "ganhos": 784,
+  "apostas": 1411,
+  "ganhos": 785,
   "perdidos": 626,
   "wr": 55.6,
   "meses": [
@@ -93,9 +93,9 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 7.31,
-    "apostas": 79,
-    "wr": 54.4
+    "cresc_pct": 7.92,
+    "apostas": 80,
+    "wr": 55.0
    }
   ],
   "por_mercado": [
@@ -143,9 +143,9 @@
    },
    {
     "mercado": "Handicap FT",
-    "n": 18,
-    "wr": 61.1,
-    "roi": 3.42,
+    "n": 19,
+    "wr": 63.2,
+    "roi": 4.04,
     "pl_eur": 48.69
    }
   ],
@@ -156,7 +156,6 @@
    "ganho",
    "ganho",
    "ganho",
-   "ganho",
    "perdido",
    "cashout",
    "perdido",
@@ -164,7 +163,8 @@
    "cashout",
    "cashout",
    "perdido",
-   "perdido"
+   "perdido",
+   "ganho"
   ],
   "historico": [
    {
@@ -189,13 +189,13 @@
     "jogo": "Celtic X Motherwell",
     "mercado": "Handicap de cantos · Celtic -2.5 · FT",
     "categoria": "Handicap FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.82,
+    "pl_pct": 0.615,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261226T164128185641Z:c8f5b01d",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
