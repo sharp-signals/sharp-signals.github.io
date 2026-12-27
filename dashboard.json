@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-27T06:04:30",
+ "atualizado": "2026-12-27T06:24:54",
  "dia_trading": "2026-12-27",
  "geral": {
   "inicio": "2026-06-06",
@@ -4741,7 +4741,32 @@
    "dias_verde_pct": 39.4
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "14:00",
+   "liga": "Serie B",
+   "jogo": "Catanzaro vs Empoli",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.95,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-27:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  },
+  {
+   "hora": "17:30",
+   "liga": "Pro League",
+   "jogo": "Gent vs Antwerp",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.95,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-27:1",
+   "ticket_slot": 1,
+   "fire": true,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4787,80 +4812,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 58,
+  "boletins": 59,
   "greens": 15,
   "reds": 43,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 11.38,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-12-26:2",
-    "ticket_slot": 2,
+    "ticket_id": "prelive:2026-12-27:1",
+    "ticket_slot": 1,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-12-26",
+    "data": "2026-12-27",
     "tipo": "dupla",
-    "odd": 3.95,
-    "resultado": "red",
+    "odd": 3.8,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-12-26T06:15:51+00:00",
+    "published_at": "2026-12-27T06:15:47+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1563927,
-      "casa": "Crawley",
-      "fora": "Gillingham",
+      "fixture_id": 1601675,
+      "casa": "Catanzaro",
+      "fora": "Empoli",
       "liga": null,
-      "hora": "15:00",
+      "hora": "14:00",
       "mercado": null,
-      "odd": 2.07,
-      "resultado": "perdido"
+      "odd": 1.95,
+      "resultado": null
      },
      {
-      "fixture_id": 1576044,
-      "casa": "Barry",
-      "fora": "Penybont",
+      "fixture_id": 1558719,
+      "casa": "Gent",
+      "fora": "Antwerp",
       "liga": null,
-      "hora": "12:00",
+      "hora": "17:30",
       "mercado": null,
-      "odd": 1.91,
-      "resultado": "perdido"
+      "odd": 1.95,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-12-26:2",
-   "ticket_slot": 2,
+   "ticket_id": "prelive:2026-12-27:1",
+   "ticket_slot": 1,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-12-26",
+   "data": "2026-12-27",
    "tipo": "dupla",
-   "odd": 3.95,
-   "resultado": "red",
+   "odd": 3.8,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-12-26T06:15:51+00:00",
+   "published_at": "2026-12-27T06:15:47+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1563927,
-     "casa": "Crawley",
-     "fora": "Gillingham",
+     "fixture_id": 1601675,
+     "casa": "Catanzaro",
+     "fora": "Empoli",
      "liga": null,
-     "hora": "15:00",
+     "hora": "14:00",
      "mercado": null,
-     "odd": 2.07,
-     "resultado": "perdido"
+     "odd": 1.95,
+     "resultado": null
     },
     {
-     "fixture_id": 1576044,
-     "casa": "Barry",
-     "fora": "Penybont",
+     "fixture_id": 1558719,
+     "casa": "Gent",
+     "fora": "Antwerp",
      "liga": null,
-     "hora": "12:00",
+     "hora": "17:30",
      "mercado": null,
-     "odd": 1.91,
-     "resultado": "perdido"
+     "odd": 1.95,
+     "resultado": null
     }
    ]
   },
@@ -7042,6 +7067,41 @@
       "mercado": null,
       "odd": 1.91,
       "resultado": "perdido"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-27:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-27",
+    "tipo": "dupla",
+    "odd": 3.8,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-27T06:15:47+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1601675,
+      "casa": "Catanzaro",
+      "fora": "Empoli",
+      "liga": null,
+      "hora": "14:00",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1558719,
+      "casa": "Gent",
+      "fora": "Antwerp",
+      "liga": null,
+      "hora": "17:30",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
      }
     ]
    }
@@ -10599,12 +10659,50 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2026-12-27:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-27",
+    "tipo": "dupla",
+    "odd": 3.8,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-27T06:15:47+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1601675,
+      "casa": "Catanzaro",
+      "fora": "Empoli",
+      "liga": null,
+      "hora": "14:00",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1558719,
+      "casa": "Gent",
+      "fora": "Antwerp",
+      "liga": null,
+      "hora": "17:30",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 89,
+  "boletins": 90,
   "greens": 23,
   "reds": 66,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 7.97,
   "excluidos_sem_recibo_valido": 0
  },
