@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T13:16:42Z",
-  "event_chain_head": "e672b8391c217ae5f3e0f10fb6469298e2914626fcf897e20ad11ee1518a03c9",
+  "generated_at": "2026-12-27T14:04:38Z",
+  "event_chain_head": "e773a745f311832e40af00216a7e19594e66a3f7675441997f77e2d130980136",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1351,
+    "events": 1352,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "e672b8391c217ae5f3e0f10fb6469298e2914626fcf897e20ad11ee1518a03c9"
+    "head": "e773a745f311832e40af00216a7e19594e66a3f7675441997f77e2d130980136"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,8 +153,8 @@
   },
   "summary": {
     "total": 675,
-    "pending": 22,
-    "signals_settled": 198,
+    "pending": 21,
+    "signals_settled": 199,
     "official_entries_settled": 377,
     "cancelled": 121
   },
@@ -171,11 +171,39 @@
     {
       "id": "ce1:1598130:mid",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-27T12:55:13Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "b080963702e9f46589e642c481d5fb2dec4ca1060cda78f8736b0053e3a1bb4d",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-27T14:04:37Z",
+      "result": "LOSS",
+      "outcome": {
+        "corners_reference": 8,
+        "corners_final": 10,
+        "corners_after": 2,
+        "target": 3,
+        "technical_result": "LOSS",
+        "entry_status": "confirmada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1598130:mid",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.0,
+        "corners_at_alert": 8,
+        "league": "Thai League 1",
+        "match": "Sisaket United vs Pattani",
+        "minimum_price": 1.8,
+        "minute": 65,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 10.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "MID PRESSURE"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261226T164258158340Z:b0840c57",
