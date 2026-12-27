@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:32:21Z",
-  "event_chain_head": "5d0b7358780805a2df28a6bf14a7591263ff44cfbe4adf402f45789c37db2cb5",
+  "generated_at": "2026-12-27T16:28:03Z",
+  "event_chain_head": "681f7678828207d22c367d6fc1edd02441a9e131b80bd18db2f21257f695baf5",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1353,
+    "events": 1354,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "5d0b7358780805a2df28a6bf14a7591263ff44cfbe4adf402f45789c37db2cb5"
+    "head": "681f7678828207d22c367d6fc1edd02441a9e131b80bd18db2f21257f695baf5"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 676,
-    "pending": 22,
-    "signals_settled": 199,
+    "pending": 21,
+    "signals_settled": 200,
     "official_entries_settled": 377,
-    "cancelled": 121
+    "cancelled": 122
   },
   "records": [
     {
@@ -171,11 +171,39 @@
     {
       "id": "ce1:1556745:shark",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-27T13:16:41Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "a83bdb2a10a40394419bd779e3ff62b4849c384a544e8d8361a6e3feb307921a",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-27T16:28:03Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 8,
+        "corners_final": 11,
+        "corners_after": 3,
+        "target": 4,
+        "technical_result": "LOSS",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "LOSS",
+        "price_condition": "Precisava de mais um canto do que o alvo para WIN",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1556745:shark",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 9.0,
+        "corners_at_alert": 7,
+        "league": "Premiership",
+        "match": "Heart Of Midlothian vs Hibernian",
+        "minimum_price": 1.8,
+        "minute": 56,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 10.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "SHARK ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1598130:mid",
