@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:38:41Z",
-  "event_chain_head": "16e03f1124201d7da91a62d2d1c0c84d81fd36f6cf5f734e74baff2563c987b4",
+  "generated_at": "2026-12-29T14:50:00Z",
+  "event_chain_head": "2c450261f5da8452a22e4770b948e2ebe6dd77394afdec8d17cb5a6ae013a01b",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1356,
+    "events": 1357,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "16e03f1124201d7da91a62d2d1c0c84d81fd36f6cf5f734e74baff2563c987b4"
+    "head": "2c450261f5da8452a22e4770b948e2ebe6dd77394afdec8d17cb5a6ae013a01b"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 677,
-    "pending": 21,
+    "pending": 20,
     "signals_settled": 200,
-    "official_entries_settled": 377,
+    "official_entries_settled": 378,
     "cancelled": 123
   },
   "records": [
     {
       "id": "tip_proposal:20261229T143841148100Z:faa02ab8",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-29T14:38:41Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "c5dd1c9c7bed30f28dc57c51ecb0b55edfda84d68ada9f85ce5f27a297036652",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2026-12-29T14:50:00Z",
+      "result": "WIN",
+      "outcome": {
+        "odds": 1.93,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.698,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20261229T143841148100Z:faa02ab8",
+        "market": "⛳ Over 6.5 corners · FT",
+        "match": "Al-arabi x Al Hussein",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1558718:ht",
