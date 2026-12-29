@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1412,
-  "ganhos": 786,
+  "apostas": 1413,
+  "ganhos": 787,
   "perdidos": 626,
   "wr": 55.7,
   "meses": [
@@ -93,17 +93,17 @@
    {
     "mes": "2026-12",
     "label": "Dez 26",
-    "cresc_pct": 8.57,
-    "apostas": 81,
-    "wr": 55.6
+    "cresc_pct": 9.27,
+    "apostas": 82,
+    "wr": 56.1
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 774,
-    "wr": 59.0,
-    "roi": 53.48,
+    "n": 775,
+    "wr": 59.1,
+    "roi": 54.18,
     "pl_eur": 1369.94
    },
    {
@@ -154,15 +154,15 @@
    "ganho",
    "ganho",
    "ganho",
+   "perdido",
+   "cashout",
+   "perdido",
+   "perdido",
+   "cashout",
+   "cashout",
+   "perdido",
+   "perdido",
    "ganho",
-   "perdido",
-   "cashout",
-   "perdido",
-   "perdido",
-   "cashout",
-   "cashout",
-   "perdido",
-   "perdido",
    "ganho",
    "ganho"
   ],
@@ -173,13 +173,13 @@
     "jogo": "Al-arabi x Al Hussein",
     "mercado": "⛳ Over 6.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.93,
+    "pl_pct": 0.698,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20261229T143841148100Z:faa02ab8",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
