@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:43:42Z",
-  "event_chain_head": "49bf96b0895e661933227ee325c7303f39c8d4e4b9477a7bef655b500bbfef47",
+  "generated_at": "2026-12-29T23:44:03Z",
+  "event_chain_head": "d133b1a8ca728734ce66628c395685e52510920fcb38ef8cb6dd5c509cf8bb98",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1360,
+    "events": 1361,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "49bf96b0895e661933227ee325c7303f39c8d4e4b9477a7bef655b500bbfef47"
+    "head": "d133b1a8ca728734ce66628c395685e52510920fcb38ef8cb6dd5c509cf8bb98"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 679,
-    "pending": 21,
-    "signals_settled": 201,
+    "pending": 20,
+    "signals_settled": 202,
     "official_entries_settled": 378,
-    "cancelled": 123
+    "cancelled": 124
   },
   "records": [
     {
@@ -199,11 +199,39 @@
     {
       "id": "ce1:1555588:mid",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-29T18:55:10Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "83044939a0264bfe60c7e7d8470ba0c3c23d95afa9e64e0c0407fd047e3d8005",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-29T23:44:03Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 10,
+        "corners_final": 12,
+        "corners_after": 2,
+        "target": 3,
+        "technical_result": "LOSS",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "Não entrada — outro motivo",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1555588:mid",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.0,
+        "corners_at_alert": 10,
+        "league": "Ligat Ha'al",
+        "match": "Ironi Tiberias vs Maccabi Petah Tikva",
+        "minimum_price": 1.8,
+        "minute": 69,
+        "score_at_alert": "1-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 12.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "MID PRESSURE"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20261229T143841148100Z:faa02ab8",
