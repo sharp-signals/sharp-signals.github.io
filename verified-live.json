@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:29:53Z",
-  "event_chain_head": "784067d8c84c91cbaa32cca02c13007cb7544382d0b5972f97c86e453b3fd9ac",
+  "generated_at": "2026-12-30T20:43:52Z",
+  "event_chain_head": "d4ab728bf1e7d676eea0f7e6a0ecfbaf465d3ec99551de28d4da7ee8f26c6f04",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1362,
+    "events": 1363,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "784067d8c84c91cbaa32cca02c13007cb7544382d0b5972f97c86e453b3fd9ac"
+    "head": "d4ab728bf1e7d676eea0f7e6a0ecfbaf465d3ec99551de28d4da7ee8f26c6f04"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 680,
-    "pending": 21,
-    "signals_settled": 202,
+    "pending": 20,
+    "signals_settled": 203,
     "official_entries_settled": 378,
-    "cancelled": 124
+    "cancelled": 125
   },
   "records": [
     {
       "id": "ce1:1555587:mid",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2026-12-30T19:29:53Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "7f79436c2c0b0f9037f7ba8a51cfaf7dae2bbcaaeba20db3b8e13adc80f7b0db",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2026-12-30T20:43:52Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 7,
+        "corners_final": 13,
+        "corners_after": 6,
+        "target": 3,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "Não entrada — outro motivo",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1555587:mid",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.0,
+        "corners_at_alert": 7,
+        "league": "Ligat Ha'al",
+        "match": "Hapoel Ramat Gan vs Hapoel Tel Aviv",
+        "minimum_price": 1.8,
+        "minute": 66,
+        "score_at_alert": "0-0",
+        "suggestion": "🎯 REFERÊNCIA\nOver 9.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "MID PRESSURE"
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1555588:final",
