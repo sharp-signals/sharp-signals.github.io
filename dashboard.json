@@ -17,8 +17,8 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-30T14:53:13",
- "dia_trading": "2026-12-30",
+ "atualizado": "2026-12-31T06:15:44",
+ "dia_trading": "2026-12-31",
  "geral": {
   "inicio": "2026-06-06",
   "fim": "2026-12-30",
@@ -113,12 +113,12 @@
   "desde": "2026-06-21"
  },
  "diario": {
-  "inicio": "2026-12-30",
-  "fim": "2026-12-30",
-  "sinais": 1,
-  "sinais_financeiros": 1,
+  "inicio": "2026-12-31",
+  "fim": "2026-12-31",
+  "sinais": 0,
+  "sinais_financeiros": 0,
   "ganhos": 0,
-  "perdidos": 1,
+  "perdidos": 0,
   "push": 0,
   "pendentes": 0,
   "condicionais": 0,
@@ -127,27 +127,13 @@
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
   "wr": 0.0,
-  "lucro_u": -1.0,
-  "roi": -100.0,
-  "por_estrategia": {
-   "Golos 2ª Parte": {
-    "n": 1,
-    "g": 0,
-    "p": 1,
-    "lucro": -1.0,
-    "condicionais": 0,
-    "condicionais_g": 0,
-    "condicionais_p": 0,
-    "condicionais_push": 0,
-    "condicionais_pendentes": 0,
-    "n_financeiros": 1,
-    "wr": 0.0
-   }
-  }
+  "lucro_u": 0.0,
+  "roi": 0.0,
+  "por_estrategia": {}
  },
  "semanal": {
   "inicio": "2026-12-28",
-  "fim": "2026-12-30",
+  "fim": "2026-12-31",
   "sinais": 1,
   "sinais_financeiros": 1,
   "ganhos": 0,
@@ -180,7 +166,7 @@
  },
  "mensal": {
   "inicio": "2026-12-01",
-  "fim": "2026-12-30",
+  "fim": "2026-12-31",
   "sinais": 63,
   "sinais_financeiros": 63,
   "ganhos": 23,
@@ -2632,12 +2618,12 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-30",
-    "fim": "2026-12-30",
-    "sinais": 1,
-    "sinais_financeiros": 1,
+    "inicio": "2026-12-31",
+    "fim": "2026-12-31",
+    "sinais": 0,
+    "sinais_financeiros": 0,
     "ganhos": 0,
-    "perdidos": 1,
+    "perdidos": 0,
     "push": 0,
     "pendentes": 0,
     "condicionais": 0,
@@ -2646,27 +2632,13 @@
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
     "wr": 0.0,
-    "lucro_u": -1.0,
-    "roi": -100.0,
-    "por_estrategia": {
-     "Golos 2ª Parte": {
-      "n": 1,
-      "g": 0,
-      "p": 1,
-      "lucro": -1.0,
-      "condicionais": 0,
-      "condicionais_g": 0,
-      "condicionais_p": 0,
-      "condicionais_push": 0,
-      "condicionais_pendentes": 0,
-      "n_financeiros": 1,
-      "wr": 0.0
-     }
-    }
+    "lucro_u": 0.0,
+    "roi": 0.0,
+    "por_estrategia": {}
    },
    "semanal": {
     "inicio": "2026-12-28",
-    "fim": "2026-12-30",
+    "fim": "2026-12-31",
     "sinais": 1,
     "sinais_financeiros": 1,
     "ganhos": 0,
@@ -2699,7 +2671,7 @@
    },
    "mensal": {
     "inicio": "2026-12-01",
-    "fim": "2026-12-30",
+    "fim": "2026-12-31",
     "sinais": 63,
     "sinais_financeiros": 63,
     "ganhos": 23,
@@ -3512,8 +3484,8 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-30",
-    "fim": "2026-12-30",
+    "inicio": "2026-12-31",
+    "fim": "2026-12-31",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3532,7 +3504,7 @@
    },
    "semanal": {
     "inicio": "2026-12-28",
-    "fim": "2026-12-30",
+    "fim": "2026-12-31",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3551,7 +3523,7 @@
    },
    "mensal": {
     "inicio": "2026-12-01",
-    "fim": "2026-12-30",
+    "fim": "2026-12-31",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3647,12 +3619,12 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-30",
-    "fim": "2026-12-30",
-    "sinais": 1,
-    "sinais_financeiros": 1,
+    "inicio": "2026-12-31",
+    "fim": "2026-12-31",
+    "sinais": 0,
+    "sinais_financeiros": 0,
     "ganhos": 0,
-    "perdidos": 1,
+    "perdidos": 0,
     "push": 0,
     "pendentes": 0,
     "condicionais": 0,
@@ -3661,27 +3633,13 @@
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
     "wr": 0.0,
-    "lucro_u": -1.0,
-    "roi": -100.0,
-    "por_estrategia": {
-     "Golos 2ª Parte": {
-      "n": 1,
-      "g": 0,
-      "p": 1,
-      "lucro": -1.0,
-      "condicionais": 0,
-      "condicionais_g": 0,
-      "condicionais_p": 0,
-      "condicionais_push": 0,
-      "condicionais_pendentes": 0,
-      "n_financeiros": 1,
-      "wr": 0.0
-     }
-    }
+    "lucro_u": 0.0,
+    "roi": 0.0,
+    "por_estrategia": {}
    },
    "semanal": {
     "inicio": "2026-12-28",
-    "fim": "2026-12-30",
+    "fim": "2026-12-31",
     "sinais": 1,
     "sinais_financeiros": 1,
     "ganhos": 0,
@@ -3714,7 +3672,7 @@
    },
    "mensal": {
     "inicio": "2026-12-01",
-    "fim": "2026-12-30",
+    "fim": "2026-12-31",
     "sinais": 23,
     "sinais_financeiros": 23,
     "ganhos": 9,
@@ -4274,8 +4232,8 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-30",
-    "fim": "2026-12-30",
+    "inicio": "2026-12-31",
+    "fim": "2026-12-31",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -4294,7 +4252,7 @@
    },
    "semanal": {
     "inicio": "2026-12-28",
-    "fim": "2026-12-30",
+    "fim": "2026-12-31",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -4313,7 +4271,7 @@
    },
    "mensal": {
     "inicio": "2026-12-01",
-    "fim": "2026-12-30",
+    "fim": "2026-12-31",
     "sinais": 40,
     "sinais_financeiros": 40,
     "ganhos": 14,
