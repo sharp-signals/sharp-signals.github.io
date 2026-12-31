@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-31T06:15:44",
+ "atualizado": "2026-12-31T06:26:06",
  "dia_trading": "2026-12-31",
  "geral": {
   "inicio": "2026-06-06",
@@ -4761,7 +4761,32 @@
    "dias_verde_pct": 38.9
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "12:30",
+   "liga": "Premier League",
+   "jogo": "Cardiff Met vs Barry",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.95,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-31:1",
+   "ticket_slot": 1,
+   "fire": true,
+   "resultado": null
+  },
+  {
+   "hora": "13:10",
+   "liga": "Saudi Pro League",
+   "jogo": "Al Ettifaq vs Al Fayha",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.91,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2026-12-31:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4807,80 +4832,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 59,
+  "boletins": 60,
   "greens": 15,
   "reds": 44,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 10.38,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-12-27:1",
+    "ticket_id": "prelive:2026-12-31:1",
     "ticket_slot": 1,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-12-27",
+    "data": "2026-12-31",
     "tipo": "dupla",
-    "odd": 3.8,
-    "resultado": "red",
+    "odd": 3.72,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-12-27T06:15:47+00:00",
+    "published_at": "2026-12-31T06:25:47+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1601675,
-      "casa": "Catanzaro",
-      "fora": "Empoli",
+      "fixture_id": 1576052,
+      "casa": "Cardiff Met",
+      "fora": "Barry",
       "liga": null,
-      "hora": "14:00",
+      "hora": "12:30",
       "mercado": null,
       "odd": 1.95,
-      "resultado": "perdido"
+      "resultado": null
      },
      {
-      "fixture_id": 1558719,
-      "casa": "Gent",
-      "fora": "Antwerp",
+      "fixture_id": 1603118,
+      "casa": "Al Ettifaq",
+      "fora": "Al Fayha",
       "liga": null,
-      "hora": "17:30",
+      "hora": "13:10",
       "mercado": null,
-      "odd": 1.95,
-      "resultado": "ganho"
+      "odd": 1.91,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-12-27:1",
+   "ticket_id": "prelive:2026-12-31:1",
    "ticket_slot": 1,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-12-27",
+   "data": "2026-12-31",
    "tipo": "dupla",
-   "odd": 3.8,
-   "resultado": "red",
+   "odd": 3.72,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-12-27T06:15:47+00:00",
+   "published_at": "2026-12-31T06:25:47+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1601675,
-     "casa": "Catanzaro",
-     "fora": "Empoli",
+     "fixture_id": 1576052,
+     "casa": "Cardiff Met",
+     "fora": "Barry",
      "liga": null,
-     "hora": "14:00",
+     "hora": "12:30",
      "mercado": null,
      "odd": 1.95,
-     "resultado": "perdido"
+     "resultado": null
     },
     {
-     "fixture_id": 1558719,
-     "casa": "Gent",
-     "fora": "Antwerp",
+     "fixture_id": 1603118,
+     "casa": "Al Ettifaq",
+     "fora": "Al Fayha",
      "liga": null,
-     "hora": "17:30",
+     "hora": "13:10",
      "mercado": null,
-     "odd": 1.95,
-     "resultado": "ganho"
+     "odd": 1.91,
+     "resultado": null
     }
    ]
   },
@@ -7097,6 +7122,41 @@
       "mercado": null,
       "odd": 1.95,
       "resultado": "ganho"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2026-12-31:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-31",
+    "tipo": "dupla",
+    "odd": 3.72,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-31T06:25:47+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1576052,
+      "casa": "Cardiff Met",
+      "fora": "Barry",
+      "liga": null,
+      "hora": "12:30",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1603118,
+      "casa": "Al Ettifaq",
+      "fora": "Al Fayha",
+      "liga": null,
+      "hora": "13:10",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
      }
     ]
    }
@@ -10692,12 +10752,50 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2026-12-31:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2026-12-31",
+    "tipo": "dupla",
+    "odd": 3.72,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2026-12-31T06:25:47+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1576052,
+      "casa": "Cardiff Met",
+      "fora": "Barry",
+      "liga": null,
+      "hora": "12:30",
+      "mercado": null,
+      "odd": 1.95,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1603118,
+      "casa": "Al Ettifaq",
+      "fora": "Al Fayha",
+      "liga": null,
+      "hora": "13:10",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 90,
+  "boletins": 91,
   "greens": 23,
   "reds": 67,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 6.97,
   "excluidos_sem_recibo_valido": 0
  },
