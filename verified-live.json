@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:05:42Z",
-  "event_chain_head": "82a07881b8675d11d195e597819cf7e949812abed001f75e0ab08234a8a6a7e2",
+  "generated_at": "2027-01-01T12:15:29Z",
+  "event_chain_head": "c1b7867cceceec786fe7d3a319d471535f13ed4cd3003b73cb2a6986394bd475",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1364,
+    "events": 1365,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "82a07881b8675d11d195e597819cf7e949812abed001f75e0ab08234a8a6a7e2"
+    "head": "c1b7867cceceec786fe7d3a319d471535f13ed4cd3003b73cb2a6986394bd475"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 681,
-    "pending": 21,
+    "pending": 20,
     "signals_settled": 203,
-    "official_entries_settled": 378,
+    "official_entries_settled": 379,
     "cancelled": 125
   },
   "records": [
     {
       "id": "tip_proposal:20270101T120541400648Z:2bd1d206",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2027-01-01T12:05:41Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "f49b6f29075e30fbe331be9b18a2d273e8a550bcf45718a98f9be1d3f898d277",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2027-01-01T12:15:29Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.84,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20270101T120541400648Z:2bd1d206",
+        "market": "⛳ Over 8.5 corners · FT",
+        "match": "Ironi Hadera x Yermiyahu",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1555587:mid",
