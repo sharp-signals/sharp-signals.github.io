@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:28:23Z",
-  "event_chain_head": "4fe126ad340f2f2b7bdae079b69bd5a769beb8bede6d310a284e6d55cf47aa6d",
+  "generated_at": "2027-01-01T16:17:13Z",
+  "event_chain_head": "279dbc2e99ebef8edc3ff557c7767b6b0836ef04aa9bb9b3c90654f74c83ae24",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1366,
+    "events": 1367,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "4fe126ad340f2f2b7bdae079b69bd5a769beb8bede6d310a284e6d55cf47aa6d"
+    "head": "279dbc2e99ebef8edc3ff557c7767b6b0836ef04aa9bb9b3c90654f74c83ae24"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,48 @@
   },
   "summary": {
     "total": 682,
-    "pending": 21,
-    "signals_settled": 203,
+    "pending": 20,
+    "signals_settled": 204,
     "official_entries_settled": 379,
-    "cancelled": 125
+    "cancelled": 126
   },
   "records": [
     {
       "id": "ce1:1563957:ht",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2027-01-01T15:28:23Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "698c55ed42a24f5e4940244ad407795743b9de6eeb4fb52bad72b43776f6f5a1",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2027-01-01T16:17:13Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 2,
+        "corners_final": 5,
+        "corners_after": 3,
+        "target": 2,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "WIN",
+        "price_condition": "O alvo técnico era linha de VOID",
+        "void_reason": "Não entrada — preço demasiado alto",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1563957:ht",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 7.5,
+        "corners_at_alert": 1,
+        "league": "League Two",
+        "match": "Walsall vs Cheltenham",
+        "minimum_price": 1.8,
+        "minute": 27,
+        "score_at_alert": "0-1",
+        "suggestion": "🎯 REFERÊNCIA\nOver 2.5 cantos 1ª parte · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "HT ATTACK"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20270101T120541400648Z:2bd1d206",
