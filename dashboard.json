@@ -17,8 +17,8 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2026-12-31T15:59:25",
- "dia_trading": "2026-12-31",
+ "atualizado": "2027-01-01T06:08:56",
+ "dia_trading": "2027-01-01",
  "geral": {
   "inicio": "2026-06-06",
   "fim": "2026-12-30",
@@ -113,8 +113,8 @@
   "desde": "2026-06-21"
  },
  "diario": {
-  "inicio": "2026-12-31",
-  "fim": "2026-12-31",
+  "inicio": "2027-01-01",
+  "fim": "2027-01-01",
   "sinais": 0,
   "sinais_financeiros": 0,
   "ganhos": 0,
@@ -133,7 +133,7 @@
  },
  "semanal": {
   "inicio": "2026-12-28",
-  "fim": "2026-12-31",
+  "fim": "2027-01-01",
   "sinais": 1,
   "sinais_financeiros": 1,
   "ganhos": 0,
@@ -165,12 +165,12 @@
   }
  },
  "mensal": {
-  "inicio": "2026-12-01",
-  "fim": "2026-12-31",
-  "sinais": 63,
-  "sinais_financeiros": 63,
-  "ganhos": 23,
-  "perdidos": 40,
+  "inicio": "2027-01-01",
+  "fim": "2027-01-01",
+  "sinais": 0,
+  "sinais_financeiros": 0,
+  "ganhos": 0,
+  "perdidos": 0,
   "push": 0,
   "pendentes": 0,
   "condicionais": 0,
@@ -178,37 +178,10 @@
   "condicionais_perdidos": 0,
   "condicionais_push": 0,
   "condicionais_pendentes": 0,
-  "wr": 36.5,
-  "lucro_u": -15.4,
-  "roi": -24.4,
-  "por_estrategia": {
-   "Golos 2ª Parte": {
-    "n": 23,
-    "g": 9,
-    "p": 14,
-    "lucro": -4.4,
-    "condicionais": 0,
-    "condicionais_g": 0,
-    "condicionais_p": 0,
-    "condicionais_push": 0,
-    "condicionais_pendentes": 0,
-    "n_financeiros": 23,
-    "wr": 39.1
-   },
-   "Sharp Pick": {
-    "n": 40,
-    "g": 14,
-    "p": 26,
-    "lucro": -11.0,
-    "condicionais": 0,
-    "condicionais_g": 0,
-    "condicionais_p": 0,
-    "condicionais_push": 0,
-    "condicionais_pendentes": 0,
-    "n_financeiros": 40,
-    "wr": 35.0
-   }
-  }
+  "wr": 0.0,
+  "lucro_u": 0.0,
+  "roi": 0.0,
+  "por_estrategia": {}
  },
  "serie": [
   {
@@ -2618,8 +2591,8 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-31",
-    "fim": "2026-12-31",
+    "inicio": "2027-01-01",
+    "fim": "2027-01-01",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -2638,7 +2611,7 @@
    },
    "semanal": {
     "inicio": "2026-12-28",
-    "fim": "2026-12-31",
+    "fim": "2027-01-01",
     "sinais": 1,
     "sinais_financeiros": 1,
     "ganhos": 0,
@@ -2670,12 +2643,12 @@
     }
    },
    "mensal": {
-    "inicio": "2026-12-01",
-    "fim": "2026-12-31",
-    "sinais": 63,
-    "sinais_financeiros": 63,
-    "ganhos": 23,
-    "perdidos": 40,
+    "inicio": "2027-01-01",
+    "fim": "2027-01-01",
+    "sinais": 0,
+    "sinais_financeiros": 0,
+    "ganhos": 0,
+    "perdidos": 0,
     "push": 0,
     "pendentes": 0,
     "condicionais": 0,
@@ -2683,37 +2656,10 @@
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 36.5,
-    "lucro_u": -15.4,
-    "roi": -24.4,
-    "por_estrategia": {
-     "Golos 2ª Parte": {
-      "n": 23,
-      "g": 9,
-      "p": 14,
-      "lucro": -4.4,
-      "condicionais": 0,
-      "condicionais_g": 0,
-      "condicionais_p": 0,
-      "condicionais_push": 0,
-      "condicionais_pendentes": 0,
-      "n_financeiros": 23,
-      "wr": 39.1
-     },
-     "Sharp Pick": {
-      "n": 40,
-      "g": 14,
-      "p": 26,
-      "lucro": -11.0,
-      "condicionais": 0,
-      "condicionais_g": 0,
-      "condicionais_p": 0,
-      "condicionais_push": 0,
-      "condicionais_pendentes": 0,
-      "n_financeiros": 40,
-      "wr": 35.0
-     }
-    }
+    "wr": 0.0,
+    "lucro_u": 0.0,
+    "roi": 0.0,
+    "por_estrategia": {}
    },
    "serie": [
     {
@@ -3484,8 +3430,8 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-31",
-    "fim": "2026-12-31",
+    "inicio": "2027-01-01",
+    "fim": "2027-01-01",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3504,7 +3450,7 @@
    },
    "semanal": {
     "inicio": "2026-12-28",
-    "fim": "2026-12-31",
+    "fim": "2027-01-01",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3522,8 +3468,8 @@
     "por_estrategia": {}
    },
    "mensal": {
-    "inicio": "2026-12-01",
-    "fim": "2026-12-31",
+    "inicio": "2027-01-01",
+    "fim": "2027-01-01",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3619,8 +3565,8 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-31",
-    "fim": "2026-12-31",
+    "inicio": "2027-01-01",
+    "fim": "2027-01-01",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -3639,7 +3585,7 @@
    },
    "semanal": {
     "inicio": "2026-12-28",
-    "fim": "2026-12-31",
+    "fim": "2027-01-01",
     "sinais": 1,
     "sinais_financeiros": 1,
     "ganhos": 0,
@@ -3671,12 +3617,12 @@
     }
    },
    "mensal": {
-    "inicio": "2026-12-01",
-    "fim": "2026-12-31",
-    "sinais": 23,
-    "sinais_financeiros": 23,
-    "ganhos": 9,
-    "perdidos": 14,
+    "inicio": "2027-01-01",
+    "fim": "2027-01-01",
+    "sinais": 0,
+    "sinais_financeiros": 0,
+    "ganhos": 0,
+    "perdidos": 0,
     "push": 0,
     "pendentes": 0,
     "condicionais": 0,
@@ -3684,24 +3630,10 @@
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 39.1,
-    "lucro_u": -4.4,
-    "roi": -19.1,
-    "por_estrategia": {
-     "Golos 2ª Parte": {
-      "n": 23,
-      "g": 9,
-      "p": 14,
-      "lucro": -4.4,
-      "condicionais": 0,
-      "condicionais_g": 0,
-      "condicionais_p": 0,
-      "condicionais_push": 0,
-      "condicionais_pendentes": 0,
-      "n_financeiros": 23,
-      "wr": 39.1
-     }
-    }
+    "wr": 0.0,
+    "lucro_u": 0.0,
+    "roi": 0.0,
+    "por_estrategia": {}
    },
    "serie": [
     {
@@ -4232,8 +4164,8 @@
     }
    },
    "diario": {
-    "inicio": "2026-12-31",
-    "fim": "2026-12-31",
+    "inicio": "2027-01-01",
+    "fim": "2027-01-01",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -4252,7 +4184,7 @@
    },
    "semanal": {
     "inicio": "2026-12-28",
-    "fim": "2026-12-31",
+    "fim": "2027-01-01",
     "sinais": 0,
     "sinais_financeiros": 0,
     "ganhos": 0,
@@ -4270,12 +4202,12 @@
     "por_estrategia": {}
    },
    "mensal": {
-    "inicio": "2026-12-01",
-    "fim": "2026-12-31",
-    "sinais": 40,
-    "sinais_financeiros": 40,
-    "ganhos": 14,
-    "perdidos": 26,
+    "inicio": "2027-01-01",
+    "fim": "2027-01-01",
+    "sinais": 0,
+    "sinais_financeiros": 0,
+    "ganhos": 0,
+    "perdidos": 0,
     "push": 0,
     "pendentes": 0,
     "condicionais": 0,
@@ -4283,24 +4215,10 @@
     "condicionais_perdidos": 0,
     "condicionais_push": 0,
     "condicionais_pendentes": 0,
-    "wr": 35.0,
-    "lucro_u": -11.0,
-    "roi": -27.5,
-    "por_estrategia": {
-     "Sharp Pick": {
-      "n": 40,
-      "g": 14,
-      "p": 26,
-      "lucro": -11.0,
-      "condicionais": 0,
-      "condicionais_g": 0,
-      "condicionais_p": 0,
-      "condicionais_push": 0,
-      "condicionais_pendentes": 0,
-      "n_financeiros": 40,
-      "wr": 35.0
-     }
-    }
+    "wr": 0.0,
+    "lucro_u": 0.0,
+    "roi": 0.0,
+    "por_estrategia": {}
    },
    "serie": [
     {
@@ -4761,32 +4679,7 @@
    "dias_verde_pct": 38.9
   }
  },
- "tip_do_dia": [
-  {
-   "hora": "12:30",
-   "liga": "Premier League",
-   "jogo": "Cardiff Met vs Barry",
-   "mercado": "Over 1.5 · 2ª parte",
-   "odd": 1.95,
-   "bilhete": "dupla",
-   "ticket_id": "prelive:2026-12-31:1",
-   "ticket_slot": 1,
-   "fire": true,
-   "resultado": "ganho"
-  },
-  {
-   "hora": "13:10",
-   "liga": "Saudi Pro League",
-   "jogo": "Al Ettifaq vs Al Fayha",
-   "mercado": "Over 1.5 · 2ª parte",
-   "odd": 1.91,
-   "bilhete": "dupla",
-   "ticket_id": "prelive:2026-12-31:1",
-   "ticket_slot": 1,
-   "fire": false,
-   "resultado": "ganho"
-  }
- ],
+ "tip_do_dia": [],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
