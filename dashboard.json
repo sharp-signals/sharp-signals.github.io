@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2027-01-01T06:08:56",
+ "atualizado": "2027-01-01T06:19:34",
  "dia_trading": "2027-01-01",
  "geral": {
   "inicio": "2026-06-06",
@@ -4679,7 +4679,32 @@
    "dias_verde_pct": 38.9
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "15:00",
+   "liga": "League One",
+   "jogo": "Reading vs Milton Keynes",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.91,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2027-01-01:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  },
+  {
+   "hora": "12:30",
+   "liga": "Championship",
+   "jogo": "Millwall vs Wolves",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 2.02,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2027-01-01:1",
+   "ticket_slot": 1,
+   "fire": false,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4725,80 +4750,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 60,
+  "boletins": 61,
   "greens": 16,
   "reds": 44,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 13.1,
   "ultimos": [
    {
-    "ticket_id": "prelive:2026-12-31:1",
+    "ticket_id": "prelive:2027-01-01:1",
     "ticket_slot": 1,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2026-12-31",
+    "data": "2027-01-01",
     "tipo": "dupla",
-    "odd": 3.72,
-    "resultado": "green",
+    "odd": 3.86,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2026-12-31T06:25:47+00:00",
+    "published_at": "2027-01-01T06:16:00+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1576052,
-      "casa": "Cardiff Met",
-      "fora": "Barry",
+      "fixture_id": 1564506,
+      "casa": "Reading",
+      "fora": "Milton Keynes",
+      "liga": null,
+      "hora": "15:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1563376,
+      "casa": "Millwall",
+      "fora": "Wolves",
       "liga": null,
       "hora": "12:30",
       "mercado": null,
-      "odd": 1.95,
-      "resultado": "ganho"
-     },
-     {
-      "fixture_id": 1603118,
-      "casa": "Al Ettifaq",
-      "fora": "Al Fayha",
-      "liga": null,
-      "hora": "13:10",
-      "mercado": null,
-      "odd": 1.91,
-      "resultado": "ganho"
+      "odd": 2.02,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2026-12-31:1",
+   "ticket_id": "prelive:2027-01-01:1",
    "ticket_slot": 1,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2026-12-31",
+   "data": "2027-01-01",
    "tipo": "dupla",
-   "odd": 3.72,
-   "resultado": "green",
+   "odd": 3.86,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2026-12-31T06:25:47+00:00",
+   "published_at": "2027-01-01T06:16:00+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1576052,
-     "casa": "Cardiff Met",
-     "fora": "Barry",
+     "fixture_id": 1564506,
+     "casa": "Reading",
+     "fora": "Milton Keynes",
+     "liga": null,
+     "hora": "15:00",
+     "mercado": null,
+     "odd": 1.91,
+     "resultado": null
+    },
+    {
+     "fixture_id": 1563376,
+     "casa": "Millwall",
+     "fora": "Wolves",
      "liga": null,
      "hora": "12:30",
      "mercado": null,
-     "odd": 1.95,
-     "resultado": "ganho"
-    },
-    {
-     "fixture_id": 1603118,
-     "casa": "Al Ettifaq",
-     "fora": "Al Fayha",
-     "liga": null,
-     "hora": "13:10",
-     "mercado": null,
-     "odd": 1.91,
-     "resultado": "ganho"
+     "odd": 2.02,
+     "resultado": null
     }
    ]
   },
@@ -7050,6 +7075,41 @@
       "mercado": null,
       "odd": 1.91,
       "resultado": "ganho"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2027-01-01:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2027-01-01",
+    "tipo": "dupla",
+    "odd": 3.86,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2027-01-01T06:16:00+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1564506,
+      "casa": "Reading",
+      "fora": "Milton Keynes",
+      "liga": null,
+      "hora": "15:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1563376,
+      "casa": "Millwall",
+      "fora": "Wolves",
+      "liga": null,
+      "hora": "12:30",
+      "mercado": null,
+      "odd": 2.02,
+      "resultado": null
      }
     ]
    }
@@ -10683,12 +10743,50 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2027-01-01:1",
+    "ticket_slot": 1,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2027-01-01",
+    "tipo": "dupla",
+    "odd": 3.86,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2027-01-01T06:16:00+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1564506,
+      "casa": "Reading",
+      "fora": "Milton Keynes",
+      "liga": null,
+      "hora": "15:00",
+      "mercado": null,
+      "odd": 1.91,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1563376,
+      "casa": "Millwall",
+      "fora": "Wolves",
+      "liga": null,
+      "hora": "12:30",
+      "mercado": null,
+      "odd": 2.02,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 91,
+  "boletins": 92,
   "greens": 24,
   "reds": 67,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 9.69,
   "excluidos_sem_recibo_valido": 0
  },
