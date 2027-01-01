@@ -8,9 +8,9 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1413,
+  "apostas": 1414,
   "ganhos": 787,
-  "perdidos": 626,
+  "perdidos": 627,
   "wr": 55.7,
   "meses": [
    {
@@ -96,14 +96,21 @@
     "cresc_pct": 9.27,
     "apostas": 82,
     "wr": 56.1
+   },
+   {
+    "mes": "2027-01",
+    "label": "Jan 27",
+    "cresc_pct": -0.75,
+    "apostas": 1,
+    "wr": 0.0
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 775,
-    "wr": 59.1,
-    "roi": 54.18,
+    "n": 776,
+    "wr": 59.0,
+    "roi": 53.43,
     "pl_eur": 1369.94
    },
    {
@@ -153,7 +160,6 @@
    "ganho",
    "ganho",
    "ganho",
-   "ganho",
    "perdido",
    "cashout",
    "perdido",
@@ -164,7 +170,8 @@
    "perdido",
    "ganho",
    "ganho",
-   "ganho"
+   "ganho",
+   "perdido"
   ],
   "historico": [
    {
@@ -173,13 +180,13 @@
     "jogo": "Ironi Hadera x Yermiyahu",
     "mercado": "⛳ Over 8.5 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.84,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20270101T120541400648Z:2bd1d206",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
