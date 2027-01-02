@@ -8,8 +8,8 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1415,
-  "ganhos": 787,
+  "apostas": 1416,
+  "ganhos": 788,
   "perdidos": 628,
   "wr": 55.6,
   "meses": [
@@ -100,17 +100,17 @@
    {
     "mes": "2027-01",
     "label": "Jan 27",
-    "cresc_pct": -1.5,
-    "apostas": 2,
-    "wr": 0.0
+    "cresc_pct": -0.45,
+    "apostas": 3,
+    "wr": 33.3
    }
   ],
   "por_mercado": [
    {
     "mercado": "Over Cantos FT",
-    "n": 776,
-    "wr": 59.0,
-    "roi": 53.43,
+    "n": 777,
+    "wr": 59.1,
+    "roi": 54.48,
     "pl_eur": 1369.94
    },
    {
@@ -158,7 +158,6 @@
   ],
   "forma": [
    "ganho",
-   "ganho",
    "perdido",
    "cashout",
    "perdido",
@@ -171,7 +170,8 @@
    "ganho",
    "ganho",
    "perdido",
-   "perdido"
+   "perdido",
+   "ganho"
   ],
   "historico": [
    {
@@ -180,13 +180,13 @@
     "jogo": "Sunderland x Hull City",
     "mercado": "⛳ Over 3 corners · FT",
     "categoria": "Over Cantos FT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.84,
+    "pl_pct": 1.05,
     "stake_pct": 1.25,
-    "resultado": "pendente",
+    "resultado": "ganho",
     "verified_id": "tip_proposal:20270102T164338223033Z:90840f91",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 8
    },
