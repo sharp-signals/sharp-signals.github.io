@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T16:44:50Z",
-  "event_chain_head": "089bc8afdcfe12ba0fe3608dafe92dd82e5ee73c3abf44d6d20eb0f447618189",
+  "generated_at": "2027-01-02T16:48:55Z",
+  "event_chain_head": "b2ff8725cf1da04f1235a9762953d0b152f9af34360f78d43c4c76f05156f800",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1377,
+    "events": 1378,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "089bc8afdcfe12ba0fe3608dafe92dd82e5ee73c3abf44d6d20eb0f447618189"
+    "head": "b2ff8725cf1da04f1235a9762953d0b152f9af34360f78d43c4c76f05156f800"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,9 +153,9 @@
   },
   "summary": {
     "total": 689,
-    "pending": 24,
+    "pending": 23,
     "signals_settled": 205,
-    "official_entries_settled": 380,
+    "official_entries_settled": 381,
     "cancelled": 128
   },
   "records": [
@@ -212,11 +212,34 @@
     {
       "id": "tip_proposal:20270102T162820076277Z:e3782962",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2027-01-02T16:28:20Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "ab60a84d1542d1251ebce0a75ac596e0068bf49954f54c2c52e60fafa91e92f5",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2027-01-02T16:48:55Z",
+      "result": "VOID",
+      "outcome": {
+        "odds": null,
+        "odds_source": "historical_reference",
+        "reference_odds": 1.84,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": 0.0,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20270102T162820076277Z:e3782962",
+        "market": "⛳ Over 4.5 corners · FT",
+        "match": "Sunderland x Hull City",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1557549:mid",
