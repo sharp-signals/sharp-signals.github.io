@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T13:46:57Z",
-  "event_chain_head": "761c548c404f9230a5cced88e90f8cb8c1381d8075b3c6f6b292baca5a89eada",
+  "generated_at": "2027-01-02T14:05:15Z",
+  "event_chain_head": "bff173c9aae035b2d6a076b0b5522de900290041fd45125207a529e79398d267",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1370,
+    "events": 1371,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "761c548c404f9230a5cced88e90f8cb8c1381d8075b3c6f6b292baca5a89eada"
+    "head": "bff173c9aae035b2d6a076b0b5522de900290041fd45125207a529e79398d267"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,20 +153,43 @@
   },
   "summary": {
     "total": 684,
-    "pending": 21,
+    "pending": 20,
     "signals_settled": 205,
-    "official_entries_settled": 379,
+    "official_entries_settled": 380,
     "cancelled": 127
   },
   "records": [
     {
       "id": "tip_proposal:20270102T134656476664Z:b90befac",
       "kind": "tip_proposal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2027-01-02T13:46:56Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "4d01d530777961509dc28c2e2e86f969068050766ee302dabd9c0aa9b70513e0",
-      "telegram_message_count": 2
+      "telegram_message_count": 2,
+      "settled_at": "2027-01-02T14:05:15Z",
+      "result": "LOSS",
+      "outcome": {
+        "odds": 1.81,
+        "odds_source": "recorded",
+        "reference_odds": null,
+        "cashout_loss_fraction_reference": null,
+        "entry_status": "confirmed",
+        "profit_loss_percent": -0.75,
+        "settled_manually": true
+      },
+      "sealed_payload": {
+        "classification": "published_tip_awaiting_activation",
+        "confidence": 7,
+        "entry_id": "tip_proposal:20270102T134656476664Z:b90befac",
+        "market": "⛳ Over 2.5 corners · 1st half",
+        "match": "Spezia x Grosseto",
+        "minimum_recommended_odds": 1.8,
+        "minute": null,
+        "odds": null,
+        "stake_percent": 0.75
+      },
+      "commitment_valid": true
     },
     {
       "id": "ce1:1564506:shark",
