@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T16:49:43Z",
-  "event_chain_head": "1d42d6caa000ee8fbefc367b690d5b03d20c21b383cf97fc2c07f0203139b623",
+  "generated_at": "2027-01-02T17:14:15Z",
+  "event_chain_head": "31d0b3ebb709ef2fc804052392a4e454fc57b7514fca4563d33aa6d62cb37d94",
   "event_chain_algorithm": "SHA-256 linked events",
   "event_chain_integrity": {
     "status": "valid_from_checkpoint",
-    "events": 1379,
+    "events": 1380,
     "broken_links": [],
     "content_hash_mismatches": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "unacknowledged_content_hashes": [],
-    "head": "1d42d6caa000ee8fbefc367b690d5b03d20c21b383cf97fc2c07f0203139b623"
+    "head": "31d0b3ebb709ef2fc804052392a4e454fc57b7514fca4563d33aa6d62cb37d94"
   },
   "methodology": {
     "signal": "Alerta técnico do scanner; não representa necessariamente uma aposta e não entra no ROI.",
@@ -153,10 +153,10 @@
   },
   "summary": {
     "total": 689,
-    "pending": 22,
-    "signals_settled": 205,
+    "pending": 21,
+    "signals_settled": 206,
     "official_entries_settled": 382,
-    "cancelled": 128
+    "cancelled": 129
   },
   "records": [
     {
@@ -267,11 +267,39 @@
     {
       "id": "ce1:1557549:mid",
       "kind": "signal",
-      "status": "pending",
+      "status": "settled",
       "published_at": "2027-01-02T16:23:40Z",
       "commitment_algorithm": "SHA-256",
       "commitment": "18da9db38efe335508584b10c4f8f1e01ba656e7aa7c3221646ae9a4ee6e5df2",
-      "telegram_message_count": 3
+      "telegram_message_count": 3,
+      "settled_at": "2027-01-02T17:14:15Z",
+      "result": "CANCELADA",
+      "outcome": {
+        "corners_reference": 12,
+        "corners_final": 16,
+        "corners_after": 4,
+        "target": 3,
+        "technical_result": "WIN",
+        "entry_status": "sem_entrada",
+        "potential_market_result": "",
+        "price_condition": "",
+        "void_reason": "Não entrada — outro motivo",
+        "approved_manually": true
+      },
+      "sealed_payload": {
+        "alert_id": "ce1:1557549:mid",
+        "classification": "scanner_signal_not_confirmed_bet",
+        "confidence": 8.0,
+        "corners_at_alert": 12,
+        "league": "Premier League",
+        "match": "Brentford vs Crystal Palace",
+        "minimum_price": 1.8,
+        "minute": 65,
+        "score_at_alert": "2-2",
+        "suggestion": "🎯 REFERÊNCIA\nOver 14.5 cantos · preço de referência @1.80+\n⚠️ Validar mercado e contexto · alerta não é entrada automática",
+        "window": "MID PRESSURE"
+      },
+      "commitment_valid": true
     },
     {
       "id": "tip_proposal:20270102T134656476664Z:b90befac",
