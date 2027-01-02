@@ -17,7 +17,7 @@
    "pode_nao_publicar": true
   }
  },
- "atualizado": "2027-01-02T06:10:03",
+ "atualizado": "2027-01-02T06:20:48",
  "dia_trading": "2027-01-02",
  "geral": {
   "inicio": "2026-06-06",
@@ -4679,7 +4679,32 @@
    "dias_verde_pct": 38.9
   }
  },
- "tip_do_dia": [],
+ "tip_do_dia": [
+  {
+   "hora": "20:00",
+   "liga": "Ligue 1",
+   "jogo": "AS Monaco vs Nice",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 1.88,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2027-01-02:2",
+   "ticket_slot": 2,
+   "fire": false,
+   "resultado": null
+  },
+  {
+   "hora": "18:00",
+   "liga": "Ligue 2",
+   "jogo": "Clermont vs Pau",
+   "mercado": "Over 1.5 · 2ª parte",
+   "odd": 2.12,
+   "bilhete": "dupla",
+   "ticket_id": "prelive:2027-01-02:2",
+   "ticket_slot": 2,
+   "fire": false,
+   "resultado": null
+  }
+ ],
  "por_estrategia": {
   "Golos (arquivo)": {
    "n": 31,
@@ -4725,80 +4750,80 @@
   "nome": "Pré-Live Grátis",
   "descricao": "Bilhete partilhado no canal gratuito · até um por dia · 1u",
   "publication_scope": "free_confirmed_only",
-  "boletins": 61,
+  "boletins": 62,
   "greens": 16,
   "reds": 45,
-  "pendentes": 0,
+  "pendentes": 1,
   "lucro": 12.1,
   "ultimos": [
    {
-    "ticket_id": "prelive:2027-01-01:1",
-    "ticket_slot": 1,
+    "ticket_id": "prelive:2027-01-02:2",
+    "ticket_slot": 2,
     "free_publication_confirmed": true,
     "publication_channel": "free",
-    "data": "2027-01-01",
+    "data": "2027-01-02",
     "tipo": "dupla",
-    "odd": 3.86,
-    "resultado": "red",
+    "odd": 3.99,
+    "resultado": null,
     "u": 1.0,
-    "published_at": "2027-01-01T06:16:00+00:00",
+    "published_at": "2027-01-02T06:16:07+00:00",
     "publication_confirmed": true,
     "pernas": [
      {
-      "fixture_id": 1564506,
-      "casa": "Reading",
-      "fora": "Milton Keynes",
+      "fixture_id": 1552859,
+      "casa": "AS Monaco",
+      "fora": "Nice",
       "liga": null,
-      "hora": "15:00",
+      "hora": "20:00",
       "mercado": null,
-      "odd": 1.91,
-      "resultado": "perdido"
+      "odd": 1.88,
+      "resultado": null
      },
      {
-      "fixture_id": 1563376,
-      "casa": "Millwall",
-      "fora": "Wolves",
+      "fixture_id": 1552559,
+      "casa": "Clermont",
+      "fora": "Pau",
       "liga": null,
-      "hora": "12:30",
+      "hora": "18:00",
       "mercado": null,
-      "odd": 2.02,
-      "resultado": "perdido"
+      "odd": 2.12,
+      "resultado": null
      }
     ]
    }
   ],
   "ultimo": {
-   "ticket_id": "prelive:2027-01-01:1",
-   "ticket_slot": 1,
+   "ticket_id": "prelive:2027-01-02:2",
+   "ticket_slot": 2,
    "free_publication_confirmed": true,
    "publication_channel": "free",
-   "data": "2027-01-01",
+   "data": "2027-01-02",
    "tipo": "dupla",
-   "odd": 3.86,
-   "resultado": "red",
+   "odd": 3.99,
+   "resultado": null,
    "u": 1.0,
-   "published_at": "2027-01-01T06:16:00+00:00",
+   "published_at": "2027-01-02T06:16:07+00:00",
    "publication_confirmed": true,
    "pernas": [
     {
-     "fixture_id": 1564506,
-     "casa": "Reading",
-     "fora": "Milton Keynes",
+     "fixture_id": 1552859,
+     "casa": "AS Monaco",
+     "fora": "Nice",
      "liga": null,
-     "hora": "15:00",
+     "hora": "20:00",
      "mercado": null,
-     "odd": 1.91,
-     "resultado": "perdido"
+     "odd": 1.88,
+     "resultado": null
     },
     {
-     "fixture_id": 1563376,
-     "casa": "Millwall",
-     "fora": "Wolves",
+     "fixture_id": 1552559,
+     "casa": "Clermont",
+     "fora": "Pau",
      "liga": null,
-     "hora": "12:30",
+     "hora": "18:00",
      "mercado": null,
-     "odd": 2.02,
-     "resultado": "perdido"
+     "odd": 2.12,
+     "resultado": null
     }
    ]
   },
@@ -7085,6 +7110,41 @@
       "mercado": null,
       "odd": 2.02,
       "resultado": "perdido"
+     }
+    ]
+   },
+   {
+    "ticket_id": "prelive:2027-01-02:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2027-01-02",
+    "tipo": "dupla",
+    "odd": 3.99,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2027-01-02T06:16:07+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1552859,
+      "casa": "AS Monaco",
+      "fora": "Nice",
+      "liga": null,
+      "hora": "20:00",
+      "mercado": null,
+      "odd": 1.88,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1552559,
+      "casa": "Clermont",
+      "fora": "Pau",
+      "liga": null,
+      "hora": "18:00",
+      "mercado": null,
+      "odd": 2.12,
+      "resultado": null
      }
     ]
    }
@@ -10756,12 +10816,67 @@
     "accounting_confirmed": true,
     "leg_count": 2,
     "legs_disclosed": true
+   },
+   {
+    "ticket_id": "prelive:2027-01-02:1",
+    "ticket_slot": 1,
+    "data": "2027-01-02",
+    "tipo": "dupla",
+    "odd": 3.65,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2027-01-02T06:16:01+00:00",
+    "publication_confirmed": true,
+    "accounting_confirmed": true,
+    "publication_channel": "goal",
+    "free_publication_confirmed": false,
+    "leg_count": 2,
+    "legs_disclosed": false,
+    "pernas": []
+   },
+   {
+    "ticket_id": "prelive:2027-01-02:2",
+    "ticket_slot": 2,
+    "free_publication_confirmed": true,
+    "publication_channel": "free",
+    "data": "2027-01-02",
+    "tipo": "dupla",
+    "odd": 3.99,
+    "resultado": null,
+    "u": 1.0,
+    "published_at": "2027-01-02T06:16:07+00:00",
+    "publication_confirmed": true,
+    "pernas": [
+     {
+      "fixture_id": 1552859,
+      "casa": "AS Monaco",
+      "fora": "Nice",
+      "liga": null,
+      "hora": "20:00",
+      "mercado": null,
+      "odd": 1.88,
+      "resultado": null
+     },
+     {
+      "fixture_id": 1552559,
+      "casa": "Clermont",
+      "fora": "Pau",
+      "liga": null,
+      "hora": "18:00",
+      "mercado": null,
+      "odd": 2.12,
+      "resultado": null
+     }
+    ],
+    "accounting_confirmed": true,
+    "leg_count": 2,
+    "legs_disclosed": true
    }
   ],
-  "boletins": 92,
+  "boletins": 94,
   "greens": 24,
   "reds": 68,
-  "pendentes": 0,
+  "pendentes": 2,
   "lucro": 8.69,
   "excluidos_sem_recibo_valido": 0
  },
