@@ -8,10 +8,10 @@
    "fim": "2026-01-31"
   },
   "cresc_pct": 56.91,
-  "apostas": 1414,
+  "apostas": 1415,
   "ganhos": 787,
-  "perdidos": 627,
-  "wr": 55.7,
+  "perdidos": 628,
+  "wr": 55.6,
   "meses": [
    {
     "mes": "2025-08",
@@ -100,8 +100,8 @@
    {
     "mes": "2027-01",
     "label": "Jan 27",
-    "cresc_pct": -0.75,
-    "apostas": 1,
+    "cresc_pct": -1.5,
+    "apostas": 2,
     "wr": 0.0
    }
   ],
@@ -115,9 +115,9 @@
    },
    {
     "mercado": "Over Cantos HT",
-    "n": 235,
-    "wr": 56.6,
-    "roi": 9.16,
+    "n": 236,
+    "wr": 56.4,
+    "roi": 8.41,
     "pl_eur": 417.66
    },
    {
@@ -159,7 +159,6 @@
   "forma": [
    "ganho",
    "ganho",
-   "ganho",
    "perdido",
    "cashout",
    "perdido",
@@ -171,6 +170,7 @@
    "ganho",
    "ganho",
    "ganho",
+   "perdido",
    "perdido"
   ],
   "historico": [
@@ -180,13 +180,13 @@
     "jogo": "Spezia x Grosseto",
     "mercado": "⛳ Over 2.5 corners · 1st half",
     "categoria": "Over Cantos HT",
-    "odd": null,
-    "pl_pct": null,
+    "odd": 1.81,
+    "pl_pct": -0.75,
     "stake_pct": 0.75,
-    "resultado": "pendente",
+    "resultado": "perdido",
     "verified_id": "tip_proposal:20270102T134656476664Z:b90befac",
-    "estado_entrada": "aguarda_confirmacao",
-    "tipo_odd": "por_registar",
+    "estado_entrada": "confirmada",
+    "tipo_odd": "real",
     "odd_minima_recomendada": 1.8,
     "confianca": 7
    },
